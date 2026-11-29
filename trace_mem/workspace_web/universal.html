@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory inspector · TRACE-Mem V4</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/universal.css"></head>
+<body><header><strong>TRACE-Mem · V4 research preview</strong><a href="/">Open conversational Workspace</a></header>
+<main><section class="inspect"><h1>Inspect a practice message</h1>
+<p>Try a fictional expense, preference or plan. The local rules highlight the exact words they recognize. This preview keeps the message only for this request.</p>
+<form id="preview"><label for="message">Your practice message</label><textarea id="message" rows="5" maxlength="8000" required></textarea>
+<button class="primary">Find possible memories</button></form>
+<p id="status" role="status"></p><ol id="claims"></ol>
+<details><summary>How to read the results</summary><p>Offsets count Unicode characters from zero. A missing highlight means the rules missed the detail or found nothing to propose. Use Workspace to chat, choose an installed model and review persistent memories.</p></details>
+</section></main><script src="/universal.js"></script></body></html>

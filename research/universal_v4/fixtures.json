@@ -1,0 +1,10 @@
+[
+  ["I paid 19 euros for a latch; I prefer matte covers.", ["expense", "preference"]],
+  ["The sample weighed 7 grams. I might visit the archive tomorrow.", ["measurement","uncertain"]],
+  ["My seminar is booked for 2025-11-03. Thanks for checking.", ["appointment",null]],
+  ["I need to renew the permit; I cycled around the reservoir.", ["task","activity"]],
+  ["The invoice lists a handling fee of $12. A second handling fee was $8.", ["expense","expense"]],
+  ["I used to live near the quay. I now live beside the orchard.", ["residence","residence"]],
+  ["Could you suggest a museum? The red lamp is on my desk.", [null,"attribute"]],
+  ["No updates today. Perhaps I will register next spring.", [null,"uncertain"]]
+]

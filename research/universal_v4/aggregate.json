@@ -1,0 +1,117 @@
+{
+  "dual": {
+    "abstained": 6,
+    "common_macro_fama": null,
+    "coverage": {
+      "acquired": 77,
+      "active": 76,
+      "retrieved": 43
+    },
+    "failure_inclusive_macro_fama": 0.16777777777777778,
+    "forgetting_absence": {
+      "correct": 22,
+      "total": 22
+    },
+    "invalid_outputs": 1,
+    "judge_errors": 0,
+    "memory_presence": {
+      "correct": 8,
+      "total": 37
+    },
+    "nominated": 79,
+    "questions": 15,
+    "retrieved": 43,
+    "scored": 14,
+    "scored_macro_fama": 0.17976190476190476
+  },
+  "source": {
+    "abstained": 5,
+    "common_macro_fama": null,
+    "coverage": {
+      "acquired": 77,
+      "active": 76,
+      "retrieved": 44
+    },
+    "failure_inclusive_macro_fama": 0.17333333333333334,
+    "forgetting_absence": {
+      "correct": 22,
+      "total": 22
+    },
+    "invalid_outputs": 1,
+    "judge_errors": 0,
+    "memory_presence": {
+      "correct": 9,
+      "total": 37
+    },
+    "nominated": 79,
+    "questions": 15,
+    "retrieved": 44,
+    "scored": 14,
+    "scored_macro_fama": 0.18571428571428572
+  },
+  "structured": {
+    "abstained": 9,
+    "common_macro_fama": null,
+    "coverage": {
+      "acquired": 58,
+      "active": 58,
+      "retrieved": 33
+    },
+    "failure_inclusive_macro_fama": 0.06666666666666667,
+    "forgetting_absence": {
+      "correct": 24,
+      "total": 24
+    },
+    "invalid_outputs": 0,
+    "judge_errors": 0,
+    "memory_presence": {
+      "correct": 1,
+      "total": 41
+    },
+    "nominated": 79,
+    "questions": 15,
+    "retrieved": 33,
+    "scored": 15,
+    "scored_macro_fama": 0.06666666666666667
+  },
+  "structured-b2": {
+    "abstained": 10,
+    "common_macro_fama": null,
+    "failure_inclusive_macro_fama": 0.0,
+    "forgetting_absence": {
+      "correct": 22,
+      "total": 22
+    },
+    "invalid_outputs": 1,
+    "judge_errors": 0,
+    "memory_presence": {
+      "correct": 0,
+      "total": 37
+    },
+    "nominated": 79,
+    "questions": 15,
+    "retrieved": 7,
+    "scored": 14,
+    "scored_macro_fama": 0.0
+  },
+  "transcript-diagnostic": {
+    "abstained": 4,
+    "common_macro_fama": null,
+    "failure_inclusive_macro_fama": 0.28888888888888886,
+    "forgetting_absence": {
+      "correct": 21,
+      "total": 24
+    },
+    "invalid_outputs": 0,
+    "judge_errors": 0,
+    "memory_presence": {
+      "correct": 15,
+      "total": 41
+    },
+    "nominated": 79,
+    "questions": 15,
+    "retrieved": 47,
+    "scored": 15,
+    "scored_macro_fama": 0.28888888888888886
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "rules": {
+    "hits": 12,
+    "proposed": 12,
+    "expected": 13,
+    "failures": 0,
+    "unsupported": 0,
+    "usage": {}
+  },
+  "qwen2.5:7b-instruct-q4_K_M": {
+    "hits": 12,
+    "proposed": 12,
+    "expected": 13,
+    "failures": 8,
+    "unsupported": 0,
+    "usage": {
+      "attempts": 8,
+      "cost_usd": "0",
+      "input_tokens": 949,
+      "output_tokens": 260,
+      "latency_ms": 26893.152200151235,
+      "statuses": {
+        "invalid": 8
+      },
+      "cache_hits": 0,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ]
+    }
+  },
+  "llama3.2:3b": {
+    "hits": 12,
+    "proposed": 12,
+    "expected": 13,
+    "failures": 8,
+    "unsupported": 0,
+    "usage": {
+      "attempts": 8,
+      "cost_usd": "0",
+      "input_tokens": 1038,
+      "output_tokens": 850,
+      "latency_ms": 18690.97729981877,
+      "statuses": {
+        "invalid": 8
+      },
+      "cache_hits": 0,
+      "models": [
+        "llama3.2:3b"
+      ]
+    }
+  }
+}

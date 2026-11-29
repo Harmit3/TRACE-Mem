@@ -50,6 +50,10 @@ The numeric release reproduces 230 condition summaries and 184 intervals from 27
 
 Cite **TRACE-Mem project**, the software version and exact release commit using [CITATION.cff](CITATION.cff). Individual authorship and reuse terms await maintainer confirmation. [Release history](CHANGELOG.md) · [Security and privacy](SECURITY.md) · [Research permissions](docs/ethics_and_permissions.md)
 
+## Universal V4 research preview
+
+An opt-in Universal V4 practice inspector accepts new fictional messages. Its combined retrieval candidate scored .168 failure-inclusive FAMA on one external development persona and missed its promotion gate. [Try the inspector](research/universal_v4/quickstart.md) · [Comparison and limitations](research/universal_v4/report.md)
+
 ## Optional local MCP integration
 
 Compatible agents can share a dedicated fictional practice profile through a local stdio service. Each client receives explicit label grants, and a trusted administrator reviews proposals, corrections and forgetting. See the [installation, client configurations and two-agent rehearsal](docs/mcp/README.md).
