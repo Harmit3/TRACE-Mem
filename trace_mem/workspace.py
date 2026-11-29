@@ -160,6 +160,9 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self.host_ok(): return self.respond(403,{'error':'Invalid host.'})
         static={'/':('index.html','text/html'),'/app.js':('app.js','text/javascript'),'/style.css':('style.css','text/css')}
+        if getattr(self.server, 'universal_preview', False):
+            static.update({'/v4': ('universal.html', 'text/html'), '/universal.js': ('universal.js', 'text/javascript'),
+                           '/universal.css': ('universal.css', 'text/css')})
         if self.path in ('/api/pilot','/api/reliability-pilot','/api/long-history','/api/model-pilot'):
             study={'/api/pilot':'workspace40','/api/reliability-pilot':'workspace40b','/api/long-history':'workspace42','/api/model-pilot':'workspace41'}[self.path]
             report=ROOT.parent/'research'/study/'results.json'
@@ -177,6 +180,14 @@ class Handler(BaseHTTPRequestHandler):
             if not 0<n<=MAX_BODY or self.headers.get('Content-Type')!='application/json': raise ValueError('Invalid request body.')
             p=json.loads(self.rfile.read(n)); s=self.server.store
             if not isinstance(p,dict): raise ValueError('Expected an object.')
+            if self.path == '/api/v4/inspect' and getattr(self.server, 'universal_preview', False):
+                from trace_mem.universal_v4 import extract
+                message = p.get('message')
+                if not isinstance(message, str) or not 1 <= len(message.strip()) <= 8000:
+                    raise ValueError('Enter a message of up to 8000 characters.')
+                selections, _ = extract(message, 'practice-message', 'user')
+                return self.respond(200, {'claims': [dict(kind=kind, text=span.text,
+                    start=span.start, end=span.end) for span, kind in selections]})
             if self.path.startswith('/api/chats/'):
                 with s.lock:
                     return self.respond(200,self.server.chats.action(self.path.split('/')[-1],p))

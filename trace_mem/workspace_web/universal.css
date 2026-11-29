@@ -1,0 +1,6 @@
+main {display:block; min-height:0; max-width:54rem; margin:clamp(1rem,5vw,5rem) auto;}
+main .inspect {padding:clamp(1rem,4vw,3rem); border:1px solid var(--border); border-radius:1rem; background:var(--panel);}
+main p {line-height:1.6;}
+main textarea {width:100%; margin:0.6rem 0; resize:vertical;}
+main li {padding:.5rem; overflow-wrap:anywhere;}
+header a {color:var(--accent);}
