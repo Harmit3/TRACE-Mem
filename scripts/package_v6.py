@@ -13,7 +13,7 @@ def main():
     dest=folder/"TRACE-Mem-V6-practice-source.zip"
     paths=["Start V6 Practice.cmd","trace_mem","research/universal_v6/guide.md","research/universal_v5/dashboard.json",
            "scripts/browser_v6.py",*[f"research/{s}/results.json" for s in ("workspace40","workspace40b","workspace41","workspace42")]]
-    subprocess.run(["git","archive","--format=zip","--output",str(dest),"HEAD",*paths],check=True)
+    subprocess.run(["git","-c","core.autocrlf=false","archive","--format=zip","--output",str(dest),"HEAD",*paths],check=True)
     with ZipFile(dest) as archive:
         assert archive.testzip() is None
         for p in archive.namelist():
