@@ -27,6 +27,12 @@ async function start() {
   }
   const models = (await (await fetch("/api/models")).json()).models;
   for (const tag of models) el("model").add(new Option(tag,tag));
+  if ((await (await fetch("/api/session")).json()).v6) {
+    if(models.includes("qwen2.5:7b-instruct-q4_K_M"))el("model").value="qwen2.5:7b-instruct-q4_K_M";
+    el("mode").add(new Option("V6 · concise cited answer","v6"));
+    const link=document.createElement("a"); link.href="/practice-v6"; link.textContent="Persistent practice";
+    document.querySelector("nav").append(link);
+  }
   if (!models.length) el("status").textContent="Start local Ollama with an installed model, then reload.";
   el("task").onchange = () => { el("custom").hidden = el("task").value !== "custom"; };
   let report;
@@ -43,7 +49,11 @@ async function start() {
       const reply=await fetch("/api/lab-run",{method:"POST",headers:{"Content-Type":"application/json","X-Workspace-Token":session.token},body:JSON.stringify(data)});
       const result=await reply.json();
       if(!reply.ok)throw new Error(result.error||"Experiment failed");
-      if(expected){result.expected=expected;result.passed=result.answer.toLowerCase().includes(expected.toLowerCase());}
+      if(expected){
+        const normalize = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
+        result.expected=expected;
+        result.passed=data.mode==="v6" ? normalize(result.answer)===normalize(expected) : result.answer.toLowerCase().includes(expected.toLowerCase());
+      }
       report={settings:data,...result};
       el("out").replaceChildren(); el("timeline").replaceChildren();
       const out=el("out");

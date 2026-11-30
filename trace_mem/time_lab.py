@@ -103,7 +103,7 @@ def evaluate(path,p,provider):
         ranked=reversed(pool)
     elif mode=="rag":
         ranked=bm25(q,pool)
-    elif mode=="trace":
+    elif mode in ("trace","v6"):
         scores={}
         for part in subqueries(q):
             for i,f in enumerate(bm25(part,pool)):
@@ -113,12 +113,20 @@ def evaluate(path,p,provider):
         raise ValueError("Unknown mode")
     selected=trim(SimpleNamespace(text=q),ranked,2600,8)
     retrieval=perf_counter()-start
-    result=answer(provider,q,selected,at,"reasoning" if mode=="trace" else "short")
+    if mode=="v6":
+        from trace_mem.reader_v6 import synthesize
+        result=synthesize(provider,q,selected,at)
+    else:
+        result=answer(provider,q,selected,at,"reasoning" if mode=="trace" else "short")
     response=result.text or "Insufficient authorized evidence."
     passed=None if custom else result.text is None if expected is None else bool(re.search(re.escape(expected)+r"(?!\w)",response,re.I))
+    if mode=="v6" and not custom and expected is not None:
+        normalize=lambda s: " ".join(re.findall(r"[\w$]+",s.casefold()))
+        passed=normalize(response)==normalize(expected)
     return dict(question=q,questionDate=str(at),expected=expected,answer=response,passed=passed,timeline=timeline,
         included=[dict(id=f.fact_id,message=f.value,cited=f.fact_id in result.citations) for f in selected],
-        selection={"standard":"Most recent eligible messages","rag":"BM25 word relevance","trace":"BM25 rank fusion across question parts"}[mode],
+        selection={"standard":"Most recent eligible messages","rag":"BM25 word relevance","trace":"BM25 rank fusion across question parts",
+                   "v6":"Eligible saved passages ranked by query parts; answer assembled from cited source spans"}[mode],
         messages=len(rows),historyBytes=sum(len((r[2] or "").encode()) for r in rows),eligible=len(pool),
         storageBytes=path.stat().st_size,retrievalMs=round(retrieval*1000,1),elapsedMs=round((perf_counter()-start)*1000,1),usage=provider.stats())
 

@@ -161,6 +161,8 @@ class Handler(BaseHTTPRequestHandler):
         if not self.host_ok(): return self.respond(403,{'error':'Invalid host.'})
         static={'/':('index.html','text/html'),'/app.js':('app.js','text/javascript'),'/style.css':('style.css','text/css')}
         if getattr(self.server,'memory_lab',False):
+            if hasattr(self.server,'v6_practice'):
+                static.update({'/practice-v6':('practice-v6.html','text/html'),'/practice-v6.js':('practice-v6.js','text/javascript')})
             static.update({'/lab':('lab.html','text/html'),'/benchmarks':('benchmarks.html','text/html'),
                            '/lab.js':('lab.js','text/javascript'),'/lab.css':('lab.css','text/css')})
             if self.path=='/api/lab-results':
@@ -176,7 +178,7 @@ class Handler(BaseHTTPRequestHandler):
         if self.path in static:
             name,kind=static[self.path]; return self.respond(200,(ROOT/'workspace_web'/name).read_bytes(),kind)
         if self.path=='/api/models': return self.respond(200,{'models':discover(self.server.opener)})
-        if self.path=='/api/session': return self.respond(200,{'token':self.server.token,'today':date.today().isoformat(),'model':self.server.model})
+        if self.path=='/api/session': return self.respond(200,{'token':self.server.token,'today':date.today().isoformat(),'model':self.server.model,'v6':hasattr(self.server,'v6_practice')})
         return self.respond(404,{'error':'Not found.'})
     def do_POST(self):
         if not self.host_ok() or self.headers.get('Origin')!=f'http://127.0.0.1:{self.server.server_port}' or not secrets.compare_digest(self.headers.get('X-Workspace-Token',''),self.server.token): return self.respond(403,{'error':'Invalid local session.'})
@@ -185,7 +187,17 @@ class Handler(BaseHTTPRequestHandler):
             if not 0<n<=MAX_BODY or self.headers.get('Content-Type')!='application/json': raise ValueError('Invalid request body.')
             p=json.loads(self.rfile.read(n)); s=self.server.store
             if not isinstance(p,dict): raise ValueError('Expected an object.')
+            if self.path=='/api/v6-practice' and hasattr(self.server,'v6_practice'):
+                from trace_mem.practice_v6 import action
+                from trace_mem.providers import ProviderError
+                try:
+                    with s.lock:
+                        return self.respond(200,action(self.server.v6_practice,p,discover(self.server.opener) if p.get('op')=='ask' else []))
+                except ProviderError as exc:
+                    return self.respond(503,{'error':str(exc)})
             if self.path=='/api/lab-run' and getattr(self.server,'memory_lab',False):
+                if p.get('mode')=='v6' and not hasattr(self.server,'v6_practice'):
+                    raise ValueError('Start the experimental V6 laboratory first')
                 from trace_mem.time_lab import run
                 from trace_mem.providers import ProviderError
                 try:
