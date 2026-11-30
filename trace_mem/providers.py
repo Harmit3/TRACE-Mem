@@ -35,14 +35,20 @@ class _NoRedirect(HTTPRedirectHandler):
         return None
 
 
-def http_transport(url: str, headers: dict, body: dict, timeout: float) -> dict:
+def http_transport(url: str, headers: dict, body: dict, timeout: float, *, diagnose_format=False) -> dict:
     request = Request(url, json.dumps(body).encode(), headers, method="POST")
     try:
         with build_opener(ProxyHandler({}), _NoRedirect()).open(request, timeout=timeout) as response:
             raw = response.read(2_000_001)
     except HTTPError as error:
         status = error.code
-        error.close()
+        try:
+            if diagnose_format and status in (400, 422) and isinstance(body.get("format"), dict):
+                message = error.read(4096).lower()
+                if any(word in message for word in (b"schema", b"grammar", b"format")):
+                    raise ProviderError("Provider rejected the requested structured format") from None
+        finally:
+            error.close()
         raise ProviderError(f"Provider HTTP {status}",
                             retryable=status in (408, 429, 500, 502, 503, 504)) from None
     except (URLError, OSError, HTTPException):

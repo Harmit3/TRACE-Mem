@@ -1,0 +1,151 @@
+{
+  "llama3.2:3b": {
+    "fresh": {
+      "counts": {
+        "empty": 1,
+        "expected": 9,
+        "fallback_hits": 2,
+        "fallback_proposed": 8,
+        "hits": 2,
+        "proposed": 8,
+        "unsupported": 0
+      },
+      "reasons": {},
+      "usage": {
+        "attempts": 6,
+        "cache_hits": 0,
+        "cost_usd": "0",
+        "input_tokens": 788,
+        "latency_ms": 3663.214899948798,
+        "models": [
+          "llama3.2:3b"
+        ],
+        "output_tokens": 140,
+        "statuses": {
+          "ok": 6
+        }
+      }
+    },
+    "original": {
+      "counts": {
+        "empty": 1,
+        "expected": 13,
+        "fallback_hits": 1,
+        "fallback_proposed": 11,
+        "hits": 1,
+        "proposed": 11,
+        "unsupported": 0
+      },
+      "reasons": {},
+      "usage": {
+        "attempts": 8,
+        "cache_hits": 0,
+        "cost_usd": "0",
+        "input_tokens": 910,
+        "latency_ms": 5286.179700051434,
+        "models": [
+          "llama3.2:3b"
+        ],
+        "output_tokens": 191,
+        "statuses": {
+          "ok": 8
+        }
+      }
+    },
+    "replay": {
+      "counts": {},
+      "reasons": {
+        "malformed JSON": 8
+      },
+      "usage": {
+        "attempts": 8,
+        "cache_hits": 0,
+        "cost_usd": "0",
+        "input_tokens": 1038,
+        "latency_ms": 16804.31890010368,
+        "models": [
+          "llama3.2:3b"
+        ],
+        "output_tokens": 850,
+        "statuses": {
+          "invalid": 8
+        }
+      }
+    }
+  },
+  "qwen2.5:7b-instruct-q4_K_M": {
+    "fresh": {
+      "counts": {
+        "empty": 0,
+        "expected": 9,
+        "fallback_hits": 0,
+        "fallback_proposed": 8,
+        "hits": 0,
+        "proposed": 8,
+        "unsupported": 0
+      },
+      "reasons": {},
+      "usage": {
+        "attempts": 6,
+        "cache_hits": 0,
+        "cost_usd": "0",
+        "input_tokens": 719,
+        "latency_ms": 11379.457399947569,
+        "models": [
+          "qwen2.5:7b-instruct-q4_K_M"
+        ],
+        "output_tokens": 147,
+        "statuses": {
+          "ok": 6
+        }
+      }
+    },
+    "original": {
+      "counts": {
+        "empty": 0,
+        "expected": 13,
+        "fallback_hits": 2,
+        "fallback_proposed": 12,
+        "hits": 2,
+        "proposed": 12,
+        "unsupported": 0
+      },
+      "reasons": {},
+      "usage": {
+        "attempts": 8,
+        "cache_hits": 0,
+        "cost_usd": "0",
+        "input_tokens": 821,
+        "latency_ms": 14118.390000076033,
+        "models": [
+          "qwen2.5:7b-instruct-q4_K_M"
+        ],
+        "output_tokens": 217,
+        "statuses": {
+          "ok": 8
+        }
+      }
+    },
+    "replay": {
+      "counts": {},
+      "reasons": {
+        "invalid fact envelope": 2,
+        "malformed JSON": 6
+      },
+      "usage": {
+        "attempts": 8,
+        "cache_hits": 0,
+        "cost_usd": "0",
+        "input_tokens": 949,
+        "latency_ms": 21046.792999841273,
+        "models": [
+          "qwen2.5:7b-instruct-q4_K_M"
+        ],
+        "output_tokens": 260,
+        "statuses": {
+          "invalid": 8
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+[
+  {
+    "headers": [
+      "Condition",
+      "FAMA",
+      "Pairs delivered / 79"
+    ],
+    "name": "Memora",
+    "note": "Reviewed fields from one development persona, 151 sessions and 15 questions. FAMA includes every failed question as zero.",
+    "rows": [
+      [
+        "parent-id",
+        0.377,
+        51
+      ],
+      [
+        "parent-v2",
+        0.138,
+        51
+      ],
+      [
+        "step29",
+        0.184,
+        56
+      ],
+      [
+        "v4-dual",
+        0.168,
+        43
+      ],
+      [
+        "v4-source",
+        0.173,
+        44
+      ],
+      [
+        "wide-id",
+        0.371,
+        69
+      ]
+    ]
+  },
+  {
+    "headers": [
+      "Condition",
+      "Mean official QA score",
+      "Questions",
+      "Turn recall"
+    ],
+    "name": "LoCoMo",
+    "note": "Four fixed questions from one complete development conversation.",
+    "rows": [
+      [
+        "bm25",
+        0.013,
+        4,
+        "3/6"
+      ],
+      [
+        "hybrid",
+        0.011,
+        4,
+        "3/6"
+      ],
+      [
+        "semantic",
+        0.005,
+        4,
+        "2/6"
+      ],
+      [
+        "standard",
+        0.0,
+        4,
+        "0/6"
+      ],
+      [
+        "trace",
+        0.014,
+        4,
+        "3/6"
+      ]
+    ]
+  },
+  {
+    "headers": [
+      "Condition",
+      "Accuracy",
+      "Questions",
+      "Turn recall"
+    ],
+    "name": "LongMemEval",
+    "note": "Fourteen previously examined histories. Transcript diagnostics have broader evidence access. Managed incomplete histories count as failures.",
+    "rows": [
+      [
+        "bm25",
+        0.143,
+        14,
+        "11/19"
+      ],
+      [
+        "hybrid",
+        0.286,
+        14,
+        "11/19"
+      ],
+      [
+        "managed",
+        0.0,
+        14,
+        "0/19"
+      ],
+      [
+        "semantic",
+        0.214,
+        14,
+        "10/19"
+      ],
+      [
+        "standard",
+        0.143,
+        14,
+        "0/19"
+      ],
+      [
+        "trace",
+        0.286,
+        14,
+        "12/19"
+      ]
+    ]
+  }
+]

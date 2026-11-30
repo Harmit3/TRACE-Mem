@@ -160,6 +160,11 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self.host_ok(): return self.respond(403,{'error':'Invalid host.'})
         static={'/':('index.html','text/html'),'/app.js':('app.js','text/javascript'),'/style.css':('style.css','text/css')}
+        if getattr(self.server,'memory_lab',False):
+            static.update({'/lab':('lab.html','text/html'),'/benchmarks':('benchmarks.html','text/html'),
+                           '/lab.js':('lab.js','text/javascript'),'/lab.css':('lab.css','text/css')})
+            if self.path=='/api/lab-results':
+                return self.respond(200,json.loads((ROOT.parent/'research/universal_v5/dashboard.json').read_bytes()))
         if getattr(self.server, 'universal_preview', False):
             static.update({'/v4': ('universal.html', 'text/html'), '/universal.js': ('universal.js', 'text/javascript'),
                            '/universal.css': ('universal.css', 'text/css')})
@@ -180,6 +185,14 @@ class Handler(BaseHTTPRequestHandler):
             if not 0<n<=MAX_BODY or self.headers.get('Content-Type')!='application/json': raise ValueError('Invalid request body.')
             p=json.loads(self.rfile.read(n)); s=self.server.store
             if not isinstance(p,dict): raise ValueError('Expected an object.')
+            if self.path=='/api/lab-run' and getattr(self.server,'memory_lab',False):
+                from trace_mem.time_lab import run
+                from trace_mem.providers import ProviderError
+                try:
+                    with self.server.store.lock:
+                        return self.respond(200,run(p,discover(self.server.opener)))
+                except ProviderError as exc:
+                    return self.respond(503,{'error':str(exc)})
             if self.path == '/api/v4/inspect' and getattr(self.server, 'universal_preview', False):
                 from trace_mem.universal_v4 import extract
                 message = p.get('message')

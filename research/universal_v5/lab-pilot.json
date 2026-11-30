@@ -1,0 +1,401 @@
+[
+  {
+    "count": 12,
+    "elapsedMs": 940.6,
+    "eligible": 8,
+    "historyBytes": 515,
+    "horizon": "month",
+    "messages": 12,
+    "mode": "standard",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "passed": true,
+    "questionDate": "2000-01-31",
+    "retrievalMs": 3.8,
+    "seed": 23,
+    "selection": "Most recent eligible messages",
+    "storageBytes": 8192,
+    "task": "current",
+    "usage": {
+      "attempts": 1,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 285,
+      "latency_ms": 920.853600022383,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 6,
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  {
+    "count": 12,
+    "elapsedMs": 1233.0,
+    "eligible": 8,
+    "historyBytes": 515,
+    "horizon": "month",
+    "messages": 12,
+    "mode": "rag",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "passed": true,
+    "questionDate": "2000-01-31",
+    "retrievalMs": 8.2,
+    "seed": 23,
+    "selection": "BM25 word relevance",
+    "storageBytes": 8192,
+    "task": "current",
+    "usage": {
+      "attempts": 1,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 285,
+      "latency_ms": 1198.079099995084,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 6,
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  {
+    "count": 12,
+    "elapsedMs": 1559.5,
+    "eligible": 8,
+    "historyBytes": 515,
+    "horizon": "month",
+    "messages": 12,
+    "mode": "trace",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "passed": true,
+    "questionDate": "2000-01-31",
+    "retrievalMs": 16.1,
+    "seed": 23,
+    "selection": "BM25 rank fusion across question parts",
+    "storageBytes": 8192,
+    "task": "current",
+    "usage": {
+      "attempts": 1,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 286,
+      "latency_ms": 1490.8027000492439,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 7,
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  {
+    "count": 100,
+    "elapsedMs": 1434.1,
+    "eligible": 95,
+    "historyBytes": 7709,
+    "horizon": "year",
+    "messages": 100,
+    "mode": "standard",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "passed": false,
+    "questionDate": "2000-12-31",
+    "retrievalMs": 3.9,
+    "seed": 24,
+    "selection": "Most recent eligible messages",
+    "storageBytes": 20480,
+    "task": "expenses",
+    "usage": {
+      "attempts": 1,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 314,
+      "latency_ms": 1409.760499955155,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 6,
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  {
+    "count": 100,
+    "elapsedMs": 2155.2,
+    "eligible": 95,
+    "historyBytes": 7709,
+    "horizon": "year",
+    "messages": 100,
+    "mode": "rag",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "passed": false,
+    "questionDate": "2000-12-31",
+    "retrievalMs": 18.9,
+    "seed": 24,
+    "selection": "BM25 word relevance",
+    "storageBytes": 20480,
+    "task": "expenses",
+    "usage": {
+      "attempts": 1,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 283,
+      "latency_ms": 2094.7128999978304,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 10,
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  {
+    "count": 100,
+    "elapsedMs": 18.8,
+    "eligible": 95,
+    "historyBytes": 7709,
+    "horizon": "year",
+    "messages": 100,
+    "mode": "trace",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "passed": true,
+    "questionDate": "2000-12-31",
+    "retrievalMs": 15.8,
+    "seed": 24,
+    "selection": "BM25 rank fusion across question parts",
+    "storageBytes": 20480,
+    "task": "expenses",
+    "usage": {
+      "attempts": 0,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 0,
+      "latency_ms": 0,
+      "models": [],
+      "output_tokens": 0,
+      "statuses": {}
+    }
+  },
+  {
+    "count": 1000,
+    "elapsedMs": 1502.1,
+    "eligible": 1,
+    "historyBytes": 82636,
+    "horizon": "5years",
+    "messages": 1000,
+    "mode": "standard",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "passed": true,
+    "questionDate": "2000-01-01",
+    "retrievalMs": 17.0,
+    "seed": 31,
+    "selection": "Most recent eligible messages",
+    "storageBytes": 131072,
+    "task": "historical",
+    "usage": {
+      "attempts": 1,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 111,
+      "latency_ms": 1432.8719000332057,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 7,
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  {
+    "count": 1000,
+    "elapsedMs": 1543.9,
+    "eligible": 1,
+    "historyBytes": 82636,
+    "horizon": "5years",
+    "messages": 1000,
+    "mode": "rag",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "passed": true,
+    "questionDate": "2000-01-01",
+    "retrievalMs": 15.8,
+    "seed": 31,
+    "selection": "BM25 word relevance",
+    "storageBytes": 131072,
+    "task": "historical",
+    "usage": {
+      "attempts": 1,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 111,
+      "latency_ms": 1491.36039998848,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 7,
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  {
+    "count": 1000,
+    "elapsedMs": 1628.6,
+    "eligible": 1,
+    "historyBytes": 82636,
+    "horizon": "5years",
+    "messages": 1000,
+    "mode": "trace",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "passed": false,
+    "questionDate": "2000-01-01",
+    "retrievalMs": 18.9,
+    "seed": 31,
+    "selection": "BM25 rank fusion across question parts",
+    "storageBytes": 131072,
+    "task": "historical",
+    "usage": {
+      "attempts": 1,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 112,
+      "latency_ms": 1558.2710999296978,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 6,
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  {
+    "count": 10000,
+    "elapsedMs": 1028.0,
+    "eligible": 9995,
+    "historyBytes": 830962,
+    "horizon": "10years",
+    "messages": 10000,
+    "mode": "standard",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "passed": false,
+    "questionDate": "2009-12-31",
+    "retrievalMs": 70.4,
+    "seed": 38,
+    "selection": "Most recent eligible messages",
+    "storageBytes": 1220608,
+    "task": "current",
+    "usage": {
+      "attempts": 1,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 308,
+      "latency_ms": 937.0228000916541,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 5,
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  {
+    "count": 10000,
+    "elapsedMs": 1783.6,
+    "eligible": 9995,
+    "historyBytes": 830962,
+    "horizon": "10years",
+    "messages": 10000,
+    "mode": "rag",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "passed": true,
+    "questionDate": "2009-12-31",
+    "retrievalMs": 363.9,
+    "seed": 38,
+    "selection": "BM25 word relevance",
+    "storageBytes": 1220608,
+    "task": "current",
+    "usage": {
+      "attempts": 1,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 287,
+      "latency_ms": 1374.520800076425,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 6,
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  {
+    "count": 10000,
+    "elapsedMs": 2106.2,
+    "eligible": 9995,
+    "historyBytes": 830962,
+    "horizon": "10years",
+    "messages": 10000,
+    "mode": "trace",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "passed": true,
+    "questionDate": "2009-12-31",
+    "retrievalMs": 648.0,
+    "seed": 38,
+    "selection": "BM25 rank fusion across question parts",
+    "storageBytes": 1220608,
+    "task": "current",
+    "usage": {
+      "attempts": 1,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 288,
+      "latency_ms": 1414.701799978502,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 7,
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  {
+    "count": 10000,
+    "elapsedMs": 11755.0,
+    "eligible": 9995,
+    "historyBytes": 830962,
+    "horizon": "10years",
+    "messages": 10000,
+    "mode": "trace",
+    "model": "llama3.2:3b",
+    "passed": false,
+    "questionDate": "2009-12-31",
+    "retrievalMs": 1026.3,
+    "seed": 38,
+    "selection": "BM25 rank fusion across question parts",
+    "storageBytes": 1220608,
+    "task": "current",
+    "usage": {
+      "attempts": 1,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 284,
+      "latency_ms": 10666.667900048196,
+      "models": [
+        "llama3.2:3b"
+      ],
+      "output_tokens": 6,
+      "statuses": {
+        "ok": 1
+      }
+    }
+  }
+]

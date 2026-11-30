@@ -1,0 +1,17 @@
+{
+  "reader_replay": {
+    "finish": "stop",
+    "quotes": {
+      "nonverbatim_quote": 1,
+      "valid": 5
+    },
+    "status": "supported"
+  },
+  "v4": {
+    "dedup": 43,
+    "delivered_children": 23,
+    "eligible": 76,
+    "ranked": 33,
+    "trimmed": 43
+  }
+}

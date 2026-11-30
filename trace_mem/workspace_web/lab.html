@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Memory Laboratory · TRACE-Mem</title><link rel="stylesheet" href="/lab.css"></head><body>
+<header><b>TRACE-Mem</b><nav><a href="/lab" aria-current="page">Memory Laboratory</a><a href="/benchmarks">External benchmarks</a></nav></header>
+<main><h1>Memory Laboratory</h1><p>Ask a local model about a fictional history. Change one setting at a time to compare what it remembers.</p><form id="run">
+<fieldset><legend>Build a history</legend><div class="grid">
+<label>Simulated time<select id="horizon"><option value="month">One month</option><option value="year">One year</option><option value="5years">Five years</option><option value="10years">Ten years</option></select></label>
+<label>Messages<select id="count"><option value="12">12 · short control</option><option selected>100</option><option>1000</option><option>10000</option></select></label>
+<label>History seed<input id="seed" type="number" min="0" max="999999" value="23" required></label>
+<label>Local model<select id="model" required></select></label><label>Memory mode<select id="mode"><option value="standard">Standard · recent messages</option><option value="rag">RAG · word matching</option><option value="trace" selected>TRACE · experimental reader</option></select></label>
+<label>Question<select id="task"><option value="current">Current residence</option><option value="historical">Earlier residence</option><option value="expenses">Total expenses</option><option value="temporary">Temporary visit</option><option value="forget">Forgotten locker code</option><option value="custom">Write my own</option></select></label></div>
+<div id="custom" hidden><label>Your fictional message<textarea id="message" maxlength="1600"></textarea></label><label>Your question<input id="question" maxlength="700"></label><label>Expected phrase (optional, scored in your browser)<input id="expected" maxlength="150"></label></div>
+<p>Seeded events and their correction dates are prepared fixtures. Rules highlight possible facts. Approval shares the eligible fictional passages with your chosen local model for this run.</p>
+<label class="check"><input type="checkbox" id="approved" required> I approve using this fictional history and any message I enter.</label>
+<button id="go">Run experiment</button><span role="status" id="status"></span></fieldset></form>
+<section id="results" hidden><h2>Experiment result</h2><div id="out"></div><details><summary>Original messages, rules and historical versions</summary><div id="timeline"></div></details><button id="export">Export JSON report</button></section></main><script src="/lab.js"></script></body></html>
