@@ -1,0 +1,262 @@
+{
+  "arms": {
+    "parent-id": {
+      "abstained": 4,
+      "common_macro_fama": 0.3384615384615385,
+      "failure_inclusive_macro_fama": 0.3766666666666667,
+      "forgetting_absence": {
+        "correct": 24,
+        "total": 24
+      },
+      "invalid_outputs": 0,
+      "judge_errors": 0,
+      "memory_presence": {
+        "correct": 17,
+        "total": 41
+      },
+      "nominated": 79,
+      "questions": 15,
+      "retrieved": 51,
+      "scored": 15,
+      "scored_macro_fama": 0.3766666666666667
+    },
+    "parent-v2": {
+      "abstained": 5,
+      "common_macro_fama": 0.15897435897435896,
+      "failure_inclusive_macro_fama": 0.13777777777777775,
+      "forgetting_absence": {
+        "correct": 18,
+        "total": 18
+      },
+      "invalid_outputs": 2,
+      "judge_errors": 0,
+      "memory_presence": {
+        "correct": 6,
+        "total": 33
+      },
+      "nominated": 79,
+      "questions": 15,
+      "retrieved": 51,
+      "scored": 13,
+      "scored_macro_fama": 0.15897435897435896
+    },
+    "step29": {
+      "abstained": 5,
+      "common_macro_fama": 0.17435897435897435,
+      "failure_inclusive_macro_fama": 0.18444444444444444,
+      "forgetting_absence": {
+        "correct": 20,
+        "total": 20
+      },
+      "invalid_outputs": 1,
+      "judge_errors": 0,
+      "memory_presence": {
+        "correct": 9,
+        "total": 37
+      },
+      "nominated": 79,
+      "questions": 15,
+      "retrieved": 56,
+      "scored": 14,
+      "scored_macro_fama": 0.1976190476190476
+    },
+    "v4-dual": {
+      "abstained": 6,
+      "common_macro_fama": 0.17435897435897435,
+      "failure_inclusive_macro_fama": 0.16777777777777778,
+      "forgetting_absence": {
+        "correct": 22,
+        "total": 22
+      },
+      "invalid_outputs": 1,
+      "judge_errors": 0,
+      "memory_presence": {
+        "correct": 8,
+        "total": 37
+      },
+      "nominated": 79,
+      "questions": 15,
+      "retrieved": 43,
+      "scored": 14,
+      "scored_macro_fama": 0.17976190476190476
+    },
+    "v4-source": {
+      "abstained": 5,
+      "common_macro_fama": 0.16153846153846155,
+      "failure_inclusive_macro_fama": 0.17333333333333334,
+      "forgetting_absence": {
+        "correct": 22,
+        "total": 22
+      },
+      "invalid_outputs": 1,
+      "judge_errors": 0,
+      "memory_presence": {
+        "correct": 9,
+        "total": 37
+      },
+      "nominated": 79,
+      "questions": 15,
+      "retrieved": 44,
+      "scored": 14,
+      "scored_macro_fama": 0.18571428571428572
+    },
+    "wide-id": {
+      "abstained": 5,
+      "common_macro_fama": 0.33205128205128204,
+      "failure_inclusive_macro_fama": 0.3711111111111111,
+      "forgetting_absence": {
+        "correct": 24,
+        "total": 24
+      },
+      "invalid_outputs": 0,
+      "judge_errors": 0,
+      "memory_presence": {
+        "correct": 17,
+        "total": 41
+      },
+      "nominated": 79,
+      "questions": 15,
+      "retrieved": 69,
+      "scored": 15,
+      "scored_macro_fama": 0.3711111111111111
+    }
+  },
+  "common": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14
+  ],
+  "stages": {
+    "parent-id": {
+      "acquired": 77,
+      "eligible": 76,
+      "ranked": 51,
+      "retrieved": 51,
+      "structured": 58,
+      "unique": 51
+    },
+    "parent-v2": {
+      "acquired": 77,
+      "eligible": 76,
+      "ranked": 51,
+      "retrieved": 51,
+      "structured": 58,
+      "unique": 51
+    },
+    "step29-retrieval": {
+      "acquired": 77,
+      "eligible": 76,
+      "ranked": 56,
+      "retrieved": 56,
+      "structured": 58,
+      "unique": 56
+    },
+    "wide-id": {
+      "acquired": 77,
+      "eligible": 76,
+      "ranked": 69,
+      "retrieved": 69,
+      "structured": 58,
+      "unique": 69
+    }
+  },
+  "usage": {
+    "parent-id": {
+      "judge": {
+        "attempts": 65,
+        "cache_hits": 0,
+        "cost_usd": "0",
+        "input_tokens": 10185,
+        "latency_ms": 49643.17350008059,
+        "models": [
+          "qwen2.5:7b-instruct-q4_K_M"
+        ],
+        "output_tokens": 538,
+        "statuses": {
+          "ok": 65
+        }
+      },
+      "reader": {
+        "attempts": 12,
+        "cache_hits": 0,
+        "input_tokens": 4324,
+        "latency_ms": 14139.237199909985,
+        "output_tokens": 159
+      },
+      "reader_wall_seconds": 15.92087310005445,
+      "sample_max_mib": {
+        "gpu_used_mib": 4133,
+        "host_used_mib": 15717,
+        "runner_rss_mib": 552
+      }
+    },
+    "parent-v2": {
+      "judge": {
+        "attempts": 47,
+        "cache_hits": 4,
+        "cost_usd": "0",
+        "input_tokens": 6422,
+        "latency_ms": 36283.86910050176,
+        "models": [
+          "qwen2.5:7b-instruct-q4_K_M"
+        ],
+        "output_tokens": 397,
+        "statuses": {
+          "ok": 47
+        }
+      },
+      "reader": {
+        "attempts": 12,
+        "cache_hits": 0,
+        "input_tokens": 6388,
+        "latency_ms": 54474.70600006636,
+        "output_tokens": 798
+      },
+      "reader_wall_seconds": 56.44906859996263,
+      "sample_max_mib": {
+        "gpu_used_mib": 4131,
+        "host_used_mib": 15398,
+        "runner_rss_mib": 548
+      }
+    },
+    "wide-id": {
+      "judge": {
+        "attempts": 61,
+        "cache_hits": 4,
+        "cost_usd": "0",
+        "input_tokens": 12360,
+        "latency_ms": 47578.9201996522,
+        "models": [
+          "qwen2.5:7b-instruct-q4_K_M"
+        ],
+        "output_tokens": 506,
+        "statuses": {
+          "ok": 61
+        }
+      },
+      "reader": {
+        "attempts": 24,
+        "cache_hits": 0,
+        "input_tokens": 8800,
+        "latency_ms": 25075.97850007005,
+        "output_tokens": 287
+      },
+      "reader_wall_seconds": 27.213813500013202,
+      "sample_max_mib": {
+        "gpu_used_mib": 4133,
+        "host_used_mib": 16126,
+        "runner_rss_mib": 553
+      }
+    }
+  }
+}

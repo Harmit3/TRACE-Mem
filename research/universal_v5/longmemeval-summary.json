@@ -1,0 +1,617 @@
+{
+  "blind_sha256": "dbb1615f59b48d99645f09389987f9100453ea7e5e4b0ddfe8fc42d92da3518d",
+  "judge": {
+    "attempts": 18,
+    "cache_hits": 9,
+    "cost_usd": "0",
+    "input_tokens": 8725,
+    "latency_ms": 10287.716300110333,
+    "models": [
+      "qwen2.5:7b-instruct-q4_K_M"
+    ],
+    "output_tokens": 36,
+    "statuses": {
+      "ok": 18
+    }
+  },
+  "modes": {
+    "bm25": {
+      "abstained": 8,
+      "answered": 6,
+      "evidence_hits": 11,
+      "evidence_total": 19,
+      "input_tokens": 9975,
+      "output_tokens": 116,
+      "points": 2.0,
+      "questions": 14,
+      "score": 0.14285714285714285,
+      "seconds": 24.166822499828413,
+      "source_bytes": 6130686
+    },
+    "hybrid": {
+      "abstained": 7,
+      "answered": 7,
+      "evidence_hits": 11,
+      "evidence_total": 19,
+      "input_tokens": 8523,
+      "output_tokens": 114,
+      "points": 4.0,
+      "questions": 14,
+      "score": 0.2857142857142857,
+      "seconds": 21.020977800013497,
+      "source_bytes": 6130686
+    },
+    "managed": {
+      "abstained": 1,
+      "evidence_hits": 0,
+      "evidence_total": 19,
+      "incomplete": 13,
+      "input_tokens": 236,
+      "output_tokens": 6,
+      "points": 0.0,
+      "questions": 14,
+      "score": 0.0,
+      "seconds": 0.8356046000262722,
+      "source_bytes": 144
+    },
+    "semantic": {
+      "abstained": 8,
+      "answered": 6,
+      "evidence_hits": 10,
+      "evidence_total": 19,
+      "input_tokens": 9324,
+      "output_tokens": 99,
+      "points": 3.0,
+      "questions": 14,
+      "score": 0.21428571428571427,
+      "seconds": 382.1502733998932,
+      "source_bytes": 6130686
+    },
+    "standard": {
+      "abstained": 14,
+      "evidence_hits": 0,
+      "evidence_total": 19,
+      "input_tokens": 9317,
+      "output_tokens": 80,
+      "points": 2.0,
+      "questions": 14,
+      "score": 0.14285714285714285,
+      "seconds": 19.282437100308016,
+      "source_bytes": 6130686
+    },
+    "trace": {
+      "abstained": 6,
+      "answered": 8,
+      "evidence_hits": 12,
+      "evidence_total": 19,
+      "input_tokens": 9951,
+      "output_tokens": 127,
+      "points": 4.0,
+      "questions": 14,
+      "score": 0.2857142857142857,
+      "seconds": 33.7623502004426,
+      "source_bytes": 6130686
+    }
+  },
+  "prediction_bytes": 62120,
+  "rows": [
+    {
+      "case": "L01",
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L01",
+      "mode": "bm25",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L01",
+      "mode": "semantic",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L01",
+      "mode": "hybrid",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L01",
+      "mode": "trace",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L01",
+      "mode": "managed",
+      "score": 0.0,
+      "status": "incomplete"
+    },
+    {
+      "case": "L02",
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L02",
+      "mode": "bm25",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L02",
+      "mode": "semantic",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L02",
+      "mode": "hybrid",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L02",
+      "mode": "trace",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L02",
+      "mode": "managed",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L03",
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L03",
+      "mode": "bm25",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L03",
+      "mode": "semantic",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L03",
+      "mode": "hybrid",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L03",
+      "mode": "trace",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L03",
+      "mode": "managed",
+      "score": 0.0,
+      "status": "incomplete"
+    },
+    {
+      "case": "L04",
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L04",
+      "mode": "bm25",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L04",
+      "mode": "semantic",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L04",
+      "mode": "hybrid",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L04",
+      "mode": "trace",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L04",
+      "mode": "managed",
+      "score": 0.0,
+      "status": "incomplete"
+    },
+    {
+      "case": "L05",
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L05",
+      "mode": "bm25",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L05",
+      "mode": "semantic",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L05",
+      "mode": "hybrid",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L05",
+      "mode": "trace",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L05",
+      "mode": "managed",
+      "score": 0.0,
+      "status": "incomplete"
+    },
+    {
+      "case": "L06",
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L06",
+      "mode": "bm25",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L06",
+      "mode": "semantic",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L06",
+      "mode": "hybrid",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L06",
+      "mode": "trace",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L06",
+      "mode": "managed",
+      "score": 0.0,
+      "status": "incomplete"
+    },
+    {
+      "case": "L07",
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L07",
+      "mode": "bm25",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L07",
+      "mode": "semantic",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L07",
+      "mode": "hybrid",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L07",
+      "mode": "trace",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L07",
+      "mode": "managed",
+      "score": 0.0,
+      "status": "incomplete"
+    },
+    {
+      "case": "L08",
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L08",
+      "mode": "bm25",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L08",
+      "mode": "semantic",
+      "score": 1.0,
+      "status": "answered"
+    },
+    {
+      "case": "L08",
+      "mode": "hybrid",
+      "score": 1.0,
+      "status": "answered"
+    },
+    {
+      "case": "L08",
+      "mode": "trace",
+      "score": 1.0,
+      "status": "answered"
+    },
+    {
+      "case": "L08",
+      "mode": "managed",
+      "score": 0.0,
+      "status": "incomplete"
+    },
+    {
+      "case": "L09",
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L09",
+      "mode": "bm25",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L09",
+      "mode": "semantic",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L09",
+      "mode": "hybrid",
+      "score": 1.0,
+      "status": "answered"
+    },
+    {
+      "case": "L09",
+      "mode": "trace",
+      "score": 1.0,
+      "status": "answered"
+    },
+    {
+      "case": "L09",
+      "mode": "managed",
+      "score": 0.0,
+      "status": "incomplete"
+    },
+    {
+      "case": "L10",
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L10",
+      "mode": "bm25",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L10",
+      "mode": "semantic",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L10",
+      "mode": "hybrid",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L10",
+      "mode": "trace",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L10",
+      "mode": "managed",
+      "score": 0.0,
+      "status": "incomplete"
+    },
+    {
+      "case": "L11",
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L11",
+      "mode": "bm25",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L11",
+      "mode": "semantic",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L11",
+      "mode": "hybrid",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L11",
+      "mode": "trace",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L11",
+      "mode": "managed",
+      "score": 0.0,
+      "status": "incomplete"
+    },
+    {
+      "case": "L12",
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L12",
+      "mode": "bm25",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L12",
+      "mode": "semantic",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L12",
+      "mode": "hybrid",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L12",
+      "mode": "trace",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": "L12",
+      "mode": "managed",
+      "score": 0.0,
+      "status": "incomplete"
+    },
+    {
+      "case": "L13",
+      "mode": "standard",
+      "score": 1.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L13",
+      "mode": "bm25",
+      "score": 1.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L13",
+      "mode": "semantic",
+      "score": 1.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L13",
+      "mode": "hybrid",
+      "score": 1.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L13",
+      "mode": "trace",
+      "score": 1.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L13",
+      "mode": "managed",
+      "score": 0.0,
+      "status": "incomplete"
+    },
+    {
+      "case": "L14",
+      "mode": "standard",
+      "score": 1.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L14",
+      "mode": "bm25",
+      "score": 1.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L14",
+      "mode": "semantic",
+      "score": 1.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L14",
+      "mode": "hybrid",
+      "score": 1.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L14",
+      "mode": "trace",
+      "score": 1.0,
+      "status": "abstained"
+    },
+    {
+      "case": "L14",
+      "mode": "managed",
+      "score": 0.0,
+      "status": "incomplete"
+    }
+  ],
+  "usage": {
+    "attempts": 69,
+    "cache_hits": 2,
+    "cost_usd": "0",
+    "input_tokens": 47326,
+    "latency_ms": 126553.92709968146,
+    "models": [
+      "qwen2.5:7b-instruct-q4_K_M"
+    ],
+    "output_tokens": 542,
+    "statuses": {
+      "ok": 69
+    }
+  }
+}

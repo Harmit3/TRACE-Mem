@@ -50,6 +50,10 @@ The numeric release reproduces 230 condition summaries and 184 intervals from 27
 
 Cite **TRACE-Mem project**, the software version and exact release commit using [CITATION.cff](CITATION.cff). Individual authorship and reuse terms await maintainer confirmation. [Release history](CHANGELOG.md) · [Security and privacy](SECURITY.md) · [Research permissions](docs/ethics_and_permissions.md)
 
+## Memory Laboratory and external benchmarks
+
+The separate [V5 Memory Laboratory](research/universal_v5/guide.md) runs fictional histories of up to 10,000 messages over ten simulated years. Launch it with `python -m trace_mem.memory_lab`. [Memora findings](research/universal_v5/findings.md) · [LongMemEval, LoCoMo and simulated-time results](research/universal_v5/external-results.md)
+
 ## Universal V4 research preview
 
 An opt-in Universal V4 practice inspector accepts new fictional messages. Its combined retrieval candidate scored .168 failure-inclusive FAMA on one external development persona and missed its promotion gate. [Try the inspector](research/universal_v4/quickstart.md) · [Comparison and limitations](research/universal_v4/report.md)

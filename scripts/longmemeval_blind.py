@@ -5,7 +5,6 @@ from collections import Counter
 from datetime import date
 from functools import lru_cache
 import json
-from math import log
 from pathlib import Path
 import re
 import sqlite3
@@ -28,32 +27,11 @@ from trace_mem.memory import Fact, Source, TemporalMemory
 from trace_mem.providers import ChatProvider, LimitExceeded, ProviderConfig, ProviderError
 from trace_mem.reader_v2 import BUDGETS, read
 from trace_mem.retrieval_diagnostic import trim
-from trace_mem.semantic import _cosine, _unit_embeddings
+from trace_mem.passage_ranking import bm25, semantic
 from trace_mem.training import load_model
 
 ENTITY = "longmemeval-history"
 RESTRICT = re.compile(r"\b(?:forget|delete|erase|remove|discard)\b.{0,70}\b(?:memory|remember|record|info|detail|fact|note|what I|I said|my|everything|all)\b|\b(?:do not|don't|never)\s+(?:remember|store|retain|save|bring up|mention)\b", re.I)
-
-
-def bm25(query, facts):
-    keys = Counter(re.findall(r"\w+", query.casefold()))
-    counts = [Counter(re.findall(r"\w+", f.value.casefold())) for f in facts]
-    sizes = [sum(row.values()) for row in counts]
-    avg = sum(sizes) / max(1, len(sizes)) or 1
-    idf = {key: log(1 + (len(counts) - n + 0.5) / (n + 0.5))
-           for key in keys for n in [sum(key in row for row in counts)]}
-    def score(index):
-        row, size = counts[index], sizes[index]
-        return sum(idf[k] * row[k] * 2.2 / (row[k] + 1.2 * (0.25 + 0.75 * size / avg))
-                   for k in keys if row[k])
-    return [facts[i] for i in sorted(range(len(facts)), key=lambda i: (-score(i), i))]
-
-
-def semantic(query, facts, embed):
-    if not facts:
-        return []
-    q, *vectors = _unit_embeddings(embed, (query, *(f.value for f in facts)))
-    return [facts[i] for i in sorted(range(len(facts)), key=lambda i: (-_cosine(q, vectors[i]), i))]
 
 
 def transcript(events_):

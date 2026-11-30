@@ -1,0 +1,207 @@
+{
+  "blind_sha256": "5cb86deb9b1910e250bf03cc8cb1796ab690172795265a918c56ade274f9de96",
+  "judge": null,
+  "modes": {
+    "bm25": {
+      "abstained": 1,
+      "answered": 3,
+      "evidence_hits": 3,
+      "evidence_total": 6,
+      "input_tokens": 1919,
+      "output_tokens": 32,
+      "points": 0.05300127713920817,
+      "questions": 4,
+      "score": 0.013250319284802043,
+      "seconds": 4.153862399980426,
+      "source_bytes": 246752
+    },
+    "hybrid": {
+      "abstained": 1,
+      "answered": 3,
+      "evidence_hits": 3,
+      "evidence_total": 6,
+      "input_tokens": 1869,
+      "output_tokens": 28,
+      "points": 0.045454545454545456,
+      "questions": 4,
+      "score": 0.011363636363636364,
+      "seconds": 14.765241099987179,
+      "source_bytes": 246752
+    },
+    "semantic": {
+      "abstained": 1,
+      "answered": 3,
+      "evidence_hits": 2,
+      "evidence_total": 6,
+      "input_tokens": 1761,
+      "output_tokens": 32,
+      "points": 0.018518518518518517,
+      "questions": 4,
+      "score": 0.004629629629629629,
+      "seconds": 26.133474500034936,
+      "source_bytes": 246752
+    },
+    "standard": {
+      "abstained": 3,
+      "answered": 1,
+      "evidence_hits": 0,
+      "evidence_total": 6,
+      "input_tokens": 1831,
+      "output_tokens": 28,
+      "points": 0.0,
+      "questions": 4,
+      "score": 0.0,
+      "seconds": 15.962140600080602,
+      "source_bytes": 246752
+    },
+    "trace": {
+      "answered": 4,
+      "evidence_hits": 3,
+      "evidence_total": 6,
+      "input_tokens": 1835,
+      "output_tokens": 46,
+      "points": 0.056818181818181816,
+      "questions": 4,
+      "score": 0.014204545454545454,
+      "seconds": 6.4181155998958275,
+      "source_bytes": 246752
+    }
+  },
+  "prediction_bytes": 12369,
+  "rows": [
+    {
+      "case": 0,
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": 0,
+      "mode": "bm25",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": 0,
+      "mode": "semantic",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": 0,
+      "mode": "hybrid",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": 0,
+      "mode": "trace",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": 7,
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": 7,
+      "mode": "bm25",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": 7,
+      "mode": "semantic",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": 7,
+      "mode": "hybrid",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": 7,
+      "mode": "trace",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": 14,
+      "mode": "standard",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": 14,
+      "mode": "bm25",
+      "score": 0.018518518518518517,
+      "status": "answered"
+    },
+    {
+      "case": 14,
+      "mode": "semantic",
+      "score": 0.018518518518518517,
+      "status": "answered"
+    },
+    {
+      "case": 14,
+      "mode": "hybrid",
+      "score": 0.0,
+      "status": "answered"
+    },
+    {
+      "case": 14,
+      "mode": "trace",
+      "score": 0.011363636363636362,
+      "status": "answered"
+    },
+    {
+      "case": 21,
+      "mode": "standard",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": 21,
+      "mode": "bm25",
+      "score": 0.034482758620689655,
+      "status": "answered"
+    },
+    {
+      "case": 21,
+      "mode": "semantic",
+      "score": 0.0,
+      "status": "abstained"
+    },
+    {
+      "case": 21,
+      "mode": "hybrid",
+      "score": 0.045454545454545456,
+      "status": "answered"
+    },
+    {
+      "case": 21,
+      "mode": "trace",
+      "score": 0.045454545454545456,
+      "status": "answered"
+    }
+  ],
+  "usage": {
+    "attempts": 20,
+    "cache_hits": 0,
+    "cost_usd": "0",
+    "input_tokens": 9147,
+    "latency_ms": 34474.65800005011,
+    "models": [
+      "qwen2.5:7b-instruct-q4_K_M"
+    ],
+    "output_tokens": 170,
+    "statuses": {
+      "ok": 20
+    }
+  }
+}

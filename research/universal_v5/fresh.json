@@ -1,0 +1,52 @@
+[
+  [
+    "user",
+    "The repair receipt shows $17 for hinges. The following day I paid $17 for screws.",
+    [
+      "expense",
+      "expense"
+    ]
+  ],
+  [
+    "assistant",
+    "Would you like reminders? You could try cycling on Friday.",
+    [
+      null,
+      null
+    ]
+  ],
+  [
+    "user",
+    "I didn't pay for the trolley. My office is above the bakery.",
+    [
+      null,
+      "work"
+    ]
+  ],
+  [
+    "user",
+    "The minutes say the inspection is booked for October. I might attend.",
+    [
+      "appointment",
+      "uncertain"
+    ]
+  ],
+  [
+    "user",
+    "My notes: blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank blank ; the sample weighed 18 grams.",
+    [
+      null,
+      null,
+      "measurement"
+    ]
+  ],
+  [
+    "user",
+    "The archive is where I work. I prefer paper maps; I need to renew my card.",
+    [
+      "work",
+      "preference",
+      "task"
+    ]
+  ]
+]
