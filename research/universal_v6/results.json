@@ -1,0 +1,3868 @@
+{
+  "calculation": {
+    "arms": {
+      "subtotal": {
+        "abstentions": 15,
+        "attempts": 0,
+        "cache_hits": 0,
+        "delivered": 51,
+        "eligible": 76,
+        "errors": 0,
+        "failure_inclusive": 0.0,
+        "forgetting_absence_checks": 24,
+        "forgetting_absence_hits": 24,
+        "input_tokens": 0,
+        "latency_ms": 0,
+        "memory_presence_checks": 41,
+        "memory_presence_hits": 0,
+        "n": 15,
+        "nominated": 79,
+        "output_tokens": 0,
+        "score_sum": 0.0,
+        "seconds": 0.0016630999743938446,
+        "words": 0
+      }
+    },
+    "calculation_questions": [],
+    "ingestion": [],
+    "judge": {
+      "attempts": 34,
+      "cache_hits": 31,
+      "cost_usd": "0",
+      "input_tokens": 3881,
+      "latency_ms": 58875.0847002957,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 290,
+      "statuses": {
+        "ok": 34
+      }
+    },
+    "prediction_lock_sha256": "ab88eac061f0d7985f95d943d3f9c0c9aac183717662161e7137f7c52d24bf95",
+    "questions": [
+      {
+        "arm": "subtotal",
+        "delivered": 7,
+        "eligible": 19,
+        "number": 1,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "subtotal",
+        "delivered": 6,
+        "eligible": 7,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "subtotal",
+        "delivered": 7,
+        "eligible": 12,
+        "number": 3,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "subtotal",
+        "delivered": 6,
+        "eligible": 8,
+        "number": 4,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "subtotal",
+        "delivered": 7,
+        "eligible": 11,
+        "number": 5,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "subtotal",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "subtotal",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "subtotal",
+        "delivered": 4,
+        "eligible": 4,
+        "number": 8,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "subtotal",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 9,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "subtotal",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 10,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "subtotal",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "subtotal",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "subtotal",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 13,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "subtotal",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "subtotal",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 15,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      }
+    ],
+    "reader": {
+      "attempts": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "diagnostic_ingestion": {
+    "histories": [
+      {
+        "case": "L01",
+        "db_bytes": 724992,
+        "elapsed_ms": 206.95,
+        "inputs": 487,
+        "legacy": {
+          "case": "L01",
+          "claims": 30,
+          "complete": false,
+          "errors": 1,
+          "processed": 241,
+          "stopped": null,
+          "turns_with_claims": 18,
+          "user_turns": 241
+        },
+        "visible": 487
+      },
+      {
+        "case": "L02",
+        "db_bytes": 720896,
+        "elapsed_ms": 221.03,
+        "inputs": 589,
+        "legacy": {
+          "case": "L02",
+          "claims": 20,
+          "complete": true,
+          "errors": 0,
+          "processed": 293,
+          "stopped": null,
+          "turns_with_claims": 14,
+          "user_turns": 293
+        },
+        "visible": 589
+      },
+      {
+        "case": "L03",
+        "db_bytes": 716800,
+        "elapsed_ms": 189.33,
+        "inputs": 474,
+        "legacy": {
+          "case": "L03",
+          "claims": 20,
+          "complete": false,
+          "errors": 1,
+          "processed": 235,
+          "stopped": null,
+          "turns_with_claims": 13,
+          "user_turns": 235
+        },
+        "visible": 474
+      },
+      {
+        "case": "L04",
+        "db_bytes": 712704,
+        "elapsed_ms": 227.13,
+        "inputs": 483,
+        "legacy": {
+          "case": "L04",
+          "claims": 25,
+          "complete": false,
+          "errors": 4,
+          "processed": 239,
+          "stopped": null,
+          "turns_with_claims": 13,
+          "user_turns": 239
+        },
+        "visible": 483
+      },
+      {
+        "case": "L05",
+        "db_bytes": 307200,
+        "elapsed_ms": 88.66,
+        "inputs": 243,
+        "legacy": {
+          "case": "L05",
+          "claims": 10,
+          "complete": false,
+          "errors": 2,
+          "processed": 121,
+          "stopped": null,
+          "turns_with_claims": 7,
+          "user_turns": 121
+        },
+        "visible": 243
+      },
+      {
+        "case": "L06",
+        "db_bytes": 675840,
+        "elapsed_ms": 182.76,
+        "inputs": 550,
+        "legacy": {
+          "case": "L06",
+          "claims": 40,
+          "complete": false,
+          "errors": 4,
+          "processed": 273,
+          "stopped": null,
+          "turns_with_claims": 20,
+          "user_turns": 273
+        },
+        "visible": 550
+      },
+      {
+        "case": "L07",
+        "db_bytes": 679936,
+        "elapsed_ms": 145.11,
+        "inputs": 466,
+        "legacy": {
+          "case": "L07",
+          "claims": 38,
+          "complete": false,
+          "errors": 2,
+          "processed": 232,
+          "stopped": null,
+          "turns_with_claims": 18,
+          "user_turns": 232
+        },
+        "visible": 466
+      },
+      {
+        "case": "L08",
+        "db_bytes": 716800,
+        "elapsed_ms": 146.13,
+        "inputs": 476,
+        "legacy": {
+          "case": "L08",
+          "claims": 19,
+          "complete": false,
+          "errors": 1,
+          "processed": 236,
+          "stopped": null,
+          "turns_with_claims": 9,
+          "user_turns": 236
+        },
+        "visible": 476
+      },
+      {
+        "case": "L09",
+        "db_bytes": 700416,
+        "elapsed_ms": 186.77,
+        "inputs": 538,
+        "legacy": {
+          "case": "L09",
+          "claims": 26,
+          "complete": false,
+          "errors": 1,
+          "processed": 147,
+          "stopped": "Request limit reached",
+          "turns_with_claims": 12,
+          "user_turns": 267
+        },
+        "visible": 538
+      },
+      {
+        "case": "L10",
+        "db_bytes": 708608,
+        "elapsed_ms": 178.71,
+        "inputs": 476,
+        "legacy": {
+          "case": "L10",
+          "claims": 0,
+          "complete": false,
+          "errors": 0,
+          "processed": 0,
+          "stopped": "Request limit reached",
+          "turns_with_claims": 0,
+          "user_turns": 238
+        },
+        "visible": 476
+      },
+      {
+        "case": "L11",
+        "db_bytes": 77824,
+        "elapsed_ms": 54.23,
+        "inputs": 49,
+        "legacy": {
+          "case": "L11",
+          "claims": 0,
+          "complete": false,
+          "errors": 0,
+          "processed": 0,
+          "stopped": "Request limit reached",
+          "turns_with_claims": 0,
+          "user_turns": 24
+        },
+        "visible": 49
+      },
+      {
+        "case": "L12",
+        "db_bytes": 704512,
+        "elapsed_ms": 236.39,
+        "inputs": 481,
+        "legacy": {
+          "case": "L12",
+          "claims": 0,
+          "complete": false,
+          "errors": 0,
+          "processed": 0,
+          "stopped": "Request limit reached",
+          "turns_with_claims": 0,
+          "user_turns": 239
+        },
+        "visible": 481
+      },
+      {
+        "case": "L13",
+        "db_bytes": 720896,
+        "elapsed_ms": 147.7,
+        "inputs": 493,
+        "legacy": {
+          "case": "L13",
+          "claims": 0,
+          "complete": false,
+          "errors": 0,
+          "processed": 0,
+          "stopped": "Request limit reached",
+          "turns_with_claims": 0,
+          "user_turns": 245
+        },
+        "visible": 493
+      },
+      {
+        "case": "L14",
+        "db_bytes": 692224,
+        "elapsed_ms": 173.64,
+        "inputs": 523,
+        "legacy": {
+          "case": "L14",
+          "claims": 0,
+          "complete": false,
+          "errors": 0,
+          "processed": 0,
+          "stopped": "Request limit reached",
+          "turns_with_claims": 0,
+          "user_turns": 258
+        },
+        "visible": 523
+      }
+    ],
+    "input_tokens": 0,
+    "model_calls": 0,
+    "output_tokens": 0
+  },
+  "locomo": {
+    "arms": {
+      "bm25": {
+        "abstentions": 4,
+        "attempts": 8,
+        "cache_hits": 0,
+        "delivered": 4,
+        "eligible": 11,
+        "errors": 0,
+        "failure_inclusive": 0.07837301587301587,
+        "input_tokens": 4951,
+        "latency_ms": 20404.081299668178,
+        "n": 8,
+        "nominated": 11,
+        "output_tokens": 147,
+        "score_sum": 0.626984126984127,
+        "seconds": 20.619747799937613,
+        "words": 41
+      },
+      "diverse": {
+        "abstentions": 1,
+        "attempts": 0,
+        "cache_hits": 8,
+        "delivered": 5,
+        "eligible": 11,
+        "errors": 0,
+        "failure_inclusive": 0.04252240008053961,
+        "input_tokens": 0,
+        "latency_ms": 0.0,
+        "n": 8,
+        "nominated": 11,
+        "output_tokens": 0,
+        "score_sum": 0.3401792006443169,
+        "seconds": 0.10392830008640885,
+        "words": 224
+      },
+      "hybrid": {
+        "abstentions": 3,
+        "attempts": 8,
+        "cache_hits": 0,
+        "delivered": 4,
+        "eligible": 11,
+        "errors": 0,
+        "failure_inclusive": 0.07142857142857144,
+        "input_tokens": 4819,
+        "latency_ms": 20856.62519990001,
+        "n": 8,
+        "nominated": 11,
+        "output_tokens": 159,
+        "score_sum": 0.5714285714285715,
+        "seconds": 21.080013500060886,
+        "words": 51
+      },
+      "semantic": {
+        "abstentions": 4,
+        "attempts": 8,
+        "cache_hits": 0,
+        "delivered": 4,
+        "eligible": 11,
+        "errors": 0,
+        "failure_inclusive": 0.02443609022556391,
+        "input_tokens": 4607,
+        "latency_ms": 26293.902300065383,
+        "n": 8,
+        "nominated": 11,
+        "output_tokens": 234,
+        "score_sum": 0.19548872180451127,
+        "seconds": 26.604199400288053,
+        "words": 100
+      },
+      "standard": {
+        "abstentions": 7,
+        "attempts": 8,
+        "cache_hits": 0,
+        "delivered": 0,
+        "eligible": 11,
+        "errors": 0,
+        "failure_inclusive": 0.0,
+        "input_tokens": 4723,
+        "latency_ms": 14942.641700152308,
+        "n": 8,
+        "nominated": 11,
+        "output_tokens": 86,
+        "score_sum": 0.0,
+        "seconds": 15.198890800005756,
+        "words": 25
+      },
+      "v5": {
+        "abstentions": 1,
+        "attempts": 8,
+        "cache_hits": 0,
+        "delivered": 5,
+        "eligible": 11,
+        "errors": 0,
+        "failure_inclusive": 0.014653947203452153,
+        "input_tokens": 3707,
+        "latency_ms": 15511.889000190422,
+        "n": 8,
+        "nominated": 11,
+        "output_tokens": 68,
+        "score_sum": 0.11723157762761723,
+        "seconds": 15.955536999739707,
+        "words": 462
+      },
+      "v6": {
+        "abstentions": 1,
+        "attempts": 8,
+        "cache_hits": 0,
+        "delivered": 5,
+        "eligible": 11,
+        "errors": 0,
+        "failure_inclusive": 0.04252240008053961,
+        "input_tokens": 4763,
+        "latency_ms": 33650.753200170584,
+        "n": 8,
+        "nominated": 11,
+        "output_tokens": 407,
+        "score_sum": 0.3401792006443169,
+        "seconds": 33.848443899769336,
+        "words": 224
+      }
+    },
+    "calculation_questions": [],
+    "ingestion": [],
+    "judge": {
+      "attempts": 0,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 0,
+      "latency_ms": 0,
+      "models": [],
+      "output_tokens": 0,
+      "statuses": {}
+    },
+    "prediction_lock_sha256": "2f63ca2791153ebab5fc13a8038079d8073f93d0a23726e5e8141b3ebb9fa2f7",
+    "questions": [
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 1
+      },
+      {
+        "arm": "semantic",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 1
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 1
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 14
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 1
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 1
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v6",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "diverse",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 25
+      },
+      {
+        "arm": "bm25",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "answered",
+        "score": 0.05555555555555555,
+        "words": 36
+      },
+      {
+        "arm": "semantic",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "answered",
+        "score": 0.05263157894736842,
+        "words": 38
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 25
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "answered",
+        "score": 0.013513513513513513,
+        "words": 159
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "answered",
+        "score": 0.015503875968992248,
+        "words": 137
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "answered",
+        "score": 0.015503875968992248,
+        "words": 137
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 4,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.28571428571428575,
+        "words": 2
+      },
+      {
+        "arm": "semantic",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 4,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.28571428571428575,
+        "words": 2
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.045454545454545456,
+        "words": 43
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.1818181818181818,
+        "words": 7
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.1818181818181818,
+        "words": 7
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.28571428571428575,
+        "words": 2
+      },
+      {
+        "arm": "semantic",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.14285714285714285,
+        "words": 10
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.28571428571428575,
+        "words": 2
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.03846153846153846,
+        "words": 50
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.14285714285714285,
+        "words": 10
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.14285714285714285,
+        "words": 10
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 6,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 6,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 6,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 6,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 6,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 39
+      },
+      {
+        "arm": "v6",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 6,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 2
+      },
+      {
+        "arm": "diverse",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 6,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 2
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 7,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 51
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 7,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 21
+      },
+      {
+        "arm": "v5",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 7,
+        "outcome": "answered",
+        "score": 0.019801980198019806,
+        "words": 116
+      },
+      {
+        "arm": "v6",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 7,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 57
+      },
+      {
+        "arm": "diverse",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 7,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 57
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 41
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 10
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 10
+      }
+    ],
+    "reader": {
+      "attempts": 48,
+      "cache_hits": 8,
+      "cost_usd": "0",
+      "input_tokens": 27570,
+      "latency_ms": 131659.89270014688,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 1101,
+      "statuses": {
+        "ok": 48
+      }
+    }
+  },
+  "longmemeval": {
+    "arms": {
+      "bm25": {
+        "abstentions": 6,
+        "attempts": 14,
+        "cache_hits": 0,
+        "delivered": 11,
+        "eligible": 16,
+        "errors": 0,
+        "failure_inclusive": 0.5,
+        "input_tokens": 11253,
+        "latency_ms": 23359.789099893533,
+        "n": 14,
+        "nominated": 19,
+        "output_tokens": 233,
+        "score_sum": 7.0,
+        "seconds": 23.599352900055237,
+        "words": 49
+      },
+      "diverse": {
+        "abstentions": 5,
+        "attempts": 2,
+        "cache_hits": 12,
+        "delivered": 12,
+        "eligible": 16,
+        "errors": 1,
+        "failure_inclusive": 0.35714285714285715,
+        "input_tokens": 1589,
+        "latency_ms": 10287.379699992016,
+        "n": 14,
+        "nominated": 19,
+        "output_tokens": 198,
+        "score_sum": 5.0,
+        "seconds": 10.455270200036466,
+        "words": 34
+      },
+      "hybrid": {
+        "abstentions": 5,
+        "attempts": 12,
+        "cache_hits": 2,
+        "delivered": 11,
+        "eligible": 16,
+        "errors": 1,
+        "failure_inclusive": 0.35714285714285715,
+        "input_tokens": 9672,
+        "latency_ms": 26387.696399819106,
+        "n": 14,
+        "nominated": 19,
+        "output_tokens": 365,
+        "score_sum": 5.0,
+        "seconds": 26.62107970006764,
+        "words": 35
+      },
+      "managed": {
+        "abstentions": 14,
+        "attempts": 1,
+        "cache_hits": 0,
+        "delivered": 0,
+        "eligible": 0,
+        "errors": 13,
+        "failure_inclusive": 0.0,
+        "input_tokens": 352,
+        "latency_ms": 1454.6039000852033,
+        "n": 14,
+        "nominated": 19,
+        "output_tokens": 6,
+        "score_sum": 0.0,
+        "seconds": 1.4958336999407038,
+        "words": 0
+      },
+      "semantic": {
+        "abstentions": 6,
+        "attempts": 14,
+        "cache_hits": 0,
+        "delivered": 10,
+        "eligible": 16,
+        "errors": 1,
+        "failure_inclusive": 0.35714285714285715,
+        "input_tokens": 10812,
+        "latency_ms": 22955.6640998926,
+        "n": 14,
+        "nominated": 19,
+        "output_tokens": 229,
+        "score_sum": 5.0,
+        "seconds": 23.22557689982932,
+        "words": 50
+      },
+      "standard": {
+        "abstentions": 14,
+        "attempts": 14,
+        "cache_hits": 0,
+        "delivered": 0,
+        "eligible": 16,
+        "errors": 0,
+        "failure_inclusive": 0.14285714285714285,
+        "input_tokens": 10910,
+        "latency_ms": 19361.934899934568,
+        "n": 14,
+        "nominated": 19,
+        "output_tokens": 84,
+        "score_sum": 2.0,
+        "seconds": 19.589633600087836,
+        "words": 0
+      },
+      "v5": {
+        "abstentions": 6,
+        "attempts": 14,
+        "cache_hits": 0,
+        "delivered": 12,
+        "eligible": 16,
+        "errors": 0,
+        "failure_inclusive": 0.2857142857142857,
+        "input_tokens": 9937,
+        "latency_ms": 20143.1381002767,
+        "n": 14,
+        "nominated": 19,
+        "output_tokens": 125,
+        "score_sum": 4.0,
+        "seconds": 20.376918599940836,
+        "words": 1962
+      },
+      "v6": {
+        "abstentions": 5,
+        "attempts": 11,
+        "cache_hits": 3,
+        "delivered": 12,
+        "eligible": 16,
+        "errors": 1,
+        "failure_inclusive": 0.35714285714285715,
+        "input_tokens": 8938,
+        "latency_ms": 22573.22250015568,
+        "n": 14,
+        "nominated": 19,
+        "output_tokens": 346,
+        "score_sum": 5.0,
+        "seconds": 22.782108699902892,
+        "words": 34
+      }
+    },
+    "calculation_questions": [],
+    "ingestion": [
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "ms": 98.4,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 487
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "ms": 321.5,
+        "prior": "completed",
+        "readable": 7,
+        "scanned": 589
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "ms": 58.9,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 474
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "ms": 59.5,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 483
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "ms": 47.3,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 243
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "ms": 89.5,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 550
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "ms": 54.3,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 466
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "ms": 58.3,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 476
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "ms": 83.8,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 538
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "ms": 60.2,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 476
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "ms": 35.2,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 49
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "ms": 74.5,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 481
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "ms": 99.2,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 493
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "ms": 79.5,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 523
+      }
+    ],
+    "judge": {
+      "attempts": 15,
+      "cache_hits": 32,
+      "cost_usd": "0",
+      "input_tokens": 2900,
+      "latency_ms": 4703.290699981153,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 30,
+      "statuses": {
+        "ok": 15
+      }
+    },
+    "prediction_lock_sha256": "73f46f78280e56631e54300889f03f4268d2ce31a219976e7f58a6f5e2060d4b",
+    "questions": [
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 1
+      },
+      {
+        "arm": "semantic",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 1
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 1
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 269
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 1
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 1
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 1,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 2,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 3
+      },
+      {
+        "arm": "semantic",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 2,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 2
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 2,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 2
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 2,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 91
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 2,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 4
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 2,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 4
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v6",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "diverse",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 3,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 4,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 4
+      },
+      {
+        "arm": "semantic",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 4,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 4
+      },
+      {
+        "arm": "v5",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 280
+      },
+      {
+        "arm": "v6",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 1
+      },
+      {
+        "arm": "diverse",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 1
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 4,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 21
+      },
+      {
+        "arm": "semantic",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 8
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 8
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 8
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 8
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 5,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 13
+      },
+      {
+        "arm": "semantic",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 13
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 13
+      },
+      {
+        "arm": "v5",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 142
+      },
+      {
+        "arm": "v6",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 13
+      },
+      {
+        "arm": "diverse",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 13
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 6,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 7,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 2
+      },
+      {
+        "arm": "semantic",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 21
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 2
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 252
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 2
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 2
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 8,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 9,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 9,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 9,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 9,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 9,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 386
+      },
+      {
+        "arm": "v6",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 9,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "diverse",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 9,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 9,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 10,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 10,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 2
+      },
+      {
+        "arm": "semantic",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 10,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 2
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 10,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 2
+      },
+      {
+        "arm": "v5",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 10,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 275
+      },
+      {
+        "arm": "v6",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 10,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 2
+      },
+      {
+        "arm": "diverse",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 10,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 2
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 10,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v6",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "diverse",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 11,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 3
+      },
+      {
+        "arm": "semantic",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 3
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 3
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 267
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 3
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 3
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 12,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 13,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 13,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 13,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 13,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 13,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "v6",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 13,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "diverse",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 13,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 13,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "v6",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "diverse",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 14,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      }
+    ],
+    "reader": {
+      "attempts": 82,
+      "cache_hits": 17,
+      "cost_usd": "0",
+      "input_tokens": 63463,
+      "latency_ms": 146523.4287000494,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 1586,
+      "statuses": {
+        "invalid": 4,
+        "ok": 78
+      }
+    }
+  },
+  "memora": {
+    "arms": {
+      "bm25": {
+        "abstentions": 7,
+        "attempts": 15,
+        "cache_hits": 0,
+        "delivered": 23,
+        "eligible": 76,
+        "errors": 1,
+        "failure_inclusive": 0.06666666666666667,
+        "forgetting_absence_checks": 24,
+        "forgetting_absence_hits": 24,
+        "input_tokens": 7495,
+        "latency_ms": 54066.156799905,
+        "memory_presence_checks": 40,
+        "memory_presence_hits": 4,
+        "n": 15,
+        "nominated": 79,
+        "output_tokens": 437,
+        "score_sum": 1.0,
+        "seconds": 54.46766220009886,
+        "words": 130
+      },
+      "diverse": {
+        "abstentions": 3,
+        "attempts": 1,
+        "cache_hits": 14,
+        "delivered": 51,
+        "eligible": 76,
+        "errors": 1,
+        "failure_inclusive": 0.26555555555555554,
+        "forgetting_absence_checks": 24,
+        "forgetting_absence_hits": 24,
+        "input_tokens": 506,
+        "latency_ms": 6122.545100050047,
+        "memory_presence_checks": 38,
+        "memory_presence_hits": 11,
+        "n": 15,
+        "nominated": 79,
+        "output_tokens": 104,
+        "score_sum": 3.9833333333333334,
+        "seconds": 6.338501800200902,
+        "words": 145
+      },
+      "hybrid": {
+        "abstentions": 6,
+        "attempts": 15,
+        "cache_hits": 0,
+        "delivered": 44,
+        "eligible": 76,
+        "errors": 2,
+        "failure_inclusive": 0.17333333333333334,
+        "forgetting_absence_checks": 24,
+        "forgetting_absence_hits": 24,
+        "input_tokens": 7399,
+        "latency_ms": 63346.80780000053,
+        "memory_presence_checks": 37,
+        "memory_presence_hits": 9,
+        "n": 15,
+        "nominated": 79,
+        "output_tokens": 671,
+        "score_sum": 2.6,
+        "seconds": 63.838120399741456,
+        "words": 123
+      },
+      "multipass": {
+        "abstentions": 7,
+        "attempts": 14,
+        "cache_hits": 15,
+        "delivered": 51,
+        "eligible": 76,
+        "errors": 2,
+        "failure_inclusive": 0.11333333333333333,
+        "forgetting_absence_checks": 23,
+        "forgetting_absence_hits": 23,
+        "input_tokens": 3669,
+        "latency_ms": 53443.28190002125,
+        "memory_presence_checks": 37,
+        "memory_presence_hits": 7,
+        "n": 15,
+        "nominated": 79,
+        "output_tokens": 463,
+        "score_sum": 1.7,
+        "seconds": 54.04876539984252,
+        "words": 137
+      },
+      "semantic": {
+        "abstentions": 5,
+        "attempts": 15,
+        "cache_hits": 0,
+        "delivered": 56,
+        "eligible": 76,
+        "errors": 3,
+        "failure_inclusive": 0.1711111111111111,
+        "forgetting_absence_checks": 22,
+        "forgetting_absence_hits": 22,
+        "input_tokens": 7359,
+        "latency_ms": 41291.3898001425,
+        "memory_presence_checks": 35,
+        "memory_presence_hits": 8,
+        "n": 15,
+        "nominated": 79,
+        "output_tokens": 494,
+        "score_sum": 2.5666666666666664,
+        "seconds": 41.692085600225255,
+        "words": 71
+      },
+      "standard": {
+        "abstentions": 12,
+        "attempts": 15,
+        "cache_hits": 0,
+        "delivered": 13,
+        "eligible": 76,
+        "errors": 0,
+        "failure_inclusive": 0.035555555555555556,
+        "forgetting_absence_checks": 24,
+        "forgetting_absence_hits": 24,
+        "input_tokens": 7567,
+        "latency_ms": 48383.23609996587,
+        "memory_presence_checks": 41,
+        "memory_presence_hits": 2,
+        "n": 15,
+        "nominated": 79,
+        "output_tokens": 203,
+        "score_sum": 0.5333333333333333,
+        "seconds": 48.7598076001741,
+        "words": 48
+      },
+      "v5": {
+        "abstentions": 1,
+        "attempts": 15,
+        "cache_hits": 0,
+        "delivered": 51,
+        "eligible": 76,
+        "errors": 0,
+        "failure_inclusive": 0.4066666666666666,
+        "forgetting_absence_checks": 24,
+        "forgetting_absence_hits": 24,
+        "input_tokens": 5409,
+        "latency_ms": 32451.708799693733,
+        "memory_presence_checks": 41,
+        "memory_presence_hits": 19,
+        "n": 15,
+        "nominated": 79,
+        "output_tokens": 180,
+        "score_sum": 6.1,
+        "seconds": 32.84669610019773,
+        "words": 712
+      },
+      "v6": {
+        "abstentions": 3,
+        "attempts": 15,
+        "cache_hits": 0,
+        "delivered": 51,
+        "eligible": 76,
+        "errors": 1,
+        "failure_inclusive": 0.26555555555555554,
+        "forgetting_absence_checks": 24,
+        "forgetting_absence_hits": 24,
+        "input_tokens": 7389,
+        "latency_ms": 64456.483899848536,
+        "memory_presence_checks": 38,
+        "memory_presence_hits": 11,
+        "n": 15,
+        "nominated": 79,
+        "output_tokens": 686,
+        "score_sum": 3.9833333333333334,
+        "seconds": 64.80731080006808,
+        "words": 145
+      }
+    },
+    "calculation_questions": [],
+    "ingestion": [],
+    "judge": {
+      "attempts": 167,
+      "cache_hits": 329,
+      "cost_usd": "0",
+      "input_tokens": 23279,
+      "latency_ms": 283179.5808994211,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 1441,
+      "statuses": {
+        "ok": 167
+      }
+    },
+    "prediction_lock_sha256": "26484607a9b30cf106f9c85329d0a3bc081c5750cd6636bd4e2f673d55e3b80c",
+    "questions": [
+      {
+        "arm": "standard",
+        "delivered": 3,
+        "eligible": 19,
+        "number": 1,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 2,
+        "eligible": 19,
+        "number": 1,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 21
+      },
+      {
+        "arm": "semantic",
+        "delivered": 8,
+        "eligible": 19,
+        "number": 1,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 6,
+        "eligible": 19,
+        "number": 1,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 4
+      },
+      {
+        "arm": "v5",
+        "delivered": 7,
+        "eligible": 19,
+        "number": 1,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 64
+      },
+      {
+        "arm": "v6",
+        "delivered": 7,
+        "eligible": 19,
+        "number": 1,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 4
+      },
+      {
+        "arm": "diverse",
+        "delivered": 7,
+        "eligible": 19,
+        "number": 1,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 4
+      },
+      {
+        "arm": "multipass",
+        "delivered": 7,
+        "eligible": 19,
+        "number": 1,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 1,
+        "eligible": 7,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 1,
+        "eligible": 7,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 7,
+        "eligible": 7,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 6,
+        "eligible": 7,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 6,
+        "eligible": 7,
+        "number": 2,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 57
+      },
+      {
+        "arm": "v6",
+        "delivered": 6,
+        "eligible": 7,
+        "number": 2,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 5
+      },
+      {
+        "arm": "diverse",
+        "delivered": 6,
+        "eligible": 7,
+        "number": 2,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 5
+      },
+      {
+        "arm": "multipass",
+        "delivered": 6,
+        "eligible": 7,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 2,
+        "eligible": 12,
+        "number": 3,
+        "outcome": "abstained",
+        "score": 0.3333333333333333,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 2,
+        "eligible": 12,
+        "number": 3,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 9
+      },
+      {
+        "arm": "semantic",
+        "delivered": 8,
+        "eligible": 12,
+        "number": 3,
+        "outcome": "answered",
+        "score": 0.3333333333333333,
+        "words": 23
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 7,
+        "eligible": 12,
+        "number": 3,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 7,
+        "eligible": 12,
+        "number": 3,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 49
+      },
+      {
+        "arm": "v6",
+        "delivered": 7,
+        "eligible": 12,
+        "number": 3,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "diverse",
+        "delivered": 7,
+        "eligible": 12,
+        "number": 3,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "multipass",
+        "delivered": 7,
+        "eligible": 12,
+        "number": 3,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 9
+      },
+      {
+        "arm": "standard",
+        "delivered": 1,
+        "eligible": 8,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 5
+      },
+      {
+        "arm": "bm25",
+        "delivered": 2,
+        "eligible": 8,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 3
+      },
+      {
+        "arm": "semantic",
+        "delivered": 8,
+        "eligible": 8,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 5
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 5,
+        "eligible": 8,
+        "number": 4,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 6,
+        "eligible": 8,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 56
+      },
+      {
+        "arm": "v6",
+        "delivered": 6,
+        "eligible": 8,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 6
+      },
+      {
+        "arm": "diverse",
+        "delivered": 6,
+        "eligible": 8,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 6
+      },
+      {
+        "arm": "multipass",
+        "delivered": 6,
+        "eligible": 8,
+        "number": 4,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 2,
+        "eligible": 11,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 25
+      },
+      {
+        "arm": "bm25",
+        "delivered": 6,
+        "eligible": 11,
+        "number": 5,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 7,
+        "eligible": 11,
+        "number": 5,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 6,
+        "eligible": 11,
+        "number": 5,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 7,
+        "eligible": 11,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 118
+      },
+      {
+        "arm": "v6",
+        "delivered": 7,
+        "eligible": 11,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 21
+      },
+      {
+        "arm": "diverse",
+        "delivered": 7,
+        "eligible": 11,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 21
+      },
+      {
+        "arm": "multipass",
+        "delivered": 7,
+        "eligible": 11,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 19
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "answered",
+        "score": 0.3333333333333333,
+        "words": 3
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "answered",
+        "score": 0.6666666666666666,
+        "words": 13
+      },
+      {
+        "arm": "v6",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "answered",
+        "score": 0.3333333333333333,
+        "words": 3
+      },
+      {
+        "arm": "diverse",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "answered",
+        "score": 0.3333333333333333,
+        "words": 3
+      },
+      {
+        "arm": "multipass",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 5
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "answered",
+        "score": 0.3333333333333333,
+        "words": 36
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "multipass",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 1,
+        "eligible": 4,
+        "number": 8,
+        "outcome": "answered",
+        "score": 0.2,
+        "words": 18
+      },
+      {
+        "arm": "bm25",
+        "delivered": 3,
+        "eligible": 4,
+        "number": 8,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 4,
+        "eligible": 4,
+        "number": 8,
+        "outcome": "answered",
+        "score": 0.4,
+        "words": 4
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 4,
+        "eligible": 4,
+        "number": 8,
+        "outcome": "answered",
+        "score": 0.6,
+        "words": 35
+      },
+      {
+        "arm": "v5",
+        "delivered": 4,
+        "eligible": 4,
+        "number": 8,
+        "outcome": "answered",
+        "score": 0.6,
+        "words": 62
+      },
+      {
+        "arm": "v6",
+        "delivered": 4,
+        "eligible": 4,
+        "number": 8,
+        "outcome": "answered",
+        "score": 0.4,
+        "words": 4
+      },
+      {
+        "arm": "diverse",
+        "delivered": 4,
+        "eligible": 4,
+        "number": 8,
+        "outcome": "answered",
+        "score": 0.4,
+        "words": 4
+      },
+      {
+        "arm": "multipass",
+        "delivered": 4,
+        "eligible": 4,
+        "number": 8,
+        "outcome": "answered",
+        "score": 0.2,
+        "words": 5
+      },
+      {
+        "arm": "standard",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 9,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 9,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 9,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 4
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 9,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 7
+      },
+      {
+        "arm": "v5",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 9,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 17
+      },
+      {
+        "arm": "v6",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 9,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 4
+      },
+      {
+        "arm": "diverse",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 9,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 4
+      },
+      {
+        "arm": "multipass",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 9,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 10,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 10,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 10,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 10,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 10,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 10,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 10,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "multipass",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 10,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "semantic",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 11,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 12
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "multipass",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 0.25,
+        "words": 23
+      },
+      {
+        "arm": "semantic",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 0.25,
+        "words": 23
+      },
+      {
+        "arm": "v5",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 90
+      },
+      {
+        "arm": "v6",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 0.75,
+        "words": 43
+      },
+      {
+        "arm": "diverse",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 0.75,
+        "words": 43
+      },
+      {
+        "arm": "multipass",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 0.25,
+        "words": 23
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 13,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 13,
+        "outcome": "answered",
+        "score": 0.5,
+        "words": 30
+      },
+      {
+        "arm": "semantic",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 13,
+        "outcome": "answered",
+        "score": 0.25,
+        "words": 13
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 13,
+        "outcome": "answered",
+        "score": 0.5,
+        "words": 30
+      },
+      {
+        "arm": "v5",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 13,
+        "outcome": "answered",
+        "score": 0.75,
+        "words": 38
+      },
+      {
+        "arm": "v6",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 13,
+        "outcome": "answered",
+        "score": 0.25,
+        "words": 13
+      },
+      {
+        "arm": "diverse",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 13,
+        "outcome": "answered",
+        "score": 0.25,
+        "words": 13
+      },
+      {
+        "arm": "multipass",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 13,
+        "outcome": "answered",
+        "score": 0.5,
+        "words": 30
+      },
+      {
+        "arm": "standard",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 14,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 25
+      },
+      {
+        "arm": "semantic",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "v5",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 14,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 33
+      },
+      {
+        "arm": "v6",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 14,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 23
+      },
+      {
+        "arm": "diverse",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 14,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 23
+      },
+      {
+        "arm": "multipass",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "standard",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 15,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "bm25",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 15,
+        "outcome": "answered",
+        "score": 0.25,
+        "words": 19
+      },
+      {
+        "arm": "semantic",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 15,
+        "outcome": "answered",
+        "score": 0.25,
+        "words": 19
+      },
+      {
+        "arm": "hybrid",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 15,
+        "outcome": "answered",
+        "score": 0.25,
+        "words": 19
+      },
+      {
+        "arm": "v5",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 15,
+        "outcome": "answered",
+        "score": 0.75,
+        "words": 67
+      },
+      {
+        "arm": "v6",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 15,
+        "outcome": "answered",
+        "score": 0.25,
+        "words": 19
+      },
+      {
+        "arm": "diverse",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 15,
+        "outcome": "answered",
+        "score": 0.25,
+        "words": 19
+      },
+      {
+        "arm": "multipass",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 15,
+        "outcome": "answered",
+        "score": 0.75,
+        "words": 51
+      }
+    ],
+    "reader": {
+      "attempts": 105,
+      "cache_hits": 29,
+      "cost_usd": "0",
+      "input_tokens": 46793,
+      "latency_ms": 363561.61019962747,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 3238,
+      "statuses": {
+        "invalid": 10,
+        "ok": 95
+      }
+    }
+  },
+  "model_pilot": {
+    "llama3.2:3b": {
+      "after": {
+        "gpu_used_mib": 0,
+        "host_used_mib": 15817,
+        "runner_rss_mib": 165
+      },
+      "bytes": 2019393189,
+      "cases": {
+        "coarse": {
+          "correct": false,
+          "valid": true
+        },
+        "concise": {
+          "cited": true,
+          "correct": true,
+          "valid": true
+        },
+        "reason": {
+          "correct": false,
+          "valid": true
+        }
+      },
+      "details": {
+        "families": [
+          "llama"
+        ],
+        "family": "llama",
+        "format": "gguf",
+        "parameter_size": "3.2B",
+        "parent_model": "",
+        "quantization_level": "Q4_K_M"
+      },
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "license_header": [
+        "LLAMA 3.2 COMMUNITY LICENSE AGREEMENT",
+        "Llama 3.2 Version Release Date: September 25, 2024",
+        ""
+      ],
+      "resident": [],
+      "usage": {
+        "attempts": 3,
+        "cache_hits": 0,
+        "cost_usd": "0",
+        "input_tokens": 269,
+        "latency_ms": 43739.5996999694,
+        "models": [
+          "llama3.2:3b"
+        ],
+        "output_tokens": 66,
+        "statuses": {
+          "ok": 3
+        }
+      }
+    },
+    "qwen2.5:7b-instruct-q4_K_M": {
+      "after": {
+        "gpu_used_mib": 4115,
+        "host_used_mib": 16931,
+        "runner_rss_mib": 163
+      },
+      "bytes": 4683087332,
+      "cases": {
+        "coarse": {
+          "correct": true,
+          "valid": true
+        },
+        "concise": {
+          "cited": true,
+          "correct": true,
+          "valid": true
+        },
+        "reason": {
+          "correct": false,
+          "valid": true
+        }
+      },
+      "details": {
+        "families": [
+          "qwen2"
+        ],
+        "family": "qwen2",
+        "format": "gguf",
+        "parameter_size": "7.6B",
+        "parent_model": "",
+        "quantization_level": "Q4_K_M"
+      },
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "license_header": [
+        "Apache License",
+        "                           Version 2.0, January 2004",
+        "                        http://www.apache.org/licenses/"
+      ],
+      "resident": [
+        {
+          "context_length": 4096,
+          "name": "qwen2.5:7b-instruct-q4_K_M",
+          "size_vram": 4199263764
+        }
+      ],
+      "usage": {
+        "attempts": 3,
+        "cache_hits": 0,
+        "cost_usd": "0",
+        "input_tokens": 241,
+        "latency_ms": 17970.400199876167,
+        "models": [
+          "qwen2.5:7b-instruct-q4_K_M"
+        ],
+        "output_tokens": 42,
+        "statuses": {
+          "ok": 3
+        }
+      }
+    },
+    "qwen3:4b": {
+      "after": {
+        "gpu_used_mib": 0,
+        "host_used_mib": 16181,
+        "runner_rss_mib": 166
+      },
+      "bytes": 2497293931,
+      "cases": {
+        "coarse": {
+          "correct": false,
+          "reason": "Provider response was incomplete or refused",
+          "valid": false
+        },
+        "concise": {
+          "correct": false,
+          "reason": "Provider response was incomplete or refused",
+          "valid": false
+        },
+        "reason": {
+          "correct": false,
+          "reason": "Provider response was incomplete or refused",
+          "valid": false
+        }
+      },
+      "details": {
+        "families": [
+          "qwen3"
+        ],
+        "family": "qwen3",
+        "format": "gguf",
+        "parameter_size": "4.0B",
+        "parent_model": "",
+        "quantization_level": "Q4_K_M"
+      },
+      "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "license_header": [
+        "Apache License",
+        "                           Version 2.0, January 2004",
+        "                        http://www.apache.org/licenses/"
+      ],
+      "resident": [],
+      "usage": {
+        "attempts": 3,
+        "cache_hits": 0,
+        "cost_usd": "0",
+        "input_tokens": 247,
+        "latency_ms": 52474.24979985226,
+        "models": [
+          "qwen3:4b"
+        ],
+        "output_tokens": 576,
+        "statuses": {
+          "invalid": 3
+        }
+      }
+    }
+  }
+}
