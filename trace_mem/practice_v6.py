@@ -23,7 +23,7 @@ def open_practice(root):
     return Practice(root)
 
 
-def action(store,p,models):
+def action(store,p,models,*,source="practice:owner"):
     op=p.get("op")
     if op=="pending":
         return {"pending":store.pending()}
@@ -49,7 +49,7 @@ def action(store,p,models):
             store.grant(ACTOR,label,True,True,True)
         if op=="forget":
             return store.propose(ACTOR,op,label,None,None,None,None,"practice:request")
-        return store.propose(ACTOR,"add" if op=="propose" else "correct",label,value,str(day),None,"permanent","practice:owner")
+        return store.propose(ACTOR,"add" if op=="propose" else "correct",label,value,str(day),None,"permanent",source)
     if op not in ("history","ask"):
         raise ValueError("Unknown practice action")
     if op=="history":

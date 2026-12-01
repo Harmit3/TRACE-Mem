@@ -1,0 +1,10 @@
+{
+  "manifest_version":3,"name":"TRACE-Mem Practice","version":"1.0.0",
+  "description":"Review fictional memories, share approved versions and prepare a prompt for manual paste.",
+  "key":"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApXWwZXWXzguZfweO6ItnYtur8c0bIVem3jtPy+FnQ0onIhu0JHF8GrJkBLxkjfeatM8vlckTAtOI1mWlubhNwh4z54Ki699vsqOo+JnAd1BNLr68FxgdUzgPLoDN4/U+Jmn4O4QiuRbl/dLlgNAEfsN8TVGD2+lYSD3Z+CCxsjFoJzEG5J+nhVjcU2uwA2l5SWkNu9ZOBFKuQJlnPrQlfXl1nWV36ZJixCaaw9QhZKVsvqcfoGYJ3x6y146IVWTiV2qg6R6X99HgcZaT87OWlHg0qqnIIK2UA4BrMNYZhUoGZf05zjm8RxQeGAwv6OX1d8bXXI5Q4CRMEyPUzxFp6wIDAQAB",
+  "permissions":["contextMenus","storage"],
+  "host_permissions":["http://127.0.0.1/*"],
+  "content_security_policy":{"extension_pages":"script-src 'self'; object-src 'none'; connect-src http://127.0.0.1:38761"},
+  "action":{"default_title":"Open TRACE-Mem Practice"},
+  "background":{"service_worker":"worker.js"}
+}

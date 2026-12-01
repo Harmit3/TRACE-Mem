@@ -62,4 +62,6 @@ An opt-in Universal V4 practice inspector accepts new fictional messages. Its co
 
 ## Optional local MCP integration
 
+For a shared browser and coding-agent practice profile, start the [Universal Extension V1 walkthrough](docs/extension/README.md). It includes the Windows bridge launcher, unpacked extension, reviewed version sharing and a manual prompt preview.
+
 Compatible agents can share a dedicated fictional practice profile through a local stdio service. Each client receives explicit label grants, and a trusted administrator reviews proposals, corrections and forgetting. See the [installation, client configurations and two-agent rehearsal](docs/mcp/README.md).
