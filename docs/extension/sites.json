@@ -1,0 +1,18 @@
+{
+  "chatgpt.com": {
+    "error": "TimeoutError",
+    "paste_matched": false
+  },
+  "chat.deepseek.com": {
+    "error": "TimeoutError",
+    "paste_matched": false
+  },
+  "claude.ai": {
+    "error": "TimeoutError",
+    "paste_matched": false
+  },
+  "gemini.google.com": {
+    "http": 200,
+    "paste_matched": false
+  }
+}

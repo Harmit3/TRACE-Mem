@@ -8,6 +8,7 @@ import sqlite3
 from uuid import uuid4
 
 from trace_mem.memory import Fact, Source, TemporalMemory
+from trace_mem.source_v6 import occurrence_fields
 
 
 LABEL = r"[a-z][a-z0-9 _-]{0,63}"
@@ -48,6 +49,7 @@ def bind(root, agent):
 
 
 class Practice:
+    occurrence_grants = False
     def __init__(self, root):
         self.file = Path(root).resolve() / "practice.sqlite3"
         if not self.file.is_file():
@@ -83,6 +85,8 @@ class Practice:
             # Filter permissions and validity before reading any payload into the process.
             clauses = ["g.agent=?", "g.can_read=1"]
             args = [agent]
+            if self.occurrence_grants and agent != "practice-ui":
+                clauses.append("EXISTS(SELECT 1 FROM shares WHERE shares.agent=g.agent AND shares.id=f.id)")
             if mode == "history" or cutoff < today:
                 clauses.append("g.history=1")
             if mode != "history":
@@ -177,6 +181,5 @@ class Practice:
         if correction:
             prior, = memory.retrieve("practice", label, as_of=date.fromisoformat(old["start"]))
             db.execute("UPDATE facts SET end=? WHERE id=?", (prior.valid_to.isoformat(), old["id"]))
-        db.execute("INSERT INTO facts VALUES(?,?,?,?,?,?,?,?,?)",
-                   (new.fact_id, label, new.value, p["start"], p["end"], observed.isoformat(),
-                    new.source.reference, p["agent"], p["kind"]))
+        db.execute("INSERT INTO facts VALUES(:id,:label,:value,:start,:end,:observed,:source,:agent,:kind)",
+                   occurrence_fields(new,p["agent"]) | {"label":label,"kind":p["kind"]})

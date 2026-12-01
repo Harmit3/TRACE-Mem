@@ -10,6 +10,15 @@ import sqlite3
 from trace_mem.memory import Fact,Source
 
 
+def occurrence_fields(fact, speaker, offset=0):
+    """Serialize a reviewed verbatim occurrence for a transaction in either store."""
+    if type(offset) is not int or offset < 0:
+        raise ValueError("Invalid source offset")
+    return dict(id=fact.fact_id, source=fact.source.reference, agent=speaker, value=fact.value,
+                observed=str(fact.source.observed_on), start=str(fact.valid_from),
+                end=str(fact.valid_to) if fact.valid_to else None, offset=offset)
+
+
 class Occurrences:
     def __init__(self,path):
         self.path=Path(path)
@@ -59,10 +68,9 @@ class Occurrences:
                 stop=min(total,pos+batch)
                 for fact,speaker,offset in records[pos:stop]:
                     if fact.fact_id in allow:
-                        db.execute("INSERT INTO occurrence SELECT ?,?,?,?,?,?,?,? WHERE NOT EXISTS("
-                                   "SELECT 1 FROM denied WHERE source=?)",
-                                   (fact.fact_id,fact.source.reference,speaker,fact.value,str(fact.source.observed_on),
-                                    str(fact.valid_from),str(fact.valid_to) if fact.valid_to else None,offset,fact.source.reference))
+                        db.execute("INSERT INTO occurrence SELECT :id,:source,:agent,:value,:observed,:start,:end,:offset "
+                                   "WHERE NOT EXISTS(SELECT 1 FROM denied WHERE source=:source)",
+                                   occurrence_fields(fact,speaker,offset))
                 db.execute("UPDATE run SET pos=? WHERE id=1",(stop,))
             batches+=1
 
