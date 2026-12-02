@@ -30,6 +30,8 @@ async function start() {
   if ((await (await fetch("/api/session")).json()).v6) {
     if(models.includes("qwen2.5:7b-instruct-q4_K_M"))el("model").value="qwen2.5:7b-instruct-q4_K_M";
     el("mode").add(new Option("V6 · concise cited answer","v6"));
+    el("mode").add(new Option("V7 experimental context","v7"));
+    el("mode").add(new Option("V7 comparison with memory off","v7-off"));
     const link=document.createElement("a"); link.href="/practice-v6"; link.textContent="Persistent practice";
     document.querySelector("nav").append(link);
   }
@@ -52,7 +54,7 @@ async function start() {
       if(expected){
         const normalize = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
         result.expected=expected;
-        result.passed=data.mode==="v6" ? normalize(result.answer)===normalize(expected) : result.answer.toLowerCase().includes(expected.toLowerCase());
+        result.passed=["v6","v7","v7-off"].includes(data.mode) ? normalize(result.answer)===normalize(expected) : result.answer.toLowerCase().includes(expected.toLowerCase());
       }
       report={settings:data,...result};
       el("out").replaceChildren(); el("timeline").replaceChildren();
@@ -61,9 +63,10 @@ async function start() {
       line(out,"p","Model answer · "+result.answer);
       line(out,"p","Expected · "+(result.expected??(data.task==="custom"?"Unscored":"Abstain"))+" · "+(result.passed===null?"Unscored":result.passed?"Pass":"Fail"));
       line(out,"p",result.usage.input_tokens+" input tokens · "+result.usage.output_tokens+" output tokens · "+result.elapsedMs+" ms total · "+result.retrievalMs+" ms retrieval · "+result.storageBytes+" database bytes");
+      line(out,"p",result.messages+" original messages / "+result.historyBytes+" stored text bytes");
       line(out,"h3","Evidence at "+result.questionDate);
       line(out,"p",result.selection+". "+result.eligible+" messages eligible; "+result.included.length+" fit the selected context. A subtotal covers only counted entries.");
-      for(const e of result.included)line(out,"p",e.id+" · "+(e.cited?"Cited · ":"")+e.message);
+      for(const e of result.included)line(out,"p",e.id+" · "+(e.cited?"Cited · ":"")+e.message+(e.reason?" ("+e.reason+")":""));
       for(const e of result.timeline)line(el("timeline"),"p","#"+e.order+" · "+e.message+" · observed "+e.observed+" · effective "+e.effective+(e.end?" until "+e.end:"")+" · "+(e.eligible?"eligible":"excluded by date or forgetting")+" · rules: "+(e.rules.join(", ")||"no selection"));
       el("results").hidden=false;el("status").textContent="Complete";
       el("results").scrollIntoView({behavior:"smooth"});

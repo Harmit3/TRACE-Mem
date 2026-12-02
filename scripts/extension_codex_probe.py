@@ -8,8 +8,8 @@ import sys
 from tempfile import TemporaryDirectory
 from scripts.extension_pilot import OUT, serving
 
-async def probe(folder):
-    profile=(OUT/"profiles/owner").resolve()
+async def probe(folder, profile=None):
+    profile=Path(profile or OUT/"profiles/owner").resolve()
     folder=Path(folder)
     cli=shutil.which("codex")
     if not cli:
@@ -61,7 +61,7 @@ async def probe(folder):
                     return None
                 rows=find(result)
                 if rows is None or len(rows)!=expected:raise ValueError("Unexpected MCP output fields: "+str(list(result)))
-            print("PASS real Codex app-server read approved project and abstained after forgetting; zero model turns.")
+            print("PASS real Codex app-server read approved project and returned no accessible visit; zero model turns.")
     finally:
         if proc.returncode is None: proc.terminate()
         await proc.wait()

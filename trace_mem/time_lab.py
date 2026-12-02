@@ -17,7 +17,7 @@ from trace_mem.universal_v4 import clauses,classify
 from trace_mem.universal_v5 import NativeProvider
 
 START=date(2000,1,1)
-DAYS={"month":30,"year":365,"5years":1826,"10years":3652}
+DAYS={"month":30,"year":365,"5years":1826,"10years":3652,"20years":7305}
 
 
 def trajectory(seed,count,horizon):
@@ -90,6 +90,8 @@ def evaluate(path,p,provider):
     if not isinstance(q,str) or not 0<len(q.strip())<=700:
         raise ValueError("Enter a question of up to 700 characters")
     mode=p["mode"]
+    if mode in ("v7","v7-off") and (custom or any(r[1]=="owner" for r in rows)):
+        raise ValueError("V7 is limited to built-in fictional histories because the experimental reader followed a stored instruction in testing.")
     pool=[]
     timeline=[]
     for seq,kind,text,obs,effective,end in rows:
@@ -98,34 +100,49 @@ def evaluate(path,p,provider):
             timeline.append(dict(order=seq,message=text or "[forgotten]",observed=obs,effective=effective,end=end,
                 eligible=ok,category=kind,rules=[k for s in clauses(text or "",str(seq),"user") if (k:=classify(s))]))
         if ok:
-            pool.append(Fact(str(seq),"simulation","utterance",text,Source(date.fromisoformat(obs),str(seq)),date.fromisoformat(effective)))
+            pool.append(Fact(str(seq),"simulation","utterance",text,Source(date.fromisoformat(obs),str(seq)),date.fromisoformat(effective),date.fromisoformat(end) if end else None))
+    reasons={}
     if mode=="standard":
         ranked=reversed(pool)
     elif mode=="rag":
         ranked=bm25(q,pool)
-    elif mode in ("trace","v6"):
+    elif mode=="v7-off":
+        ranked=[]
+    elif mode in ("trace","v6","v7"):
         scores={}
         for part in subqueries(q):
             for i,f in enumerate(bm25(part,pool)):
                 scores[f]=scores.get(f,0)+1/(61+i)
         ranked=sorted(scores,key=lambda f:-scores[f])
+        if mode=="v7":
+            for rank,f in enumerate(ranked[:8],1):
+                overlap=sorted(set(re.findall(r"\w+",q.lower())) & set(re.findall(r"\w+",f.value.lower())))
+                reasons[f.fact_id]=f"Rank {rank} by fused question-part scores; shared words: "+(", ".join(overlap) or "none")
+
     else:
         raise ValueError("Unknown mode")
     selected=trim(SimpleNamespace(text=q),ranked,2600,8)
     retrieval=perf_counter()-start
-    if mode=="v6":
+    if mode in ("v7","v7-off"):
+        from trace_mem.context_v7 import respond
+        text, delivered = respond(provider,q,at,selected,budget=3000,require_evidence=mode!="v7-off")
+        selected = [f for f in selected if any(r["id"] == f.fact_id for r in delivered)]
+        result = SimpleNamespace(text=text,citations=())
+    elif mode=="v6":
         from trace_mem.reader_v6 import synthesize
         result=synthesize(provider,q,selected,at)
     else:
         result=answer(provider,q,selected,at,"reasoning" if mode=="trace" else "short")
     response=result.text or "Insufficient authorized evidence."
     passed=None if custom else result.text is None if expected is None else bool(re.search(re.escape(expected)+r"(?!\w)",response,re.I))
-    if mode=="v6" and not custom and expected is not None:
+    if mode in ("v6","v7","v7-off") and not custom and expected is not None:
         normalize=lambda s: " ".join(re.findall(r"[\w$]+",s.casefold()))
         passed=normalize(response)==normalize(expected)
     return dict(question=q,questionDate=str(at),expected=expected,answer=response,passed=passed,timeline=timeline,
-        included=[dict(id=f.fact_id,message=f.value,cited=f.fact_id in result.citations) for f in selected],
+        included=[dict(id=f.fact_id,message=f.value,reason=reasons.get(f.fact_id),cited=f.fact_id in result.citations) for f in selected],
         selection={"standard":"Most recent eligible messages","rag":"BM25 word relevance","trace":"BM25 rank fusion across question parts",
+                   "v7-off":"Same V7 reader with all memory withheld",
+                   "v7":"Time-eligible passages ranked across question parts and packed with dated source IDs",
                    "v6":"Eligible saved passages ranked by query parts; answer assembled from cited source spans"}[mode],
         messages=len(rows),historyBytes=sum(len((r[2] or "").encode()) for r in rows),eligible=len(pool),
         storageBytes=path.stat().st_size,retrievalMs=round(retrieval*1000,1),elapsedMs=round((perf_counter()-start)*1000,1),usage=provider.stats())
