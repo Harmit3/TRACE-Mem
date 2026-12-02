@@ -64,8 +64,10 @@ class SharedPractice(Practice):
         return {"status":"Shared selected versions" if ids else "Access revoked"}
 
 
-def open_shared(root):
+def open_shared(root, *, release=False):
     root=Path(root)
+    if (root/"rc-fictional-profile").exists() and not release:
+        raise ValueError("Open the protected RC profile from its release launcher.")
     marker=root/"extension-practice-v1"
     if not root.exists():
         initialize(root)
@@ -141,7 +143,7 @@ class Handler(BaseHTTPRequestHandler):
             if owner:
                 op=p.get("op")
                 if op=="status":
-                    result={"status":"Connected"}
+                    result={"status":"Connected","local_reader":"reviewed lookup" if getattr(s,"release_desk",False) else "V5"}
                 elif op=="share":
                     result=s.store.share(p["client"],p["label"],p["ids"])
                 elif op=="siteGrantBatch":
@@ -153,6 +155,10 @@ class Handler(BaseHTTPRequestHandler):
                 elif op=="recall":
                     day=date.fromisoformat(p["date"]).isoformat()
                     result=s.store.read(ACTOR,"recall",p["label"],day,1)
+                elif op=="ask" and getattr(s,"release_desk",False):
+                    day=date.fromisoformat(p["date"]).isoformat()
+                    rows=s.store.read(ACTOR,"recall",p["label"],day,1)["evidence"]
+                    result=dict(answer=rows[0]["value"] if rows else None,citations=[r["id"] for r in rows],usage={"input_tokens":0,"output_tokens":0})
                 elif op=="ask":
                     from trace_mem.providers import ProviderError
                     try:
@@ -168,7 +174,10 @@ class Handler(BaseHTTPRequestHandler):
                 else:
                     raise ValueError("Unknown owner operation")
             else:
-                from trace_mem.mcp_server import execute
+                try:
+                    from trace_mem.mcp_server import execute
+                except ImportError:
+                    return self.reply(503,{"error":"Install requirements-mcp.txt in the bridge Python environment and restart."})
                 result=execute(s.store,agent,p["name"],p["arguments"])
             return self.reply(200,result)
         except (ValueError,KeyError,TypeError,OverflowError,RecursionError):

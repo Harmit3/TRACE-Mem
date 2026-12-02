@@ -1,0 +1,182 @@
+[
+  {
+    "distribution": "annotated-types",
+    "pin": "0.8.0",
+    "installed": "0.8.0",
+    "license_metadata": "MIT"
+  },
+  {
+    "distribution": "anyio",
+    "pin": "4.16.0",
+    "installed": "4.16.0",
+    "license_metadata": "MIT"
+  },
+  {
+    "distribution": "attrs",
+    "pin": "26.1.0",
+    "installed": "26.1.0",
+    "license_metadata": "MIT"
+  },
+  {
+    "distribution": "certifi",
+    "pin": "2026.11.20",
+    "installed": "2026.11.20",
+    "license_metadata": "Mozilla Public License 2.0 (MPL 2.0)"
+  },
+  {
+    "distribution": "cffi",
+    "pin": "2.1.1",
+    "installed": "2.1.1",
+    "license_metadata": "MIT-0"
+  },
+  {
+    "distribution": "click",
+    "pin": "8.5.1",
+    "installed": "8.5.1",
+    "license_metadata": "BSD-3-Clause"
+  },
+  {
+    "distribution": "cryptography",
+    "pin": "50.0.2",
+    "installed": "50.0.2",
+    "license_metadata": "Apache-2.0 OR BSD-3-Clause"
+  },
+  {
+    "distribution": "h11",
+    "pin": "0.16.0",
+    "installed": "0.16.0",
+    "license_metadata": "MIT License"
+  },
+  {
+    "distribution": "httpcore",
+    "pin": "1.0.9",
+    "installed": "1.0.9",
+    "license_metadata": "BSD-3-Clause"
+  },
+  {
+    "distribution": "httpx",
+    "pin": "0.29.0",
+    "installed": "0.29.0",
+    "license_metadata": "BSD-3-Clause"
+  },
+  {
+    "distribution": "httpx-sse",
+    "pin": "0.4.3",
+    "installed": "0.4.3",
+    "license_metadata": "MIT"
+  },
+  {
+    "distribution": "idna",
+    "pin": "3.20",
+    "installed": "3.20",
+    "license_metadata": "BSD-3-Clause"
+  },
+  {
+    "distribution": "jsonschema",
+    "pin": "4.26.0",
+    "installed": "4.26.0",
+    "license_metadata": "MIT"
+  },
+  {
+    "distribution": "jsonschema-specifications",
+    "pin": "2025.9.1",
+    "installed": "2025.9.1",
+    "license_metadata": "MIT"
+  },
+  {
+    "distribution": "mcp",
+    "pin": "1.30.0",
+    "installed": "1.30.0",
+    "license_metadata": "MIT License"
+  },
+  {
+    "distribution": "pycparser",
+    "pin": "3.12",
+    "installed": "3.12",
+    "license_metadata": "BSD-3-Clause"
+  },
+  {
+    "distribution": "pydantic",
+    "pin": "2.14.4",
+    "installed": "2.14.4",
+    "license_metadata": "MIT"
+  },
+  {
+    "distribution": "pydantic-settings",
+    "pin": "2.16.3",
+    "installed": "2.16.3",
+    "license_metadata": "MIT"
+  },
+  {
+    "distribution": "pydantic_core",
+    "pin": "2.50.5",
+    "installed": "2.50.5",
+    "license_metadata": "MIT"
+  },
+  {
+    "distribution": "PyJWT",
+    "pin": "2.15.1",
+    "installed": "2.15.1",
+    "license_metadata": "MIT"
+  },
+  {
+    "distribution": "python-dotenv",
+    "pin": "1.2.4",
+    "installed": "1.2.4",
+    "license_metadata": "BSD-3-Clause"
+  },
+  {
+    "distribution": "python-multipart",
+    "pin": "0.0.34",
+    "installed": "0.0.34",
+    "license_metadata": "Apache-2.0"
+  },
+  {
+    "distribution": "pywin32",
+    "pin": "312",
+    "installed": "312",
+    "license_metadata": "Python Software Foundation License"
+  },
+  {
+    "distribution": "referencing",
+    "pin": "0.37.0",
+    "installed": "0.37.0",
+    "license_metadata": "MIT"
+  },
+  {
+    "distribution": "rpds-py",
+    "pin": "2026.9.1",
+    "installed": "2026.9.1",
+    "license_metadata": "MIT"
+  },
+  {
+    "distribution": "sse-starlette",
+    "pin": "3.7.1",
+    "installed": "3.7.1",
+    "license_metadata": "BSD-3-Clause"
+  },
+  {
+    "distribution": "starlette",
+    "pin": "1.10.0",
+    "installed": "1.10.0",
+    "license_metadata": "BSD-3-Clause"
+  },
+  {
+    "distribution": "typing-inspection",
+    "pin": "0.4.5",
+    "installed": "0.4.5",
+    "license_metadata": "MIT"
+  },
+  {
+    "distribution": "typing_extensions",
+    "pin": "4.16.0",
+    "installed": "4.16.0",
+    "license_metadata": "PSF-2.0"
+  },
+  {
+    "distribution": "uvicorn",
+    "pin": "0.54.0",
+    "installed": "0.54.0",
+    "license_metadata": "BSD-3-Clause"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "task": "binder",
+    "reads": 0,
+    "answer": [
+      "\"binder label\""
+    ],
+    "usage": {
+      "input_tokens": 2050,
+      "cached_input_tokens": 4,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 6,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "task": "workshop",
+    "reads": 1,
+    "answer": [
+      "The workshop room is garnet."
+    ],
+    "usage": {
+      "input_tokens": 2493,
+      "cached_input_tokens": 4,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 33,
+      "reasoning_output_tokens": 0
+    }
+  }
+]

@@ -1,5 +1,12 @@
 # TRACE-Mem
 
+## Universal release candidate
+
+On Windows, extract the source package and run **Start TRACE-Mem.cmd**. The desk, browser extension and scoped MCP clients share one protected fictional profile. The release keeps the learned controller and research readers available under their measured conditions. Independent human validation remains pending.
+
+[Beginner installation and recovery guide](research/universal_rc/guide.md) · [Capability and acceptance matrix](research/universal_rc/acceptance.md) · [Consolidated scientific report](research/universal_rc/report.md) · [Independent study protocol](research/universal_rc/protocol.md)
+
+
 When should an assistant spend an extra model call to check a memory update? TRACE-Mem combines a temporal fact store, frozen verification controllers and a local conversational Workspace. The research compares policies that can change the very conflicts they will encounter later.
 
 **Research source 1.2.0 · Private Windows research beta 0.42.2**

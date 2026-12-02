@@ -17,3 +17,6 @@ __pycache__/
 *.key
 /memory.json
 /memory.json.tmp
+.rc-env/
+*.dpapi
+reviewed-history.json
