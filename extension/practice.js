@@ -21,7 +21,12 @@ async function api(op,fields={}){
 }
 function label(){return $("label").value.trim();}
 async function pair(){
-  await api("status");$("connection").textContent="Connected";$("connection").dataset.ready=true;
+  const mode=await api("status");
+  const lookup=mode.local_reader==="reviewed lookup";
+  $("readerTitle").textContent=lookup?"Look up an approved version":"Ask a local model";
+  $("modelChoice").hidden=lookup;
+  $("ask").textContent=lookup?"Show value at selected date":"Select evidence with V5";
+  $("connection").textContent="Connected";$("connection").dataset.ready=true;
 }
 $("connect").onclick=safe(async()=>{code=$("code").value.trim();await pair();await chrome.storage.session.set({code});$("code").value="";$("status").textContent="Connected to local practice";});
 async function pending(){

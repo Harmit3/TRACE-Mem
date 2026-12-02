@@ -57,7 +57,7 @@ def check_sites(ctx,preview,out):
     (out/"sites.json").write_text(json.dumps(results,indent=2)+"\n")
 
 
-def run(python,channel,out,sites=False,owner_fixture=None):
+def run(python,channel,out,sites=False,owner_fixture=None,service=bridge):
     with TemporaryDirectory() as temp,sync_playwright() as driver:
         base=Path(temp)
         profile=base/"fiction"
@@ -82,7 +82,7 @@ def run(python,channel,out,sites=False,owner_fixture=None):
                 page.locator("#versions input").first.wait_for()
                 for box in page.locator("#versions input").all(): box.check()
                 click("share");status("Shared selected versions")
-            with bridge(python,profile) as code:
+            with service(python,profile) as code:
                 pair(code);page.locator("#label").fill("workshop budget")
                 propose("propose","The workshop allowance is 36 crowns.","2024-01-01")
                 assert not mcp(python,profile,"recall","workshop budget")
@@ -110,7 +110,7 @@ def run(python,channel,out,sites=False,owner_fixture=None):
                 page.locator("#date").fill(date.today().isoformat())
                 click("ask")
                 expect(page.locator("#answer")).to_contain_text("58 crowns",timeout=120000)
-            with bridge(python,profile) as code:
+            with service(python,profile) as code:
                 pair(code)
                 assert "58 crowns" in mcp(python,profile,"recall","workshop budget")[0]["value"]
                 assert "36 crowns" in mcp(python,profile,"recall","workshop budget","2024-02-01")[0]["value"]

@@ -23,7 +23,7 @@ def open_practice(root):
     return Practice(root)
 
 
-def action(store,p,models,*,source="practice:owner"):
+def action(store,p,models,*,source="practice:owner",kind="permanent",expires=None):
     op=p.get("op")
     if op=="pending":
         return {"pending":store.pending()}
@@ -41,6 +41,12 @@ def action(store,p,models,*,source="practice:owner"):
         if op!="forget":
             value=p.get("text")
             day=date.fromisoformat(p["date"])
+            if kind not in ("permanent","temporary","uncertain") or (kind=="temporary") != bool(expires):
+                raise ValueError("Temporary events require an exclusive end date.")
+            if expires and date.fromisoformat(expires)<=day:
+                raise ValueError("Expiry must follow the effective date.")
+            if kind=="temporary" and op=="correct":
+                raise ValueError("Use a separate event label for temporary visits.")
             if not isinstance(value,str) or not value.strip() or not value.isprintable() or len(value)>240 or day>date.today():
                 raise ValueError("Use a printable fictional passage of 1 to 240 characters and a valid past or current date")
         with store.transaction() as db:
@@ -49,7 +55,7 @@ def action(store,p,models,*,source="practice:owner"):
             store.grant(ACTOR,label,True,True,True)
         if op=="forget":
             return store.propose(ACTOR,op,label,None,None,None,None,"practice:request")
-        return store.propose(ACTOR,"add" if op=="propose" else "correct",label,value,str(day),None,"permanent",source)
+        return store.propose(ACTOR,"add" if op=="propose" else "correct",label,value,str(day),expires,kind,source)
     if op not in ("history","ask"):
         raise ValueError("Unknown practice action")
     if op=="history":

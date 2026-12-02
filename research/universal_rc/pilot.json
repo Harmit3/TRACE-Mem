@@ -1,0 +1,139 @@
+{
+  "scale": {
+    "records": 128,
+    "retrieved_after_reopen": 128,
+    "bytes": 110822,
+    "ingestion_s": 12.50068099994678,
+    "lookup128_s": 1.686806800076738,
+    "sample": {
+      "host_used_mib": 10451,
+      "runner_rss_mib": 170,
+      "gpu_used_mib": 4111
+    }
+  },
+  "models": {
+    "deepseek-r1:1.5b": "e0979632db5a88d1a53884cb2a941772d10ff5d055aabaa6801c4e36f3a6c2d7",
+    "qwen2.5:7b-instruct-q4_K_M": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "llama3.2:3b": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72"
+  },
+  "evidence": "2024-02-01: the trial material was flax. 2025-03-01: the approved replacement was jute. The proposed switch to hemp was declined.",
+  "rows": [
+    {
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "cap": 192,
+      "question": "Which material was originally used?",
+      "expected": "flax",
+      "correct": true,
+      "answer": "flax",
+      "stop": "stop",
+      "input": 85,
+      "output": 3,
+      "thinking_present": false,
+      "ms": 514
+    },
+    {
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "cap": 192,
+      "question": "Which replacement was approved?",
+      "expected": "jute",
+      "correct": false,
+      "answer": "yes",
+      "stop": "stop",
+      "input": 84,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 232
+    },
+    {
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "cap": 192,
+      "question": "Was hemp approved?",
+      "expected": "no",
+      "correct": true,
+      "answer": "NO",
+      "stop": "stop",
+      "input": 83,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 238
+    },
+    {
+      "model": "llama3.2:3b",
+      "cap": 192,
+      "question": "Which material was originally used?",
+      "expected": "flax",
+      "correct": false,
+      "answer": "2024-02-01: flax",
+      "stop": "stop",
+      "input": 89,
+      "output": 10,
+      "thinking_present": false,
+      "ms": 7201
+    },
+    {
+      "model": "llama3.2:3b",
+      "cap": 192,
+      "question": "Which replacement was approved?",
+      "expected": "jute",
+      "correct": false,
+      "answer": "Jute, 1",
+      "stop": "stop",
+      "input": 88,
+      "output": 6,
+      "thinking_present": false,
+      "ms": 93
+    },
+    {
+      "model": "llama3.2:3b",
+      "cap": 192,
+      "question": "Was hemp approved?",
+      "expected": "no",
+      "correct": true,
+      "answer": "No",
+      "stop": "stop",
+      "input": 87,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 72
+    },
+    {
+      "model": "deepseek-r1:1.5b",
+      "cap": 768,
+      "question": "Which material was originally used?",
+      "expected": "flax",
+      "correct": false,
+      "answer": "\n\nThe original material used was flax.",
+      "stop": "stop",
+      "input": 75,
+      "output": 383,
+      "thinking_present": true,
+      "ms": 4321
+    },
+    {
+      "model": "deepseek-r1:1.5b",
+      "cap": 768,
+      "question": "Which replacement was approved?",
+      "expected": "jute",
+      "correct": false,
+      "answer": "\n\nThe approved replacement was jute.",
+      "stop": "stop",
+      "input": 74,
+      "output": 210,
+      "thinking_present": true,
+      "ms": 1503
+    },
+    {
+      "model": "deepseek-r1:1.5b",
+      "cap": 768,
+      "question": "Was hemp approved?",
+      "expected": "no",
+      "correct": false,
+      "answer": "\n\nHemp was not approved. It was proposed but declined.",
+      "stop": "stop",
+      "input": 73,
+      "output": 333,
+      "thinking_present": true,
+      "ms": 2385
+    }
+  ]
+}
