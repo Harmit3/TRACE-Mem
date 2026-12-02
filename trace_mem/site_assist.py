@@ -22,16 +22,24 @@ def scope(p):
 
 def grant(store,p):
     site,project=scope(p)
-    ids=p["ids"]
-    if not re.fullmatch(LABEL,p["label"]) or not isinstance(ids,list) or len(ids)>12 or any(not isinstance(i,str) for i in ids):
-        raise ValueError("Invalid grant")
+    return grant_versions(store,site,project,{p["label"]:p["ids"]})
+
+
+def grant_versions(store,site,project,selections):
+    """Apply an explicit owner-reviewed set of version IDs in one transaction."""
+    scope(dict(site=site,project=project))
+    if not isinstance(selections,dict) or not 1<=len(selections)<=32:
+        raise ValueError("Choose between one and 32 labels")
     with store.transaction() as db:
-        available={r[0] for r in db.execute("SELECT id FROM facts WHERE label=?",(p["label"],))}
-        if set(ids)-available:
-            raise ValueError("Stale selection")
-        db.execute("DELETE FROM site_grants WHERE site=? AND project=? AND id IN (SELECT id FROM facts WHERE label=?)",
-                   (site,project,p["label"]))
-        db.executemany("INSERT INTO site_grants VALUES(?,?,?)",[(site,project,i) for i in set(ids)])
+        for label,ids in selections.items():
+            if not isinstance(label,str) or not re.fullmatch(LABEL,label) or not isinstance(ids,list) or len(ids)>12 or any(not isinstance(i,str) for i in ids):
+                raise ValueError("Invalid grant")
+            available={r[0] for r in db.execute("SELECT id FROM facts WHERE label=?",(label,))}
+            if set(ids)-available:
+                raise ValueError("Stale selection")
+            db.execute("DELETE FROM site_grants WHERE site=? AND project=? AND id IN (SELECT id FROM facts WHERE label=?)",
+                       (site,project,label))
+            db.executemany("INSERT INTO site_grants VALUES(?,?,?)",[(site,project,i) for i in set(ids)])
     return {"status":"Updated site access"}
 
 

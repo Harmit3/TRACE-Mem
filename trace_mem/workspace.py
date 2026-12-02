@@ -196,7 +196,7 @@ class Handler(BaseHTTPRequestHandler):
                 except ProviderError as exc:
                     return self.respond(503,{'error':str(exc)})
             if self.path=='/api/lab-run' and getattr(self.server,'memory_lab',False):
-                if p.get('mode')=='v6' and not hasattr(self.server,'v6_practice'):
+                if p.get('mode') in ('v6','v7','v7-off') and not hasattr(self.server,'v6_practice'):
                     raise ValueError('Start the experimental V6 laboratory first')
                 from trace_mem.time_lab import run
                 from trace_mem.providers import ProviderError

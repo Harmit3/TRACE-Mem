@@ -1,0 +1,1185 @@
+{
+  "memora": {
+    "arms": {
+      "direct": {
+        "abstentions": 11,
+        "attempts": 15,
+        "cache_hits": 0,
+        "delivered": 44,
+        "eligible": 76,
+        "errors": 0,
+        "failure_inclusive": 0.2033333333333333,
+        "forgetting_absence_checks": 24,
+        "forgetting_absence_hits": 24,
+        "input_tokens": 8162,
+        "latency_ms": 31450.313200009987,
+        "memory_presence_checks": 41,
+        "memory_presence_hits": 11,
+        "n": 15,
+        "nominated": 79,
+        "output_tokens": 371,
+        "score_sum": 3.05,
+        "seconds": 31.815597499953583,
+        "words": 287
+      },
+      "reasoning": {
+        "abstentions": 8,
+        "attempts": 15,
+        "cache_hits": 0,
+        "delivered": 49,
+        "eligible": 76,
+        "errors": 1,
+        "failure_inclusive": 0.31222222222222223,
+        "forgetting_absence_checks": 22,
+        "forgetting_absence_hits": 22,
+        "input_tokens": 8770,
+        "latency_ms": 50708.62340007443,
+        "memory_presence_checks": 37,
+        "memory_presence_hits": 14,
+        "n": 15,
+        "nominated": 79,
+        "output_tokens": 884,
+        "score_sum": 4.683333333333334,
+        "seconds": 51.095623600063846,
+        "words": 531
+      }
+    },
+    "calculation_questions": [],
+    "ingestion": [],
+    "judge": {
+      "attempts": 69,
+      "cache_hits": 55,
+      "cost_usd": "0",
+      "input_tokens": 14040,
+      "latency_ms": 172580.68029978313,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 578,
+      "statuses": {
+        "ok": 69
+      }
+    },
+    "questions": [
+      {
+        "arm": "direct",
+        "delivered": 6,
+        "eligible": 19,
+        "number": 1,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 7,
+        "eligible": 19,
+        "number": 1,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 6,
+        "eligible": 7,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 6,
+        "eligible": 7,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 7,
+        "eligible": 12,
+        "number": 3,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 7,
+        "eligible": 12,
+        "number": 3,
+        "outcome": "answered",
+        "score": 0.3333333333333333,
+        "words": 58
+      },
+      {
+        "arm": "direct",
+        "delivered": 5,
+        "eligible": 8,
+        "number": 4,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 6,
+        "eligible": 8,
+        "number": 4,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 6,
+        "eligible": 11,
+        "number": 5,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 7,
+        "eligible": 11,
+        "number": 5,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 4,
+        "eligible": 4,
+        "number": 8,
+        "outcome": "answered",
+        "score": 0.8,
+        "words": 32
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 4,
+        "eligible": 4,
+        "number": 8,
+        "outcome": "answered",
+        "score": 0.6,
+        "words": 96
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 9,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 15
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 9,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 45
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 10,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 10,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 0.75,
+        "words": 127
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 153
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 13,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 13,
+        "outcome": "answered",
+        "score": 0.75,
+        "words": 133
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 14,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 46
+      },
+      {
+        "arm": "direct",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 15,
+        "outcome": "answered",
+        "score": 0.5,
+        "words": 113
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 15,
+        "outcome": "invalid",
+        "score": 0.0,
+        "words": 0
+      }
+    ],
+    "reader": {
+      "attempts": 30,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 16932,
+      "latency_ms": 82158.93660008442,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 1255,
+      "statuses": {
+        "invalid": 1,
+        "ok": 29
+      }
+    }
+  },
+  "locomo": {
+    "arms": {
+      "direct": {
+        "abstentions": 6,
+        "attempts": 8,
+        "cache_hits": 0,
+        "delivered": 4,
+        "eligible": 11,
+        "errors": 0,
+        "failure_inclusive": 0.05,
+        "input_tokens": 5275,
+        "latency_ms": 8229.301800020039,
+        "n": 8,
+        "nominated": 11,
+        "output_tokens": 55,
+        "score_sum": 0.4,
+        "seconds": 8.553360699908808,
+        "words": 17
+      },
+      "reasoning": {
+        "abstentions": 4,
+        "attempts": 8,
+        "cache_hits": 0,
+        "delivered": 5,
+        "eligible": 11,
+        "errors": 0,
+        "failure_inclusive": 0.015909090909090907,
+        "input_tokens": 5547,
+        "latency_ms": 13444.167199893855,
+        "n": 8,
+        "nominated": 11,
+        "output_tokens": 171,
+        "score_sum": 0.12727272727272726,
+        "seconds": 13.622383400215767,
+        "words": 124
+      }
+    },
+    "calculation_questions": [],
+    "ingestion": [],
+    "judge": {
+      "attempts": 0,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 0,
+      "latency_ms": 0,
+      "models": [],
+      "output_tokens": 0,
+      "statuses": {}
+    },
+    "questions": [
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 9
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 9
+      },
+      {
+        "arm": "direct",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "abstained",
+        "score": 0.4,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "answered",
+        "score": 0.03636363636363636,
+        "words": 58
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 4,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 4,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 8
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 9
+      },
+      {
+        "arm": "direct",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 6,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 6,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 7,
+        "outcome": "answered",
+        "score": 0.0909090909090909,
+        "words": 48
+      },
+      {
+        "arm": "direct",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      }
+    ],
+    "reader": {
+      "attempts": 16,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 10822,
+      "latency_ms": 21673.468999913894,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 226,
+      "statuses": {
+        "ok": 16
+      }
+    }
+  },
+  "longmemeval": {
+    "arms": {
+      "direct": {
+        "abstentions": 10,
+        "attempts": 14,
+        "cache_hits": 0,
+        "delivered": 11,
+        "eligible": 16,
+        "errors": 0,
+        "failure_inclusive": 0.2857142857142857,
+        "input_tokens": 11470,
+        "latency_ms": 58103.410199750215,
+        "n": 14,
+        "nominated": 19,
+        "output_tokens": 148,
+        "score_sum": 4.0,
+        "seconds": 58.54726790008135,
+        "words": 90
+      },
+      "reasoning": {
+        "abstentions": 6,
+        "attempts": 14,
+        "cache_hits": 0,
+        "delivered": 12,
+        "eligible": 16,
+        "errors": 0,
+        "failure_inclusive": 0.2857142857142857,
+        "input_tokens": 12237,
+        "latency_ms": 36962.18829997815,
+        "n": 14,
+        "nominated": 19,
+        "output_tokens": 504,
+        "score_sum": 4.0,
+        "seconds": 37.33709449984599,
+        "words": 380
+      }
+    },
+    "calculation_questions": [],
+    "ingestion": [],
+    "judge": {
+      "attempts": 11,
+      "cache_hits": 1,
+      "cost_usd": "0",
+      "input_tokens": 2384,
+      "latency_ms": 3925.0195999629796,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 22,
+      "statuses": {
+        "ok": 11
+      }
+    },
+    "questions": [
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 1,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 0,
+        "eligible": 2,
+        "number": 3,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 53
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 4,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 4,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 65
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 5,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 51
+      },
+      {
+        "arm": "direct",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 16
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 6,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 16
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 7,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 54
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 10
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 1,
+        "number": 8,
+        "outcome": "answered",
+        "score": 1.0,
+        "words": 18
+      },
+      {
+        "arm": "direct",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 9,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 63
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 0,
+        "eligible": 1,
+        "number": 9,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 111
+      },
+      {
+        "arm": "direct",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 10,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 2,
+        "eligible": 2,
+        "number": 10,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 11,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 1
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 1,
+        "eligible": 2,
+        "number": 12,
+        "outcome": "answered",
+        "score": 0.0,
+        "words": 12
+      },
+      {
+        "arm": "direct",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 13,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 13,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "direct",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      },
+      {
+        "arm": "reasoning",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 14,
+        "outcome": "abstained",
+        "score": 1.0,
+        "words": 0
+      }
+    ],
+    "reader": {
+      "attempts": 28,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 23707,
+      "latency_ms": 95065.59849972837,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 652,
+      "statuses": {
+        "ok": 28
+      }
+    }
+  },
+  "managed/longmemeval": {
+    "arms": {
+      "managed": {
+        "abstentions": 14,
+        "attempts": 1,
+        "cache_hits": 0,
+        "delivered": 0,
+        "eligible": 0,
+        "errors": 13,
+        "failure_inclusive": 0.0,
+        "input_tokens": 439,
+        "latency_ms": 966.9909999938682,
+        "n": 14,
+        "nominated": 19,
+        "output_tokens": 2,
+        "score_sum": 0.0,
+        "seconds": 1.0429475998971611,
+        "words": 0
+      }
+    },
+    "calculation_questions": [],
+    "ingestion": [
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 487
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "prior": "completed",
+        "readable": 7,
+        "scanned": 589
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 474
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 483
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 243
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 550
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 466
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 476
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 538
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 476
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 49
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 481
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 493
+      },
+      {
+        "bytes": 24576,
+        "complete": true,
+        "ingestion_calls": 0,
+        "ingestion_tokens": 0,
+        "prior": "incomplete",
+        "readable": 0,
+        "scanned": 523
+      }
+    ],
+    "judge": {
+      "attempts": 0,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 0,
+      "latency_ms": 0,
+      "models": [],
+      "output_tokens": 0,
+      "statuses": {}
+    },
+    "questions": [
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 1,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 2,
+        "outcome": "abstained",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 3,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 4,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 5,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 6,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 7,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 8,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 9,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 10,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 11,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 12,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 13,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      },
+      {
+        "arm": "managed",
+        "delivered": 0,
+        "eligible": 0,
+        "number": 14,
+        "outcome": "unavailable",
+        "score": 0.0,
+        "words": 0
+      }
+    ],
+    "reader": {
+      "attempts": 1,
+      "cache_hits": 0,
+      "cost_usd": "0",
+      "input_tokens": 439,
+      "latency_ms": 966.9909999938682,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ],
+      "output_tokens": 2,
+      "statuses": {
+        "ok": 1
+      }
+    }
+  }
+}

@@ -23,7 +23,7 @@ def running(root):
             worker.join()
 
 
-def main():
+def main(screenshot=None):
     with TemporaryDirectory() as tmp, sync_playwright() as driver:
         browser=driver.chromium.launch(channel="msedge")
         page=browser.new_page()
@@ -36,6 +36,11 @@ def main():
             page.locator("#go").click()
             expect(page.locator("#status")).to_have_text("Complete",timeout=120000)
             expect(page.locator("#out")).to_contain_text("answer assembled from cited source spans")
+            if screenshot:
+                page.locator("#mode").select_option("v7")
+                page.locator("#go").click()
+                expect(page.locator("#out")).to_contain_text("packed with dated source IDs",timeout=120000)
+                page.locator("#results").screenshot(path=str(screenshot))
             page.get_by_text("Persistent practice",exact=True).click()
             page.locator("#text").fill("The workshop label is amber.")
             page.locator("#authorized").check()
@@ -64,4 +69,5 @@ def main():
 
 
 if __name__=="__main__":
-    main()
+    import sys
+    main(*sys.argv[1:])

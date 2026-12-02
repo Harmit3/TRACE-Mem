@@ -144,6 +144,8 @@ class Handler(BaseHTTPRequestHandler):
                     result={"status":"Connected"}
                 elif op=="share":
                     result=s.store.share(p["client"],p["label"],p["ids"])
+                elif op=="siteGrantBatch":
+                    result=site_assist.grant_versions(s.store,p["site"],p["project"],p["selections"])
                 elif op=="siteGrant":
                     result=site_assist.grant(s.store,p)
                 elif op in ("candidates","compose"):
