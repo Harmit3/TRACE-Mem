@@ -7,5 +7,5 @@ if not exist "%PRACTICE_PY%" (
 )
 "%PRACTICE_PY%" -c "import mcp.server" >nul 2>nul || "%PRACTICE_PY%" -m pip install -r requirements-mcp.txt
 if errorlevel 1 (pause & exit /b 1)
-"%PRACTICE_PY%" -m trace_mem.shared_bridge
+"%PRACTICE_PY%" -m trace_mem.shared_bridge %*
 if errorlevel 1 pause

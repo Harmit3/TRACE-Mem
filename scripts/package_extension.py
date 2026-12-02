@@ -8,11 +8,11 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 def main(python):
-    folder=Path("results/extension-v1")
+    folder=Path("results/extension-v2")
     folder.mkdir(parents=True,exist_ok=True)
-    dest=folder/"TRACE-Mem-Extension-V1-source.zip"
+    dest=folder/"TRACE-Mem-Extension-V2-source.zip"
     paths=["Start Extension Bridge.cmd","requirements-mcp.txt","trace_mem","extension","docs/extension",
-           "scripts/serve_mcp.py","scripts/extension_mcp_call.py","scripts/extension_roundtrip.py"]
+           "docs/extension-v2","scripts/site_browser.py","scripts/serve_mcp.py","scripts/extension_mcp_call.py","scripts/extension_roundtrip.py"]
     subprocess.run(["git","-c","core.autocrlf=false","archive","--format=zip","--output",str(dest),"HEAD",*paths],check=True)
     with ZipFile(dest) as z, TemporaryDirectory() as tmp:
         assert z.testzip() is None
@@ -20,7 +20,7 @@ def main(python):
             if not name.endswith("/"):
                 assert z.read(name)==subprocess.check_output(["git","show","HEAD:"+name])
         z.extractall(tmp)
-        subprocess.run([sys.executable,"-m","scripts.extension_roundtrip","--channel","chromium",
+        subprocess.run([sys.executable,"-m","scripts.site_browser","--channel","chromium",
                         "--python",str(python.resolve()),"--out",str(Path(tmp)/"smoke")],cwd=tmp,check=True)
     print(dest.resolve(),sha256(dest.read_bytes()).hexdigest())
 

@@ -1,0 +1,18 @@
+{
+  "False": {
+    "answer": "\n\nYes, the current allocation is 126 tokens.",
+    "stop": "stop",
+    "input": 119,
+    "output": 215,
+    "thinking_present": true,
+    "ms": 5240
+  },
+  "True": {
+    "answer": "\n\nYes",
+    "stop": "stop",
+    "input": 119,
+    "output": 307,
+    "thinking_present": true,
+    "ms": 2199
+  }
+}
