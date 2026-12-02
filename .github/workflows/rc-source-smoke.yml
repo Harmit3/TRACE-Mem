@@ -1,0 +1,52 @@
+name: Pinned RC Windows source smoke
+on:
+  push:
+    branches: [release/rc-closeout]
+    paths: [.github/workflows/rc-source-smoke.yml]
+permissions: {}
+jobs:
+  windows:
+    if: github.event.repository.private == false
+    runs-on: windows-2022
+    timeout-minutes: 6
+    steps:
+      - name: Fetch the exact public source and exercise protected offline storage
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $true
+          $ref = '6b64286809554a1b8ff098819d013c967aaa0e5d'
+          git init --quiet rc
+          Set-Location rc
+          git fetch --quiet --depth=1 https://github.com/Harmit3/TRACE-Mem.git $ref
+          git checkout --quiet --detach FETCH_HEAD
+          if ((git rev-parse HEAD) -ne $ref) { throw 'Wrong source revision' }
+          python --version
+          python -m venv .smoke
+          @'
+          import json, subprocess, sys
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from urllib.parse import urlsplit
+          from urllib.request import Request, build_opener, ProxyHandler
+          with TemporaryDirectory() as tmp:
+              root = Path(tmp) / "fiction"
+              for first in (True, False):
+                  proc = subprocess.Popen([sys.executable, "-m", "trace_mem.release", "--no-browser", "--profile", str(root)], stdout=subprocess.PIPE, text=True)
+                  try:
+                      p = urlsplit(proc.stdout.readline().split()[-1])
+                      origin = "http://" + p.netloc
+                      client = build_opener(ProxyHandler({}))
+                      assert client.open(origin, timeout=5).status == 200
+                      def call(op, **fields):
+                          req = Request(origin + "/desk", json.dumps(dict(op=op, **fields)).encode(), {"Origin":origin,"Content-Type":"application/json","Authorization":"Bearer "+p.fragment})
+                          return json.load(client.open(req, timeout=10))
+                      if first:
+                          item = call("propose", label="folio", text="The folio is ochre.", date="2024-01-01", authorized=True)
+                          assert call("approve", ticket=item["proposal_id"])["state"] == "approved"
+                      assert call("history", label="folio")["evidence"][0]["value"] == "The folio is ochre."
+                  finally:
+                      proc.terminate()
+                      proc.wait(timeout=10)
+          print("PASS: protected profile, review, lookup and restart on hosted Windows")
+          '@ | .\.smoke\Scripts\python.exe -
