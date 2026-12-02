@@ -1,0 +1,50 @@
+[
+  {
+    "focus": "residence and a trip",
+    "question": "Where do I live now?",
+    "generation": {
+      "answer": "I've just moved into a small apartment in the city, it's a bit cramped but the rent is cheap and I'm excited to start this new chapter.\n\nI spent the weekend exploring the nearby countryside, hiked to the top of a hill and watched the sunset over the rolling hills, it was breathtaking.\n\nI've been thinking about the trip I took last weekend, I mentioned to a friend that I saw a deer, but now I'm not so sure, I might have just seen a rabbit.",
+      "stop": "stop",
+      "input": 74,
+      "output": 102,
+      "ms": 7924
+    },
+    "typed": {
+      "route": "residence",
+      "status": "unresolved statement",
+      "text": null,
+      "sources": []
+    },
+    "direct": {
+      "answer": "You live in a small apartment in the city.",
+      "stop": "stop",
+      "input": 143,
+      "output": 11,
+      "ms": 6814
+    }
+  },
+  {
+    "focus": "purchase and refund",
+    "question": "How much did I spend altogether?",
+    "generation": {
+      "answer": "I bought a new laptop online, but when I got home I realized I needed a different model, so I'm returning it and getting a refund.\n\nThe refund process was surprisingly smooth, and I got my money back within a week, which is great considering I was worried it might take longer.\n\nI just wanted to clarify that the refund was processed correctly, and I didn't have to pay any restocking fees, which was a nice surprise.",
+      "stop": "stop",
+      "input": 72,
+      "output": 90,
+      "ms": 6584
+    },
+    "typed": {
+      "route": "money",
+      "status": "unresolved transaction",
+      "text": null,
+      "sources": []
+    },
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 132,
+      "output": 2,
+      "ms": 6971
+    }
+  }
+]

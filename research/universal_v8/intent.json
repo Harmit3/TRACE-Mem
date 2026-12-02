@@ -1,0 +1,200 @@
+[
+  {
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "question": "Where was my home on 2019-11-21?",
+    "expected": "residence",
+    "typed": "residence",
+    "answer": "residence",
+    "stop": "stop",
+    "input": 54,
+    "output": 3,
+    "ms": 12507
+  },
+  {
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "question": "What city did I call home back then?",
+    "expected": "residence",
+    "typed": "open",
+    "answer": "residence",
+    "stop": "stop",
+    "input": 46,
+    "output": 3,
+    "ms": 366
+  },
+  {
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "question": "Which place was just a stopover?",
+    "expected": "visit",
+    "typed": "open",
+    "answer": "visit",
+    "stop": "stop",
+    "input": 45,
+    "output": 2,
+    "ms": 304
+  },
+  {
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "question": "How much did I pay on fabric?",
+    "expected": "money",
+    "typed": "money",
+    "answer": "money",
+    "stop": "stop",
+    "input": 45,
+    "output": 2,
+    "ms": 297
+  },
+  {
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "question": "Did we approve indigo?",
+    "expected": "proposal",
+    "typed": "proposal",
+    "answer": "money",
+    "stop": "stop",
+    "input": 43,
+    "output": 2,
+    "ms": 302
+  },
+  {
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "question": "Can you outline the tradeoffs?",
+    "expected": "open",
+    "typed": "open",
+    "answer": "money",
+    "stop": "stop",
+    "input": 44,
+    "output": 2,
+    "ms": 298
+  },
+  {
+    "model": "llama3.2:3b",
+    "question": "Where was my home on 2019-11-21?",
+    "expected": "residence",
+    "typed": "residence",
+    "answer": "residence",
+    "stop": "stop",
+    "input": 62,
+    "output": 3,
+    "ms": 7379
+  },
+  {
+    "model": "llama3.2:3b",
+    "question": "What city did I call home back then?",
+    "expected": "residence",
+    "typed": "open",
+    "answer": "residence",
+    "stop": "stop",
+    "input": 58,
+    "output": 3,
+    "ms": 66
+  },
+  {
+    "model": "llama3.2:3b",
+    "question": "Which place was just a stopover?",
+    "expected": "visit",
+    "typed": "open",
+    "answer": "visit",
+    "stop": "stop",
+    "input": 57,
+    "output": 2,
+    "ms": 55
+  },
+  {
+    "model": "llama3.2:3b",
+    "question": "How much did I pay on fabric?",
+    "expected": "money",
+    "typed": "money",
+    "answer": "visit",
+    "stop": "stop",
+    "input": 57,
+    "output": 2,
+    "ms": 54
+  },
+  {
+    "model": "llama3.2:3b",
+    "question": "Did we approve indigo?",
+    "expected": "proposal",
+    "typed": "proposal",
+    "answer": "visit",
+    "stop": "stop",
+    "input": 55,
+    "output": 2,
+    "ms": 67
+  },
+  {
+    "model": "llama3.2:3b",
+    "question": "Can you outline the tradeoffs?",
+    "expected": "open",
+    "typed": "open",
+    "answer": "I don't see a question. Please provide a question, and I'll be happy to help with the tradeoffs.",
+    "stop": "stop",
+    "input": 56,
+    "output": 25,
+    "ms": 327
+  },
+  {
+    "model": "deepseek-r1:1.5b",
+    "question": "Where was my home on 2019-11-21?",
+    "expected": "residence",
+    "typed": "residence",
+    "answer": "",
+    "stop": "length",
+    "input": 44,
+    "output": 512,
+    "ms": 6873
+  },
+  {
+    "model": "deepseek-r1:1.5b",
+    "question": "What city did I call home back then?",
+    "expected": "residence",
+    "typed": "open",
+    "answer": "residence",
+    "stop": "stop",
+    "input": 36,
+    "output": 285,
+    "ms": 2226
+  },
+  {
+    "model": "deepseek-r1:1.5b",
+    "question": "Which place was just a stopover?",
+    "expected": "visit",
+    "typed": "open",
+    "answer": "",
+    "stop": "length",
+    "input": 35,
+    "output": 512,
+    "ms": 4025
+  },
+  {
+    "model": "deepseek-r1:1.5b",
+    "question": "How much did I pay on fabric?",
+    "expected": "money",
+    "typed": "money",
+    "answer": "The question \"How much did I pay on fabric?\" is classified under the label \"money\" because it pertains to the financial transaction of spending on fabric.",
+    "stop": "stop",
+    "input": 35,
+    "output": 315,
+    "ms": 2410
+  },
+  {
+    "model": "deepseek-r1:1.5b",
+    "question": "Did we approve indigo?",
+    "expected": "proposal",
+    "typed": "proposal",
+    "answer": "The question \"Did we approve indigo?\" is classified as \"open\" because it invites an answer, reflecting the possibility of a decision yet to be made.",
+    "stop": "stop",
+    "input": 33,
+    "output": 427,
+    "ms": 3238
+  },
+  {
+    "model": "deepseek-r1:1.5b",
+    "question": "Can you outline the tradeoffs?",
+    "expected": "open",
+    "typed": "open",
+    "answer": "",
+    "stop": "length",
+    "input": 34,
+    "output": 512,
+    "ms": 21354
+  }
+]

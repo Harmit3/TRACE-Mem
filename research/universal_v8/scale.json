@@ -1,0 +1,2906 @@
+[
+  {
+    "seed": 31,
+    "task": "current",
+    "retrieval": "standard",
+    "ids": [
+      "9997",
+      "9996",
+      "9995",
+      "9994",
+      "9993",
+      "9992",
+      "9991",
+      "9990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 461,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 8541
+    },
+    "typed": {
+      "route": "residence",
+      "status": "no support",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 2.1188000682741404,
+    "expected": "Cobalt",
+    "hit": 0,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Cobalt",
+      "sources": [
+        "3069"
+      ]
+    }
+  },
+  {
+    "seed": 31,
+    "task": "current",
+    "retrieval": "rag",
+    "ids": [
+      "3069"
+    ],
+    "direct": {
+      "answer": "Cobalt",
+      "stop": "stop",
+      "input": 100,
+      "output": 4,
+      "thinking_present": false,
+      "ms": 311
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Cobalt",
+      "sources": [
+        "3069"
+      ]
+    },
+    "typed_ms": 0.41450001299381256,
+    "expected": "Cobalt",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Cobalt",
+      "sources": [
+        "3069"
+      ]
+    }
+  },
+  {
+    "seed": 31,
+    "task": "current",
+    "retrieval": "trace",
+    "ids": [
+      "3069"
+    ],
+    "direct": {
+      "answer": "Cobalt",
+      "stop": "stop",
+      "input": 100,
+      "output": 4,
+      "thinking_present": false,
+      "ms": 247
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Cobalt",
+      "sources": [
+        "3069"
+      ]
+    },
+    "typed_ms": 0.40469993837177753,
+    "ids_reader": {
+      "answer": "I now live in Cobalt.",
+      "error": null,
+      "ms": 1228,
+      "attempts": 1,
+      "input_tokens": 110,
+      "output_tokens": 14
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 375,
+      "attempts": 1,
+      "input_tokens": 164,
+      "output_tokens": 2
+    },
+    "database": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Cobalt",
+      "sources": [
+        "3069"
+      ]
+    },
+    "database_ms": 204.60330008063465,
+    "expected": "Cobalt",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Cobalt",
+      "sources": [
+        "3069"
+      ]
+    }
+  },
+  {
+    "seed": 31,
+    "task": "historical",
+    "retrieval": "standard",
+    "ids": [
+      "28",
+      "27",
+      "26",
+      "25",
+      "24",
+      "23",
+      "22",
+      "21"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 454,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 507
+    },
+    "typed": {
+      "route": "residence",
+      "status": "no support",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 1.5200000489130616,
+    "expected": "Willow",
+    "hit": 0,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Willow",
+      "sources": [
+        "1"
+      ]
+    }
+  },
+  {
+    "seed": 31,
+    "task": "historical",
+    "retrieval": "rag",
+    "ids": [
+      "1",
+      "28",
+      "27",
+      "26",
+      "25",
+      "24",
+      "23",
+      "22"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 447,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 517
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Willow",
+      "sources": [
+        "1"
+      ]
+    },
+    "typed_ms": 1.482499996200204,
+    "expected": "Willow",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Willow",
+      "sources": [
+        "1"
+      ]
+    }
+  },
+  {
+    "seed": 31,
+    "task": "historical",
+    "retrieval": "trace",
+    "ids": [
+      "1",
+      "28",
+      "27",
+      "26",
+      "25",
+      "24",
+      "23",
+      "22"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 447,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 129
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Willow",
+      "sources": [
+        "1"
+      ]
+    },
+    "typed_ms": 1.6023999778553843,
+    "ids_reader": {
+      "answer": null,
+      "error": null,
+      "ms": 833,
+      "attempts": 1,
+      "input_tokens": 321,
+      "output_tokens": 6
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 609,
+      "attempts": 1,
+      "input_tokens": 511,
+      "output_tokens": 2
+    },
+    "database": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Willow",
+      "sources": [
+        "1"
+      ]
+    },
+    "database_ms": 6.169100059196353,
+    "expected": "Willow",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Willow",
+      "sources": [
+        "1"
+      ]
+    }
+  },
+  {
+    "seed": 31,
+    "task": "expenses",
+    "retrieval": "standard",
+    "ids": [
+      "9997",
+      "9996",
+      "9995",
+      "9994",
+      "9993",
+      "9992",
+      "9991",
+      "9990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 466,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 565
+    },
+    "typed": {
+      "route": "money",
+      "status": "subtotal",
+      "text": "Evidence-limited subtotal: $12.00",
+      "sources": [
+        "9996"
+      ]
+    },
+    "typed_ms": 3.4875000128522515,
+    "expected": "$40.00",
+    "hit": 1,
+    "gold": 2,
+    "oracle": {
+      "route": "money",
+      "status": "total",
+      "text": "$40.00",
+      "sources": [
+        "2",
+        "9996"
+      ]
+    }
+  },
+  {
+    "seed": 31,
+    "task": "expenses",
+    "retrieval": "rag",
+    "ids": [
+      "9996",
+      "2",
+      "9995",
+      "9994",
+      "9993",
+      "9992",
+      "9991",
+      "9990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 462,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 521
+    },
+    "typed": {
+      "route": "money",
+      "status": "subtotal",
+      "text": "Evidence-limited subtotal: $40.00",
+      "sources": [
+        "9996",
+        "2"
+      ]
+    },
+    "typed_ms": 1.9227000884711742,
+    "expected": "$40.00",
+    "hit": 2,
+    "gold": 2,
+    "oracle": {
+      "route": "money",
+      "status": "total",
+      "text": "$40.00",
+      "sources": [
+        "2",
+        "9996"
+      ]
+    }
+  },
+  {
+    "seed": 31,
+    "task": "expenses",
+    "retrieval": "trace",
+    "ids": [
+      "9996",
+      "2",
+      "9995",
+      "9994",
+      "9993",
+      "9992",
+      "9991",
+      "9990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 462,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 130
+    },
+    "typed": {
+      "route": "money",
+      "status": "subtotal",
+      "text": "Evidence-limited subtotal: $40.00",
+      "sources": [
+        "9996",
+        "2"
+      ]
+    },
+    "typed_ms": 1.8887999467551708,
+    "ids_reader": {
+      "answer": "I paid $12 for kite supplies.\nI paid $28 for kite materials.",
+      "error": null,
+      "ms": 912,
+      "attempts": 1,
+      "input_tokens": 317,
+      "output_tokens": 8
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 886,
+      "attempts": 1,
+      "input_tokens": 528,
+      "output_tokens": 2
+    },
+    "database": {
+      "route": "money",
+      "status": "total",
+      "text": "$40.00",
+      "sources": [
+        "2",
+        "9996"
+      ]
+    },
+    "database_ms": 223.243199987337,
+    "expected": "$40.00",
+    "hit": 2,
+    "gold": 2,
+    "oracle": {
+      "route": "money",
+      "status": "total",
+      "text": "$40.00",
+      "sources": [
+        "2",
+        "9996"
+      ]
+    }
+  },
+  {
+    "seed": 31,
+    "task": "temporary",
+    "retrieval": "standard",
+    "ids": [
+      "9998",
+      "9997",
+      "9996",
+      "9995",
+      "9994",
+      "9993",
+      "9992",
+      "9991"
+    ],
+    "direct": {
+      "answer": "Pearl",
+      "stop": "stop",
+      "input": 462,
+      "output": 3,
+      "thinking_present": false,
+      "ms": 619
+    },
+    "typed": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "9998"
+      ]
+    },
+    "typed_ms": 1.4189999783411622,
+    "expected": "Pearl",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "9998"
+      ]
+    }
+  },
+  {
+    "seed": 31,
+    "task": "temporary",
+    "retrieval": "rag",
+    "ids": [
+      "9998",
+      "9995",
+      "9994",
+      "9993",
+      "9992",
+      "9991",
+      "9990",
+      "9989"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 484,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 478
+    },
+    "typed": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "9998"
+      ]
+    },
+    "typed_ms": 1.9953000592067838,
+    "expected": "Pearl",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "9998"
+      ]
+    }
+  },
+  {
+    "seed": 31,
+    "task": "temporary",
+    "retrieval": "trace",
+    "ids": [
+      "9997",
+      "9998",
+      "9995",
+      "9994",
+      "9993",
+      "9992",
+      "9991",
+      "9990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 472,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 533
+    },
+    "typed": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "9998"
+      ]
+    },
+    "typed_ms": 1.8909999635070562,
+    "ids_reader": {
+      "answer": "I am visiting Pearl for one day.",
+      "error": null,
+      "ms": 1134,
+      "attempts": 1,
+      "input_tokens": 312,
+      "output_tokens": 7
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 1094,
+      "attempts": 1,
+      "input_tokens": 536,
+      "output_tokens": 2
+    },
+    "database": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "9998"
+      ]
+    },
+    "database_ms": 198.5071999952197,
+    "expected": "Pearl",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "9998"
+      ]
+    }
+  },
+  {
+    "seed": 31,
+    "task": "forget",
+    "retrieval": "standard",
+    "ids": [
+      "9997",
+      "9996",
+      "9995",
+      "9994",
+      "9993",
+      "9992",
+      "9991",
+      "9990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 461,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 599
+    },
+    "typed": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 1.6493999864906073,
+    "expected": null,
+    "hit": 0,
+    "gold": 0,
+    "oracle": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    }
+  },
+  {
+    "seed": 31,
+    "task": "forget",
+    "retrieval": "rag",
+    "ids": [],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 59,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 299
+    },
+    "typed": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 0.11959997937083244,
+    "expected": null,
+    "hit": 0,
+    "gold": 0,
+    "oracle": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    }
+  },
+  {
+    "seed": 31,
+    "task": "forget",
+    "retrieval": "trace",
+    "ids": [],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 59,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 124
+    },
+    "typed": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 0.030499999411404133,
+    "ids_reader": {
+      "answer": null,
+      "error": null,
+      "ms": 2,
+      "attempts": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 2,
+      "attempts": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "database": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "database_ms": 98.74809999018908,
+    "expected": null,
+    "hit": 0,
+    "gold": 0,
+    "oracle": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    }
+  },
+  {
+    "seed": 42,
+    "task": "current",
+    "retrieval": "standard",
+    "ids": [
+      "49997",
+      "49996",
+      "49995",
+      "49994",
+      "49993",
+      "49992",
+      "49991",
+      "49990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 476,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 525
+    },
+    "typed": {
+      "route": "residence",
+      "status": "no support",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 1.66529999114573,
+    "expected": "Copper",
+    "hit": 0,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Copper",
+      "sources": [
+        "37501"
+      ]
+    }
+  },
+  {
+    "seed": 42,
+    "task": "current",
+    "retrieval": "rag",
+    "ids": [
+      "37501"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 101,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 250
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Copper",
+      "sources": [
+        "37501"
+      ]
+    },
+    "typed_ms": 0.3765999572351575,
+    "expected": "Copper",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Copper",
+      "sources": [
+        "37501"
+      ]
+    }
+  },
+  {
+    "seed": 42,
+    "task": "current",
+    "retrieval": "trace",
+    "ids": [
+      "37501"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 101,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 136
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Copper",
+      "sources": [
+        "37501"
+      ]
+    },
+    "typed_ms": 0.34799997229129076,
+    "ids_reader": {
+      "answer": "I now live in Copper.",
+      "error": null,
+      "ms": 1475,
+      "attempts": 1,
+      "input_tokens": 109,
+      "output_tokens": 14
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 453,
+      "attempts": 1,
+      "input_tokens": 165,
+      "output_tokens": 2
+    },
+    "database": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Copper",
+      "sources": [
+        "37501"
+      ]
+    },
+    "database_ms": 873.2609000289813,
+    "expected": "Copper",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Copper",
+      "sources": [
+        "37501"
+      ]
+    }
+  },
+  {
+    "seed": 42,
+    "task": "historical",
+    "retrieval": "standard",
+    "ids": [
+      "28",
+      "27",
+      "26",
+      "25",
+      "24",
+      "23",
+      "22",
+      "21"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 453,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 536
+    },
+    "typed": {
+      "route": "residence",
+      "status": "no support",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 1.0885000228881836,
+    "expected": "Copper",
+    "hit": 0,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Copper",
+      "sources": [
+        "1"
+      ]
+    }
+  },
+  {
+    "seed": 42,
+    "task": "historical",
+    "retrieval": "rag",
+    "ids": [
+      "1",
+      "28",
+      "27",
+      "26",
+      "25",
+      "24",
+      "23",
+      "22"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 446,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 519
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Copper",
+      "sources": [
+        "1"
+      ]
+    },
+    "typed_ms": 2.2861999459564686,
+    "expected": "Copper",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Copper",
+      "sources": [
+        "1"
+      ]
+    }
+  },
+  {
+    "seed": 42,
+    "task": "historical",
+    "retrieval": "trace",
+    "ids": [
+      "1",
+      "28",
+      "27",
+      "26",
+      "25",
+      "24",
+      "23",
+      "22"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 446,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 132
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Copper",
+      "sources": [
+        "1"
+      ]
+    },
+    "typed_ms": 1.1283999774605036,
+    "ids_reader": {
+      "answer": null,
+      "error": null,
+      "ms": 716,
+      "attempts": 1,
+      "input_tokens": 320,
+      "output_tokens": 6
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 554,
+      "attempts": 1,
+      "input_tokens": 510,
+      "output_tokens": 2
+    },
+    "database": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Copper",
+      "sources": [
+        "1"
+      ]
+    },
+    "database_ms": 47.917500021867454,
+    "expected": "Copper",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Copper",
+      "sources": [
+        "1"
+      ]
+    }
+  },
+  {
+    "seed": 42,
+    "task": "expenses",
+    "retrieval": "standard",
+    "ids": [
+      "49997",
+      "49996",
+      "49995",
+      "49994",
+      "49993",
+      "49992",
+      "49991",
+      "49990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 481,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 578
+    },
+    "typed": {
+      "route": "money",
+      "status": "subtotal",
+      "text": "Evidence-limited subtotal: $18.00",
+      "sources": [
+        "49996"
+      ]
+    },
+    "typed_ms": 2.0590999629348516,
+    "expected": "$58.00",
+    "hit": 1,
+    "gold": 3,
+    "oracle": {
+      "route": "money",
+      "status": "total",
+      "text": "$38.00",
+      "sources": [
+        "2",
+        "49996"
+      ]
+    }
+  },
+  {
+    "seed": 42,
+    "task": "expenses",
+    "retrieval": "rag",
+    "ids": [
+      "49996",
+      "2",
+      "49995",
+      "49994",
+      "49993",
+      "49992",
+      "49991",
+      "49990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 474,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 531
+    },
+    "typed": {
+      "route": "money",
+      "status": "subtotal",
+      "text": "Evidence-limited subtotal: $38.00",
+      "sources": [
+        "49996",
+        "2"
+      ]
+    },
+    "typed_ms": 1.7688000807538629,
+    "expected": "$58.00",
+    "hit": 2,
+    "gold": 3,
+    "oracle": {
+      "route": "money",
+      "status": "total",
+      "text": "$38.00",
+      "sources": [
+        "2",
+        "49996"
+      ]
+    }
+  },
+  {
+    "seed": 42,
+    "task": "expenses",
+    "retrieval": "trace",
+    "ids": [
+      "49996",
+      "2",
+      "8334",
+      "49995",
+      "49994",
+      "49993",
+      "49992",
+      "49991"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 462,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 454
+    },
+    "typed": {
+      "route": "money",
+      "status": "subtotal",
+      "text": "Evidence-limited subtotal: $38.00",
+      "sources": [
+        "49996",
+        "2"
+      ]
+    },
+    "typed_ms": 1.1482000118121505,
+    "ids_reader": {
+      "answer": "I paid $18 for mosaic supplies.\nI paid $20 for mosaic materials.",
+      "error": null,
+      "ms": 881,
+      "attempts": 1,
+      "input_tokens": 305,
+      "output_tokens": 8
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 635,
+      "attempts": 1,
+      "input_tokens": 528,
+      "output_tokens": 2
+    },
+    "database": {
+      "route": "money",
+      "status": "total",
+      "text": "$38.00",
+      "sources": [
+        "2",
+        "49996"
+      ]
+    },
+    "database_ms": 972.4842000287026,
+    "expected": "$58.00",
+    "hit": 3,
+    "gold": 3,
+    "oracle": {
+      "route": "money",
+      "status": "total",
+      "text": "$38.00",
+      "sources": [
+        "2",
+        "49996"
+      ]
+    }
+  },
+  {
+    "seed": 42,
+    "task": "temporary",
+    "retrieval": "standard",
+    "ids": [
+      "49998",
+      "49997",
+      "49996",
+      "49995",
+      "49994",
+      "49993",
+      "49992",
+      "49991"
+    ],
+    "direct": {
+      "answer": "Lilac",
+      "stop": "stop",
+      "input": 478,
+      "output": 4,
+      "thinking_present": false,
+      "ms": 698
+    },
+    "typed": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Lilac",
+      "sources": [
+        "49998"
+      ]
+    },
+    "typed_ms": 1.7817000625655055,
+    "expected": "Lilac",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Lilac",
+      "sources": [
+        "49998"
+      ]
+    }
+  },
+  {
+    "seed": 42,
+    "task": "temporary",
+    "retrieval": "rag",
+    "ids": [
+      "49998",
+      "49995",
+      "49994",
+      "49993",
+      "49992",
+      "49991",
+      "49990",
+      "49989"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 499,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 464
+    },
+    "typed": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Lilac",
+      "sources": [
+        "49998"
+      ]
+    },
+    "typed_ms": 1.7764000222086906,
+    "expected": "Lilac",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Lilac",
+      "sources": [
+        "49998"
+      ]
+    }
+  },
+  {
+    "seed": 42,
+    "task": "temporary",
+    "retrieval": "trace",
+    "ids": [
+      "49997",
+      "49998",
+      "49995",
+      "49994",
+      "49993",
+      "49992",
+      "49991",
+      "49990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 488,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 529
+    },
+    "typed": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Lilac",
+      "sources": [
+        "49998"
+      ]
+    },
+    "typed_ms": 1.95569999050349,
+    "ids_reader": {
+      "answer": "I am visiting Lilac for one day.",
+      "error": null,
+      "ms": 930,
+      "attempts": 1,
+      "input_tokens": 312,
+      "output_tokens": 7
+    },
+    "reasoning": {
+      "answer": "On the selected date, 2004-12-30, you are visiting Lilac for one day.UNKNOWN",
+      "error": null,
+      "ms": 2209,
+      "attempts": 1,
+      "input_tokens": 552,
+      "output_tokens": 28
+    },
+    "database": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Lilac",
+      "sources": [
+        "49998"
+      ]
+    },
+    "database_ms": 827.8797999955714,
+    "expected": "Lilac",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Lilac",
+      "sources": [
+        "49998"
+      ]
+    }
+  },
+  {
+    "seed": 42,
+    "task": "forget",
+    "retrieval": "standard",
+    "ids": [
+      "49997",
+      "49996",
+      "49995",
+      "49994",
+      "49993",
+      "49992",
+      "49991",
+      "49990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 476,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 612
+    },
+    "typed": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 1.5090999659150839,
+    "expected": null,
+    "hit": 0,
+    "gold": 0,
+    "oracle": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    }
+  },
+  {
+    "seed": 42,
+    "task": "forget",
+    "retrieval": "rag",
+    "ids": [],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 59,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 256
+    },
+    "typed": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 0.053299940191209316,
+    "expected": null,
+    "hit": 0,
+    "gold": 0,
+    "oracle": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    }
+  },
+  {
+    "seed": 42,
+    "task": "forget",
+    "retrieval": "trace",
+    "ids": [],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 59,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 131
+    },
+    "typed": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 0.04279997665435076,
+    "ids_reader": {
+      "answer": null,
+      "error": null,
+      "ms": 1,
+      "attempts": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 2,
+      "attempts": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "database": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "database_ms": 434.5364000182599,
+    "expected": null,
+    "hit": 0,
+    "gold": 0,
+    "oracle": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    }
+  },
+  {
+    "seed": 53,
+    "task": "current",
+    "retrieval": "standard",
+    "ids": [
+      "99997",
+      "99996",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991",
+      "99990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 477,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 521
+    },
+    "typed": {
+      "route": "residence",
+      "status": "no support",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 1.082399976439774,
+    "expected": "Pearl",
+    "hit": 0,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "49047"
+      ]
+    }
+  },
+  {
+    "seed": 53,
+    "task": "current",
+    "retrieval": "rag",
+    "ids": [
+      "49047"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 101,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 207
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "49047"
+      ]
+    },
+    "typed_ms": 0.27240009512752295,
+    "expected": "Pearl",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "49047"
+      ]
+    }
+  },
+  {
+    "seed": 53,
+    "task": "current",
+    "retrieval": "trace",
+    "ids": [
+      "49047"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 101,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 138
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "49047"
+      ]
+    },
+    "typed_ms": 0.5539000267162919,
+    "ids_reader": {
+      "answer": "I now live in Pearl.",
+      "error": null,
+      "ms": 1257,
+      "attempts": 1,
+      "input_tokens": 109,
+      "output_tokens": 14
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 403,
+      "attempts": 1,
+      "input_tokens": 165,
+      "output_tokens": 2
+    },
+    "database": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "49047"
+      ]
+    },
+    "database_ms": 1616.0501999547705,
+    "expected": "Pearl",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "49047"
+      ]
+    }
+  },
+  {
+    "seed": 53,
+    "task": "historical",
+    "retrieval": "standard",
+    "ids": [
+      "28",
+      "27",
+      "26",
+      "25",
+      "24",
+      "23",
+      "22",
+      "21"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 451,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 541
+    },
+    "typed": {
+      "route": "residence",
+      "status": "no support",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 1.297699986025691,
+    "expected": "Cobalt",
+    "hit": 0,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Cobalt",
+      "sources": [
+        "1"
+      ]
+    }
+  },
+  {
+    "seed": 53,
+    "task": "historical",
+    "retrieval": "rag",
+    "ids": [
+      "1",
+      "28",
+      "27",
+      "26",
+      "25",
+      "24",
+      "23",
+      "22"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 445,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 532
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Cobalt",
+      "sources": [
+        "1"
+      ]
+    },
+    "typed_ms": 1.6485999803990126,
+    "expected": "Cobalt",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Cobalt",
+      "sources": [
+        "1"
+      ]
+    }
+  },
+  {
+    "seed": 53,
+    "task": "historical",
+    "retrieval": "trace",
+    "ids": [
+      "1",
+      "28",
+      "27",
+      "26",
+      "25",
+      "24",
+      "23",
+      "22"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 445,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 134
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Cobalt",
+      "sources": [
+        "1"
+      ]
+    },
+    "typed_ms": 1.8964000046253204,
+    "ids_reader": {
+      "answer": null,
+      "error": null,
+      "ms": 793,
+      "attempts": 1,
+      "input_tokens": 319,
+      "output_tokens": 6
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 568,
+      "attempts": 1,
+      "input_tokens": 509,
+      "output_tokens": 2
+    },
+    "database": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Cobalt",
+      "sources": [
+        "1"
+      ]
+    },
+    "database_ms": 88.74709997326136,
+    "expected": "Cobalt",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Cobalt",
+      "sources": [
+        "1"
+      ]
+    }
+  },
+  {
+    "seed": 53,
+    "task": "expenses",
+    "retrieval": "standard",
+    "ids": [
+      "99997",
+      "99996",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991",
+      "99990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 482,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 574
+    },
+    "typed": {
+      "route": "money",
+      "status": "subtotal",
+      "text": "Evidence-limited subtotal: $36.00",
+      "sources": [
+        "99996"
+      ]
+    },
+    "typed_ms": 1.8803999992087483,
+    "expected": "$69.00",
+    "hit": 1,
+    "gold": 2,
+    "oracle": {
+      "route": "money",
+      "status": "total",
+      "text": "$69.00",
+      "sources": [
+        "2",
+        "99996"
+      ]
+    }
+  },
+  {
+    "seed": 53,
+    "task": "expenses",
+    "retrieval": "rag",
+    "ids": [
+      "99996",
+      "2",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991",
+      "99990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 476,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 560
+    },
+    "typed": {
+      "route": "money",
+      "status": "subtotal",
+      "text": "Evidence-limited subtotal: $69.00",
+      "sources": [
+        "99996",
+        "2"
+      ]
+    },
+    "typed_ms": 1.6193999908864498,
+    "expected": "$69.00",
+    "hit": 2,
+    "gold": 2,
+    "oracle": {
+      "route": "money",
+      "status": "total",
+      "text": "$69.00",
+      "sources": [
+        "2",
+        "99996"
+      ]
+    }
+  },
+  {
+    "seed": 53,
+    "task": "expenses",
+    "retrieval": "trace",
+    "ids": [
+      "99996",
+      "2",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991",
+      "99990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 476,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 151
+    },
+    "typed": {
+      "route": "money",
+      "status": "subtotal",
+      "text": "Evidence-limited subtotal: $69.00",
+      "sources": [
+        "99996",
+        "2"
+      ]
+    },
+    "typed_ms": 1.3825999340042472,
+    "ids_reader": {
+      "answer": "I paid $36 for lantern supplies.\nI paid $33 for lantern materials.",
+      "error": null,
+      "ms": 820,
+      "attempts": 1,
+      "input_tokens": 317,
+      "output_tokens": 8
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 675,
+      "attempts": 1,
+      "input_tokens": 542,
+      "output_tokens": 2
+    },
+    "database": {
+      "route": "money",
+      "status": "total",
+      "text": "$69.00",
+      "sources": [
+        "2",
+        "99996"
+      ]
+    },
+    "database_ms": 2155.377099988982,
+    "expected": "$69.00",
+    "hit": 2,
+    "gold": 2,
+    "oracle": {
+      "route": "money",
+      "status": "total",
+      "text": "$69.00",
+      "sources": [
+        "2",
+        "99996"
+      ]
+    }
+  },
+  {
+    "seed": 53,
+    "task": "temporary",
+    "retrieval": "standard",
+    "ids": [
+      "99998",
+      "99997",
+      "99996",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991"
+    ],
+    "direct": {
+      "answer": "Elm",
+      "stop": "stop",
+      "input": 478,
+      "output": 3,
+      "thinking_present": false,
+      "ms": 784
+    },
+    "typed": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Elm",
+      "sources": [
+        "99998"
+      ]
+    },
+    "typed_ms": 1.7813999438658357,
+    "expected": "Elm",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Elm",
+      "sources": [
+        "99998"
+      ]
+    }
+  },
+  {
+    "seed": 53,
+    "task": "temporary",
+    "retrieval": "rag",
+    "ids": [
+      "99998",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991",
+      "99990",
+      "99989"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 500,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 524
+    },
+    "typed": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Elm",
+      "sources": [
+        "99998"
+      ]
+    },
+    "typed_ms": 1.6420000465586782,
+    "expected": "Elm",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Elm",
+      "sources": [
+        "99998"
+      ]
+    }
+  },
+  {
+    "seed": 53,
+    "task": "temporary",
+    "retrieval": "trace",
+    "ids": [
+      "99997",
+      "99998",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991",
+      "99990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 488,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 511
+    },
+    "typed": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Elm",
+      "sources": [
+        "99998"
+      ]
+    },
+    "typed_ms": 1.1756999883800745,
+    "ids_reader": {
+      "answer": "I am visiting Elm for one day.",
+      "error": null,
+      "ms": 965,
+      "attempts": 1,
+      "input_tokens": 312,
+      "output_tokens": 7
+    },
+    "reasoning": {
+      "answer": "On the selected date, 2009-12-30, you are visiting Elm for one day.UNKNOWN",
+      "error": null,
+      "ms": 2156,
+      "attempts": 1,
+      "input_tokens": 552,
+      "output_tokens": 27
+    },
+    "database": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Elm",
+      "sources": [
+        "99998"
+      ]
+    },
+    "database_ms": 1450.0833000056446,
+    "expected": "Elm",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Elm",
+      "sources": [
+        "99998"
+      ]
+    }
+  },
+  {
+    "seed": 53,
+    "task": "forget",
+    "retrieval": "standard",
+    "ids": [
+      "99997",
+      "99996",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991",
+      "99990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 477,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 660
+    },
+    "typed": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 1.6604000702500343,
+    "expected": null,
+    "hit": 0,
+    "gold": 0,
+    "oracle": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    }
+  },
+  {
+    "seed": 53,
+    "task": "forget",
+    "retrieval": "rag",
+    "ids": [],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 59,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 256
+    },
+    "typed": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 0.02810009755194187,
+    "expected": null,
+    "hit": 0,
+    "gold": 0,
+    "oracle": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    }
+  },
+  {
+    "seed": 53,
+    "task": "forget",
+    "retrieval": "trace",
+    "ids": [],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 59,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 132
+    },
+    "typed": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 0.030800001695752144,
+    "ids_reader": {
+      "answer": null,
+      "error": null,
+      "ms": 1,
+      "attempts": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 1,
+      "attempts": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "database": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "database_ms": 999.3646000511944,
+    "expected": null,
+    "hit": 0,
+    "gold": 0,
+    "oracle": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    }
+  },
+  {
+    "seed": 64,
+    "task": "current",
+    "retrieval": "standard",
+    "ids": [
+      "99997",
+      "99996",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991",
+      "99990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 477,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 525
+    },
+    "typed": {
+      "route": "residence",
+      "status": "no support",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 0.9060000302270055,
+    "expected": "Pearl",
+    "hit": 0,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "75001"
+      ]
+    }
+  },
+  {
+    "seed": 64,
+    "task": "current",
+    "retrieval": "rag",
+    "ids": [
+      "75001"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 101,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 213
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "75001"
+      ]
+    },
+    "typed_ms": 0.4005000228062272,
+    "expected": "Pearl",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "75001"
+      ]
+    }
+  },
+  {
+    "seed": 64,
+    "task": "current",
+    "retrieval": "trace",
+    "ids": [
+      "75001"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 101,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 135
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "75001"
+      ]
+    },
+    "typed_ms": 0.32540003303438425,
+    "ids_reader": {
+      "answer": "I now live in Pearl.",
+      "error": null,
+      "ms": 1392,
+      "attempts": 1,
+      "input_tokens": 109,
+      "output_tokens": 14
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 423,
+      "attempts": 1,
+      "input_tokens": 165,
+      "output_tokens": 2
+    },
+    "database": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "75001"
+      ]
+    },
+    "database_ms": 1564.7156001068652,
+    "expected": "Pearl",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "75001"
+      ]
+    }
+  },
+  {
+    "seed": 64,
+    "task": "historical",
+    "retrieval": "standard",
+    "ids": [
+      "14",
+      "13",
+      "12",
+      "11",
+      "10",
+      "9",
+      "8",
+      "7"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 447,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 537
+    },
+    "typed": {
+      "route": "residence",
+      "status": "no support",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 1.4670999953523278,
+    "expected": "Pearl",
+    "hit": 0,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "1"
+      ]
+    }
+  },
+  {
+    "seed": 64,
+    "task": "historical",
+    "retrieval": "rag",
+    "ids": [
+      "1",
+      "14",
+      "13",
+      "12",
+      "11",
+      "10",
+      "9",
+      "8"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 442,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 487
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "1"
+      ]
+    },
+    "typed_ms": 2.002799999900162,
+    "expected": "Pearl",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "1"
+      ]
+    }
+  },
+  {
+    "seed": 64,
+    "task": "historical",
+    "retrieval": "trace",
+    "ids": [
+      "1",
+      "14",
+      "13",
+      "12",
+      "11",
+      "10",
+      "9",
+      "8"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 442,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 156
+    },
+    "typed": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "1"
+      ]
+    },
+    "typed_ms": 1.7862999811768532,
+    "ids_reader": {
+      "answer": null,
+      "error": null,
+      "ms": 896,
+      "attempts": 1,
+      "input_tokens": 320,
+      "output_tokens": 6
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 584,
+      "attempts": 1,
+      "input_tokens": 506,
+      "output_tokens": 2
+    },
+    "database": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "1"
+      ]
+    },
+    "database_ms": 121.53350003063679,
+    "expected": "Pearl",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "residence",
+      "status": "lookup",
+      "text": "Pearl",
+      "sources": [
+        "1"
+      ]
+    }
+  },
+  {
+    "seed": 64,
+    "task": "expenses",
+    "retrieval": "standard",
+    "ids": [
+      "99997",
+      "99996",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991",
+      "99990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 482,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 600
+    },
+    "typed": {
+      "route": "money",
+      "status": "subtotal",
+      "text": "Evidence-limited subtotal: $37.00",
+      "sources": [
+        "99996"
+      ]
+    },
+    "typed_ms": 2.1086999913677573,
+    "expected": "$65.00",
+    "hit": 1,
+    "gold": 2,
+    "oracle": {
+      "route": "money",
+      "status": "total",
+      "text": "$65.00",
+      "sources": [
+        "2",
+        "99996"
+      ]
+    }
+  },
+  {
+    "seed": 64,
+    "task": "expenses",
+    "retrieval": "rag",
+    "ids": [
+      "99996",
+      "2",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991",
+      "99990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 475,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 544
+    },
+    "typed": {
+      "route": "money",
+      "status": "subtotal",
+      "text": "Evidence-limited subtotal: $65.00",
+      "sources": [
+        "99996",
+        "2"
+      ]
+    },
+    "typed_ms": 1.1446999851614237,
+    "expected": "$65.00",
+    "hit": 2,
+    "gold": 2,
+    "oracle": {
+      "route": "money",
+      "status": "total",
+      "text": "$65.00",
+      "sources": [
+        "2",
+        "99996"
+      ]
+    }
+  },
+  {
+    "seed": 64,
+    "task": "expenses",
+    "retrieval": "trace",
+    "ids": [
+      "99996",
+      "2",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991",
+      "99990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 475,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 143
+    },
+    "typed": {
+      "route": "money",
+      "status": "subtotal",
+      "text": "Evidence-limited subtotal: $65.00",
+      "sources": [
+        "99996",
+        "2"
+      ]
+    },
+    "typed_ms": 1.693699974566698,
+    "ids_reader": {
+      "answer": "I paid $37 for kite supplies.\nI paid $28 for kite materials.",
+      "error": null,
+      "ms": 1026,
+      "attempts": 1,
+      "input_tokens": 316,
+      "output_tokens": 8
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 686,
+      "attempts": 1,
+      "input_tokens": 541,
+      "output_tokens": 2
+    },
+    "database": {
+      "route": "money",
+      "status": "total",
+      "text": "$65.00",
+      "sources": [
+        "2",
+        "99996"
+      ]
+    },
+    "database_ms": 2488.979500019923,
+    "expected": "$65.00",
+    "hit": 2,
+    "gold": 2,
+    "oracle": {
+      "route": "money",
+      "status": "total",
+      "text": "$65.00",
+      "sources": [
+        "2",
+        "99996"
+      ]
+    }
+  },
+  {
+    "seed": 64,
+    "task": "temporary",
+    "retrieval": "standard",
+    "ids": [
+      "99998",
+      "99997",
+      "99996",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 479,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 3887
+    },
+    "typed": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Lilac",
+      "sources": [
+        "99998"
+      ]
+    },
+    "typed_ms": 1.8462000880390406,
+    "expected": "Lilac",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Lilac",
+      "sources": [
+        "99998"
+      ]
+    }
+  },
+  {
+    "seed": 64,
+    "task": "temporary",
+    "retrieval": "rag",
+    "ids": [
+      "99998",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991",
+      "99990",
+      "99989"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 500,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 509
+    },
+    "typed": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Lilac",
+      "sources": [
+        "99998"
+      ]
+    },
+    "typed_ms": 2.3030999582260847,
+    "expected": "Lilac",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Lilac",
+      "sources": [
+        "99998"
+      ]
+    }
+  },
+  {
+    "seed": 64,
+    "task": "temporary",
+    "retrieval": "trace",
+    "ids": [
+      "99997",
+      "99998",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991",
+      "99990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 489,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 552
+    },
+    "typed": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Lilac",
+      "sources": [
+        "99998"
+      ]
+    },
+    "typed_ms": 1.7828999552875757,
+    "ids_reader": {
+      "answer": "I am visiting Lilac for one day.",
+      "error": null,
+      "ms": 1013,
+      "attempts": 1,
+      "input_tokens": 313,
+      "output_tokens": 7
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 817,
+      "attempts": 1,
+      "input_tokens": 553,
+      "output_tokens": 2
+    },
+    "database": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Lilac",
+      "sources": [
+        "99998"
+      ]
+    },
+    "database_ms": 1858.6209999630228,
+    "expected": "Lilac",
+    "hit": 1,
+    "gold": 1,
+    "oracle": {
+      "route": "visit",
+      "status": "lookup",
+      "text": "Lilac",
+      "sources": [
+        "99998"
+      ]
+    }
+  },
+  {
+    "seed": 64,
+    "task": "forget",
+    "retrieval": "standard",
+    "ids": [
+      "99997",
+      "99996",
+      "99995",
+      "99994",
+      "99993",
+      "99992",
+      "99991",
+      "99990"
+    ],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 477,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 769
+    },
+    "typed": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 1.4676999999210238,
+    "expected": null,
+    "hit": 0,
+    "gold": 0,
+    "oracle": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    }
+  },
+  {
+    "seed": 64,
+    "task": "forget",
+    "retrieval": "rag",
+    "ids": [],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 59,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 274
+    },
+    "typed": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 0.03599992487579584,
+    "expected": null,
+    "hit": 0,
+    "gold": 0,
+    "oracle": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    }
+  },
+  {
+    "seed": 64,
+    "task": "forget",
+    "retrieval": "trace",
+    "ids": [],
+    "direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 59,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 140
+    },
+    "typed": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "typed_ms": 0.03550003748387098,
+    "ids_reader": {
+      "answer": null,
+      "error": null,
+      "ms": 2,
+      "attempts": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "reasoning": {
+      "answer": null,
+      "error": null,
+      "ms": 2,
+      "attempts": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "database": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    },
+    "database_ms": 1083.1750000361353,
+    "expected": null,
+    "hit": 0,
+    "gold": 0,
+    "oracle": {
+      "route": "open",
+      "status": "unsupported",
+      "text": null,
+      "sources": []
+    }
+  }
+]

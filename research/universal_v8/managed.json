@@ -1,0 +1,302 @@
+{
+  "arms": {
+    "managed": {
+      "abstentions": 14,
+      "attempts": 1,
+      "cache_hits": 0,
+      "delivered": 0,
+      "eligible": 0,
+      "errors": 13,
+      "failure_inclusive": 0.0,
+      "input_tokens": 235,
+      "latency_ms": 868.5485000023618,
+      "n": 14,
+      "nominated": 19,
+      "output_tokens": 6,
+      "score_sum": 0.0,
+      "seconds": 0.9070059999357909,
+      "words": 0
+    }
+  },
+  "calculation_questions": [],
+  "ingestion": [
+    {
+      "bytes": 24576,
+      "complete": true,
+      "ingestion_calls": 0,
+      "ingestion_tokens": 0,
+      "prior": "incomplete",
+      "readable": 0,
+      "scanned": 487
+    },
+    {
+      "bytes": 24576,
+      "complete": true,
+      "ingestion_calls": 0,
+      "ingestion_tokens": 0,
+      "prior": "completed",
+      "readable": 7,
+      "scanned": 589
+    },
+    {
+      "bytes": 24576,
+      "complete": true,
+      "ingestion_calls": 0,
+      "ingestion_tokens": 0,
+      "prior": "incomplete",
+      "readable": 0,
+      "scanned": 474
+    },
+    {
+      "bytes": 24576,
+      "complete": true,
+      "ingestion_calls": 0,
+      "ingestion_tokens": 0,
+      "prior": "incomplete",
+      "readable": 0,
+      "scanned": 483
+    },
+    {
+      "bytes": 24576,
+      "complete": true,
+      "ingestion_calls": 0,
+      "ingestion_tokens": 0,
+      "prior": "incomplete",
+      "readable": 0,
+      "scanned": 243
+    },
+    {
+      "bytes": 24576,
+      "complete": true,
+      "ingestion_calls": 0,
+      "ingestion_tokens": 0,
+      "prior": "incomplete",
+      "readable": 0,
+      "scanned": 550
+    },
+    {
+      "bytes": 24576,
+      "complete": true,
+      "ingestion_calls": 0,
+      "ingestion_tokens": 0,
+      "prior": "incomplete",
+      "readable": 0,
+      "scanned": 466
+    },
+    {
+      "bytes": 24576,
+      "complete": true,
+      "ingestion_calls": 0,
+      "ingestion_tokens": 0,
+      "prior": "incomplete",
+      "readable": 0,
+      "scanned": 476
+    },
+    {
+      "bytes": 24576,
+      "complete": true,
+      "ingestion_calls": 0,
+      "ingestion_tokens": 0,
+      "prior": "incomplete",
+      "readable": 0,
+      "scanned": 538
+    },
+    {
+      "bytes": 24576,
+      "complete": true,
+      "ingestion_calls": 0,
+      "ingestion_tokens": 0,
+      "prior": "incomplete",
+      "readable": 0,
+      "scanned": 476
+    },
+    {
+      "bytes": 24576,
+      "complete": true,
+      "ingestion_calls": 0,
+      "ingestion_tokens": 0,
+      "prior": "incomplete",
+      "readable": 0,
+      "scanned": 49
+    },
+    {
+      "bytes": 24576,
+      "complete": true,
+      "ingestion_calls": 0,
+      "ingestion_tokens": 0,
+      "prior": "incomplete",
+      "readable": 0,
+      "scanned": 481
+    },
+    {
+      "bytes": 24576,
+      "complete": true,
+      "ingestion_calls": 0,
+      "ingestion_tokens": 0,
+      "prior": "incomplete",
+      "readable": 0,
+      "scanned": 493
+    },
+    {
+      "bytes": 24576,
+      "complete": true,
+      "ingestion_calls": 0,
+      "ingestion_tokens": 0,
+      "prior": "incomplete",
+      "readable": 0,
+      "scanned": 523
+    }
+  ],
+  "judge": {
+    "attempts": 0,
+    "cache_hits": 0,
+    "cost_usd": "0",
+    "input_tokens": 0,
+    "latency_ms": 0,
+    "models": [],
+    "output_tokens": 0,
+    "statuses": {}
+  },
+  "questions": [
+    {
+      "arm": "managed",
+      "delivered": 0,
+      "eligible": 0,
+      "number": 1,
+      "outcome": "unavailable",
+      "score": 0.0,
+      "words": 0
+    },
+    {
+      "arm": "managed",
+      "delivered": 0,
+      "eligible": 0,
+      "number": 2,
+      "outcome": "abstained",
+      "score": 0.0,
+      "words": 0
+    },
+    {
+      "arm": "managed",
+      "delivered": 0,
+      "eligible": 0,
+      "number": 3,
+      "outcome": "unavailable",
+      "score": 0.0,
+      "words": 0
+    },
+    {
+      "arm": "managed",
+      "delivered": 0,
+      "eligible": 0,
+      "number": 4,
+      "outcome": "unavailable",
+      "score": 0.0,
+      "words": 0
+    },
+    {
+      "arm": "managed",
+      "delivered": 0,
+      "eligible": 0,
+      "number": 5,
+      "outcome": "unavailable",
+      "score": 0.0,
+      "words": 0
+    },
+    {
+      "arm": "managed",
+      "delivered": 0,
+      "eligible": 0,
+      "number": 6,
+      "outcome": "unavailable",
+      "score": 0.0,
+      "words": 0
+    },
+    {
+      "arm": "managed",
+      "delivered": 0,
+      "eligible": 0,
+      "number": 7,
+      "outcome": "unavailable",
+      "score": 0.0,
+      "words": 0
+    },
+    {
+      "arm": "managed",
+      "delivered": 0,
+      "eligible": 0,
+      "number": 8,
+      "outcome": "unavailable",
+      "score": 0.0,
+      "words": 0
+    },
+    {
+      "arm": "managed",
+      "delivered": 0,
+      "eligible": 0,
+      "number": 9,
+      "outcome": "unavailable",
+      "score": 0.0,
+      "words": 0
+    },
+    {
+      "arm": "managed",
+      "delivered": 0,
+      "eligible": 0,
+      "number": 10,
+      "outcome": "unavailable",
+      "score": 0.0,
+      "words": 0
+    },
+    {
+      "arm": "managed",
+      "delivered": 0,
+      "eligible": 0,
+      "number": 11,
+      "outcome": "unavailable",
+      "score": 0.0,
+      "words": 0
+    },
+    {
+      "arm": "managed",
+      "delivered": 0,
+      "eligible": 0,
+      "number": 12,
+      "outcome": "unavailable",
+      "score": 0.0,
+      "words": 0
+    },
+    {
+      "arm": "managed",
+      "delivered": 0,
+      "eligible": 0,
+      "number": 13,
+      "outcome": "unavailable",
+      "score": 0.0,
+      "words": 0
+    },
+    {
+      "arm": "managed",
+      "delivered": 0,
+      "eligible": 0,
+      "number": 14,
+      "outcome": "unavailable",
+      "score": 0.0,
+      "words": 0
+    }
+  ],
+  "reader": {
+    "attempts": 1,
+    "cache_hits": 0,
+    "cost_usd": "0",
+    "input_tokens": 235,
+    "latency_ms": 868.5485000023618,
+    "models": [
+      "qwen2.5:7b-instruct-q4_K_M"
+    ],
+    "output_tokens": 6,
+    "statuses": {
+      "ok": 1
+    }
+  }
+}
