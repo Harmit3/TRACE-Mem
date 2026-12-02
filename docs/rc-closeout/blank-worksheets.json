@@ -1,0 +1,8 @@
+{
+  "instructions": "Use a separate JSONL file for each section. These are blank field layouts. Submit the private reference key separately. Do not send this combined worksheet to inference.",
+  "source": {"history_id":"","source_id":"","observed_date":"","effective_from":"","effective_to":null,"speaker":"","text":""},
+  "grant": {"history_id":"","source_id":"","recipient":"","scope":"","permission":"","valid_from":"","valid_to":null,"revoked_or_forgotten_at":null},
+  "question": {"history_id":"","question_id":"","question":"","as_of":""},
+  "private_reference_key": {"history_id":"","question_id":"","complete_answers":[],"accepted_variants":[],"currency_or_unit":"","coverage":"","required_abstention":null,"supporting_source_ids":[],"rationale":"","ambiguity_flags":[]},
+  "author_attestation": {"author_code":"","family_id":"","authored_independently":null,"overlap_disclosure":"","date":""}
+}
