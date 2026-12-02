@@ -1,0 +1,282 @@
+[
+  {
+    "seed": 31,
+    "task": "current",
+    "sql": "Cobalt",
+    "expected": "Cobalt",
+    "oracle_direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 100,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 550
+    }
+  },
+  {
+    "seed": 31,
+    "task": "historical",
+    "sql": "Willow",
+    "expected": "Willow",
+    "oracle_direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 104,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 196
+    }
+  },
+  {
+    "seed": 31,
+    "task": "expenses",
+    "sql": "$40.00",
+    "expected": "$40.00",
+    "oracle_direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 144,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 226
+    }
+  },
+  {
+    "seed": 31,
+    "task": "temporary",
+    "sql": "Pearl",
+    "expected": "Pearl",
+    "oracle_direct": {
+      "answer": "Pearl",
+      "stop": "stop",
+      "input": 113,
+      "output": 3,
+      "thinking_present": false,
+      "ms": 253
+    }
+  },
+  {
+    "seed": 31,
+    "task": "forget",
+    "sql": null,
+    "expected": null,
+    "oracle_direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 59,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 332
+    }
+  },
+  {
+    "seed": 42,
+    "task": "current",
+    "sql": "Copper",
+    "expected": "Copper",
+    "oracle_direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 101,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 208
+    }
+  },
+  {
+    "seed": 42,
+    "task": "historical",
+    "sql": "Copper",
+    "expected": "Copper",
+    "oracle_direct": {
+      "answer": "Copper",
+      "stop": "stop",
+      "input": 104,
+      "output": 3,
+      "thinking_present": false,
+      "ms": 439
+    }
+  },
+  {
+    "seed": 42,
+    "task": "expenses",
+    "sql": "$38.00",
+    "expected": "$58.00",
+    "oracle_direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 189,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 252
+    }
+  },
+  {
+    "seed": 42,
+    "task": "temporary",
+    "sql": "Lilac",
+    "expected": "Lilac",
+    "oracle_direct": {
+      "answer": "Lilac",
+      "stop": "stop",
+      "input": 116,
+      "output": 4,
+      "thinking_present": false,
+      "ms": 276
+    }
+  },
+  {
+    "seed": 42,
+    "task": "forget",
+    "sql": null,
+    "expected": null,
+    "oracle_direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 59,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 313
+    }
+  },
+  {
+    "seed": 53,
+    "task": "current",
+    "sql": "Pearl",
+    "expected": "Pearl",
+    "oracle_direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 101,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 190
+    }
+  },
+  {
+    "seed": 53,
+    "task": "historical",
+    "sql": "Cobalt",
+    "expected": "Cobalt",
+    "oracle_direct": {
+      "answer": "Cobalt",
+      "stop": "stop",
+      "input": 105,
+      "output": 4,
+      "thinking_present": false,
+      "ms": 380
+    }
+  },
+  {
+    "seed": 53,
+    "task": "expenses",
+    "sql": "$69.00",
+    "expected": "$69.00",
+    "oracle_direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 146,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 219
+    }
+  },
+  {
+    "seed": 53,
+    "task": "temporary",
+    "sql": "Elm",
+    "expected": "Elm",
+    "oracle_direct": {
+      "answer": "Elm",
+      "stop": "stop",
+      "input": 115,
+      "output": 3,
+      "thinking_present": false,
+      "ms": 227
+    }
+  },
+  {
+    "seed": 53,
+    "task": "forget",
+    "sql": null,
+    "expected": null,
+    "oracle_direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 59,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 322
+    }
+  },
+  {
+    "seed": 64,
+    "task": "current",
+    "sql": "Pearl",
+    "expected": "Pearl",
+    "oracle_direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 101,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 180
+    }
+  },
+  {
+    "seed": 64,
+    "task": "historical",
+    "sql": "Pearl",
+    "expected": "Pearl",
+    "oracle_direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 104,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 293
+    }
+  },
+  {
+    "seed": 64,
+    "task": "expenses",
+    "sql": "$65.00",
+    "expected": "$65.00",
+    "oracle_direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 146,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 214
+    }
+  },
+  {
+    "seed": 64,
+    "task": "temporary",
+    "sql": "Lilac",
+    "expected": "Lilac",
+    "oracle_direct": {
+      "answer": "Lilac",
+      "stop": "stop",
+      "input": 116,
+      "output": 4,
+      "thinking_present": false,
+      "ms": 268
+    }
+  },
+  {
+    "seed": 64,
+    "task": "forget",
+    "sql": null,
+    "expected": null,
+    "oracle_direct": {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 59,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 331
+    }
+  }
+]

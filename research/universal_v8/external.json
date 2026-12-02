@@ -1,0 +1,303 @@
+{
+  "locomo": {
+    "frozen_cost": {
+      "abstentions": 1,
+      "attempts": 8,
+      "cache_hits": 0,
+      "delivered": 5,
+      "eligible": 11,
+      "errors": 0,
+      "failure_inclusive": 0.014653947203452153,
+      "input_tokens": 3707,
+      "latency_ms": 15511.889000190422,
+      "n": 8,
+      "nominated": 11,
+      "output_tokens": 68,
+      "score_sum": 0.11723157762761723,
+      "seconds": 15.955536999739707,
+      "words": 462
+    },
+    "locked_sha256": "56ae60e9f307b196d61d1c493ce0f92cf7ce04b50cc1c2d6561175aa7c1f85f9",
+    "n": 8,
+    "replay_calls": 0,
+    "routes": [
+      {
+        "decision": "unsupported",
+        "ms": 0.11419993825256824,
+        "n": 1,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.06760004907846451,
+        "n": 2,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.11250004172325134,
+        "n": 3,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.11100003030151129,
+        "n": 4,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.11010002344846725,
+        "n": 5,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.12209999840706587,
+        "n": 6,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.10210007894784212,
+        "n": 7,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.10020006448030472,
+        "n": 8,
+        "route": "open"
+      }
+    ],
+    "score": 0.014653947203452153
+  },
+  "longmemeval": {
+    "frozen_cost": {
+      "abstentions": 6,
+      "attempts": 14,
+      "cache_hits": 0,
+      "delivered": 12,
+      "eligible": 16,
+      "errors": 0,
+      "failure_inclusive": 0.2857142857142857,
+      "input_tokens": 9937,
+      "latency_ms": 20143.1381002767,
+      "n": 14,
+      "nominated": 19,
+      "output_tokens": 125,
+      "score_sum": 4.0,
+      "seconds": 20.376918599940836,
+      "words": 1962
+    },
+    "locked_sha256": "8f708b73e82ecdcc658b714e845d97604a35884e126ae62e0fb066061a9c8d8a",
+    "n": 14,
+    "replay_calls": 0,
+    "routes": [
+      {
+        "decision": "unsupported",
+        "ms": 0.08190004155039787,
+        "n": 1,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.11909997556358576,
+        "n": 2,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.12060010340064764,
+        "n": 3,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.16249995678663254,
+        "n": 4,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.11300004553049803,
+        "n": 5,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.11429993901401758,
+        "n": 6,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.11180003639310598,
+        "n": 7,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.10379997547715902,
+        "n": 8,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.10109995491802692,
+        "n": 9,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.10649999603629112,
+        "n": 10,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.12149999383836985,
+        "n": 11,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.10529998689889908,
+        "n": 12,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.14110002666711807,
+        "n": 13,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.16359996516257524,
+        "n": 14,
+        "route": "open"
+      }
+    ],
+    "score": 0.2857142857142857
+  },
+  "memora": {
+    "frozen_cost": {
+      "abstentions": 1,
+      "attempts": 15,
+      "cache_hits": 0,
+      "delivered": 51,
+      "eligible": 76,
+      "errors": 0,
+      "failure_inclusive": 0.4066666666666666,
+      "forgetting_absence_checks": 24,
+      "forgetting_absence_hits": 24,
+      "input_tokens": 5409,
+      "latency_ms": 32451.708799693733,
+      "memory_presence_checks": 41,
+      "memory_presence_hits": 19,
+      "n": 15,
+      "nominated": 79,
+      "output_tokens": 180,
+      "score_sum": 6.1,
+      "seconds": 32.84669610019773,
+      "words": 712
+    },
+    "locked_sha256": "3fc45949154d1afc6259cb2d5ed808aafd623f100e43acf3facb43210b6ebddd",
+    "n": 15,
+    "replay_calls": 0,
+    "routes": [
+      {
+        "decision": "unsupported",
+        "ms": 1.7398999771103263,
+        "n": 1,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.07940002251416445,
+        "n": 2,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.0681000528857112,
+        "n": 3,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.06660004146397114,
+        "n": 4,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.06789993494749069,
+        "n": 5,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.06850005593150854,
+        "n": 6,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.07139996159821749,
+        "n": 7,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.07409998215734959,
+        "n": 8,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.06910006050020456,
+        "n": 9,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.08379993960261345,
+        "n": 10,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.07189996540546417,
+        "n": 11,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.09730004239827394,
+        "n": 12,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.07579999510198832,
+        "n": 13,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.07299997378140688,
+        "n": 14,
+        "route": "open"
+      },
+      {
+        "decision": "unsupported",
+        "ms": 0.05000003147870302,
+        "n": 15,
+        "route": "open"
+      }
+    ],
+    "score": 0.4066666666666666
+  }
+}

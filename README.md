@@ -52,6 +52,8 @@ Cite **TRACE-Mem project**, the software version and exact release commit using 
 
 ## Memory Laboratory and external benchmarks
 
+Universal V8 compared readers on fixed, authorized evidence from four large fictional histories. Typed lookup improved exact answers from 5/20 to 16/20, while conventional SQL reached 19/20. All 37 external development questions fell back to V5. [V8 reader failure analysis and results](research/universal_v8/report.md)
+
 The optional Universal V6 laboratory adds restartable fictional practice and a cited span reader. Its development comparison retained the V5 baseline after V6 lost Memora accuracy on identical retrieved passages. [Practice guide](research/universal_v6/guide.md) · [V6 findings and measurements](research/universal_v6/findings.md)
 
 The separate [V5 Memory Laboratory](research/universal_v5/guide.md) runs fictional histories of up to 10,000 messages over ten simulated years. Launch it with `python -m trace_mem.memory_lab`. [Memora findings](research/universal_v5/findings.md) · [LongMemEval, LoCoMo and simulated-time results](research/universal_v5/external-results.md)

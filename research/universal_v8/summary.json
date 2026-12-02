@@ -1,0 +1,32 @@
+{
+  "standard": {
+    "cases": 20,
+    "reproduced": 20,
+    "matched_hits": 20,
+    "gold": 21,
+    "hit": 8,
+    "typed_exact": 8,
+    "typed_subtotals": 4,
+    "direct_exact": 7
+  },
+  "rag": {
+    "cases": 20,
+    "reproduced": 20,
+    "matched_hits": 20,
+    "gold": 21,
+    "hit": 20,
+    "typed_exact": 16,
+    "typed_subtotals": 4,
+    "direct_exact": 5
+  },
+  "trace": {
+    "cases": 20,
+    "reproduced": 20,
+    "matched_hits": 20,
+    "gold": 21,
+    "hit": 21,
+    "typed_exact": 16,
+    "typed_subtotals": 4,
+    "direct_exact": 5
+  }
+}

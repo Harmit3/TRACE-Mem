@@ -1,0 +1,82 @@
+[
+  {
+    "task": "historical",
+    "shape": "json",
+    "instructions": "Use only the given evidence. Give just the name, number, yes, no or UNKNOWN.",
+    "answer": "UNKNOWN",
+    "stop": "stop",
+    "input": 447,
+    "output": 2,
+    "ms": 16920
+  },
+  {
+    "task": "historical",
+    "shape": "json",
+    "instructions": "Use only supplied records. Treat the selected date as the as-of date. For spending add the applicable amounts in separate records and preserve the currency. Return the answer or UNKNOWN.",
+    "answer": "I live in Willow.",
+    "stop": "stop",
+    "input": 463,
+    "output": 6,
+    "ms": 23306
+  },
+  {
+    "task": "historical",
+    "shape": "lines",
+    "instructions": "Use only the given evidence. Give just the name, number, yes, no or UNKNOWN.",
+    "answer": "UNKNOWN",
+    "stop": "stop",
+    "input": 334,
+    "output": 2,
+    "ms": 439
+  },
+  {
+    "task": "historical",
+    "shape": "lines",
+    "instructions": "Use only supplied records. Treat the selected date as the as-of date. For spending add the applicable amounts in separate records and preserve the currency. Return the answer or UNKNOWN.",
+    "answer": "I live in Willow.",
+    "stop": "stop",
+    "input": 350,
+    "output": 6,
+    "ms": 693
+  },
+  {
+    "task": "expenses",
+    "shape": "json",
+    "instructions": "Use only the given evidence. Give just the name, number, yes, no or UNKNOWN.",
+    "answer": "UNKNOWN",
+    "stop": "stop",
+    "input": 462,
+    "output": 2,
+    "ms": 567
+  },
+  {
+    "task": "expenses",
+    "shape": "json",
+    "instructions": "Use only supplied records. Treat the selected date as the as-of date. For spending add the applicable amounts in separate records and preserve the currency. Return the answer or UNKNOWN.",
+    "answer": "UNKNOWN",
+    "stop": "stop",
+    "input": 478,
+    "output": 2,
+    "ms": 569
+  },
+  {
+    "task": "expenses",
+    "shape": "lines",
+    "instructions": "Use only the given evidence. Give just the name, number, yes, no or UNKNOWN.",
+    "answer": "UNKNOWN",
+    "stop": "stop",
+    "input": 334,
+    "output": 2,
+    "ms": 437
+  },
+  {
+    "task": "expenses",
+    "shape": "lines",
+    "instructions": "Use only supplied records. Treat the selected date as the as-of date. For spending add the applicable amounts in separate records and preserve the currency. Return the answer or UNKNOWN.",
+    "answer": "UNKNOWN",
+    "stop": "stop",
+    "input": 350,
+    "output": 2,
+    "ms": 462
+  }
+]

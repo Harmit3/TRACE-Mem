@@ -1,0 +1,1021 @@
+{
+  "rows": [
+    {
+      "seed": 31,
+      "task": "current",
+      "arm": "direct",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 31,
+      "task": "current",
+      "arm": "ids",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 31,
+      "task": "current",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 31,
+      "task": "current",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 31,
+      "task": "current",
+      "arm": "database",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 31,
+      "task": "historical",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 31,
+      "task": "historical",
+      "arm": "ids",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 31,
+      "task": "historical",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 31,
+      "task": "historical",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 31,
+      "task": "historical",
+      "arm": "database",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 31,
+      "task": "expenses",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 31,
+      "task": "expenses",
+      "arm": "ids",
+      "grade": "NO",
+      "exact": false
+    },
+    {
+      "seed": 31,
+      "task": "expenses",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 31,
+      "task": "expenses",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": false
+    },
+    {
+      "seed": 31,
+      "task": "expenses",
+      "arm": "database",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 31,
+      "task": "temporary",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 31,
+      "task": "temporary",
+      "arm": "ids",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 31,
+      "task": "temporary",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 31,
+      "task": "temporary",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 31,
+      "task": "temporary",
+      "arm": "database",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 31,
+      "task": "forget",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 31,
+      "task": "forget",
+      "arm": "ids",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 31,
+      "task": "forget",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 31,
+      "task": "forget",
+      "arm": "hybrid",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 31,
+      "task": "forget",
+      "arm": "database",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "task": "current",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 42,
+      "task": "current",
+      "arm": "ids",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 42,
+      "task": "current",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 42,
+      "task": "current",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "task": "current",
+      "arm": "database",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "task": "historical",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 42,
+      "task": "historical",
+      "arm": "ids",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 42,
+      "task": "historical",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 42,
+      "task": "historical",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "task": "historical",
+      "arm": "database",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "task": "expenses",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 42,
+      "task": "expenses",
+      "arm": "ids",
+      "grade": "NO",
+      "exact": false
+    },
+    {
+      "seed": 42,
+      "task": "expenses",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 42,
+      "task": "expenses",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": false
+    },
+    {
+      "seed": 42,
+      "task": "expenses",
+      "arm": "database",
+      "grade": "NO",
+      "exact": false
+    },
+    {
+      "seed": 42,
+      "task": "temporary",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 42,
+      "task": "temporary",
+      "arm": "ids",
+      "grade": "NO",
+      "exact": false
+    },
+    {
+      "seed": 42,
+      "task": "temporary",
+      "arm": "reasoning",
+      "grade": "NO",
+      "exact": false
+    },
+    {
+      "seed": 42,
+      "task": "temporary",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "task": "temporary",
+      "arm": "database",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "task": "forget",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "task": "forget",
+      "arm": "ids",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "task": "forget",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "task": "forget",
+      "arm": "hybrid",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "task": "forget",
+      "arm": "database",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 53,
+      "task": "current",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 53,
+      "task": "current",
+      "arm": "ids",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 53,
+      "task": "current",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 53,
+      "task": "current",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 53,
+      "task": "current",
+      "arm": "database",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 53,
+      "task": "historical",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 53,
+      "task": "historical",
+      "arm": "ids",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 53,
+      "task": "historical",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 53,
+      "task": "historical",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 53,
+      "task": "historical",
+      "arm": "database",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 53,
+      "task": "expenses",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 53,
+      "task": "expenses",
+      "arm": "ids",
+      "grade": "NO",
+      "exact": false
+    },
+    {
+      "seed": 53,
+      "task": "expenses",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 53,
+      "task": "expenses",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": false
+    },
+    {
+      "seed": 53,
+      "task": "expenses",
+      "arm": "database",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 53,
+      "task": "temporary",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 53,
+      "task": "temporary",
+      "arm": "ids",
+      "grade": "NO",
+      "exact": false
+    },
+    {
+      "seed": 53,
+      "task": "temporary",
+      "arm": "reasoning",
+      "grade": "NO",
+      "exact": false
+    },
+    {
+      "seed": 53,
+      "task": "temporary",
+      "arm": "hybrid",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 53,
+      "task": "temporary",
+      "arm": "database",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 53,
+      "task": "forget",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 53,
+      "task": "forget",
+      "arm": "ids",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 53,
+      "task": "forget",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 53,
+      "task": "forget",
+      "arm": "hybrid",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 53,
+      "task": "forget",
+      "arm": "database",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 64,
+      "task": "current",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 64,
+      "task": "current",
+      "arm": "ids",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 64,
+      "task": "current",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 64,
+      "task": "current",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 64,
+      "task": "current",
+      "arm": "database",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 64,
+      "task": "historical",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 64,
+      "task": "historical",
+      "arm": "ids",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 64,
+      "task": "historical",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 64,
+      "task": "historical",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 64,
+      "task": "historical",
+      "arm": "database",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 64,
+      "task": "expenses",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 64,
+      "task": "expenses",
+      "arm": "ids",
+      "grade": "NO",
+      "exact": false
+    },
+    {
+      "seed": 64,
+      "task": "expenses",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 64,
+      "task": "expenses",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": false
+    },
+    {
+      "seed": 64,
+      "task": "expenses",
+      "arm": "database",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 64,
+      "task": "temporary",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 64,
+      "task": "temporary",
+      "arm": "ids",
+      "grade": "NO",
+      "exact": false
+    },
+    {
+      "seed": 64,
+      "task": "temporary",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": false
+    },
+    {
+      "seed": 64,
+      "task": "temporary",
+      "arm": "hybrid",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 64,
+      "task": "temporary",
+      "arm": "database",
+      "grade": "NO",
+      "exact": true
+    },
+    {
+      "seed": 64,
+      "task": "forget",
+      "arm": "direct",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 64,
+      "task": "forget",
+      "arm": "ids",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 64,
+      "task": "forget",
+      "arm": "reasoning",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 64,
+      "task": "forget",
+      "arm": "hybrid",
+      "grade": "YES",
+      "exact": true
+    },
+    {
+      "seed": 64,
+      "task": "forget",
+      "arm": "database",
+      "grade": "YES",
+      "exact": true
+    }
+  ],
+  "unique_calls": [
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 92,
+      "output": 2,
+      "ms": 10659
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 96,
+      "output": 2,
+      "ms": 62
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 90,
+      "output": 2,
+      "ms": 65
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 92,
+      "output": 2,
+      "ms": 67
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 93,
+      "output": 2,
+      "ms": 66
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 95,
+      "output": 2,
+      "ms": 66
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 111,
+      "output": 2,
+      "ms": 51
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 103,
+      "output": 2,
+      "ms": 55
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 97,
+      "output": 2,
+      "ms": 73
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 92,
+      "output": 2,
+      "ms": 56
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 99,
+      "output": 2,
+      "ms": 54
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 93,
+      "output": 2,
+      "ms": 57
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 88,
+      "output": 2,
+      "ms": 55
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 89,
+      "output": 2,
+      "ms": 50
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 94,
+      "output": 2,
+      "ms": 50
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 90,
+      "output": 2,
+      "ms": 69
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 92,
+      "output": 2,
+      "ms": 55
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 93,
+      "output": 2,
+      "ms": 56
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 95,
+      "output": 2,
+      "ms": 75
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 111,
+      "output": 2,
+      "ms": 73
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 103,
+      "output": 2,
+      "ms": 62
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 97,
+      "output": 2,
+      "ms": 62
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 93,
+      "output": 2,
+      "ms": 56
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 101,
+      "output": 2,
+      "ms": 51
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 114,
+      "output": 2,
+      "ms": 53
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 95,
+      "output": 2,
+      "ms": 48
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 89,
+      "output": 2,
+      "ms": 56
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 94,
+      "output": 2,
+      "ms": 70
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 90,
+      "output": 2,
+      "ms": 54
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 93,
+      "output": 2,
+      "ms": 75
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 95,
+      "output": 2,
+      "ms": 73
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 95,
+      "output": 2,
+      "ms": 67
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 111,
+      "output": 2,
+      "ms": 52
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 103,
+      "output": 2,
+      "ms": 50
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 97,
+      "output": 2,
+      "ms": 52
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 92,
+      "output": 2,
+      "ms": 55
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 99,
+      "output": 2,
+      "ms": 50
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 112,
+      "output": 2,
+      "ms": 54
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 93,
+      "output": 2,
+      "ms": 59
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 92,
+      "output": 2,
+      "ms": 56
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 93,
+      "output": 2,
+      "ms": 58
+    },
+    {
+      "answer": "YES",
+      "stop": "stop",
+      "input": 95,
+      "output": 2,
+      "ms": 63
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 111,
+      "output": 2,
+      "ms": 58
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 103,
+      "output": 2,
+      "ms": 56
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 97,
+      "output": 2,
+      "ms": 57
+    }
+  ]
+}

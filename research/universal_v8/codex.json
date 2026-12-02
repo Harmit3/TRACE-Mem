@@ -1,0 +1,28 @@
+[
+  {
+    "model": "llama3.2",
+    "completed_reads": 1,
+    "final": [
+      "cayenne"
+    ],
+    "usage": {
+      "input_tokens": 2495,
+      "cached_input_tokens": 4,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 28,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "model": "qwen2.5",
+    "completed_reads": 0,
+    "final": [],
+    "usage": {
+      "input_tokens": 2050,
+      "cached_input_tokens": 3,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 27,
+      "reasoning_output_tokens": 0
+    }
+  }
+]
