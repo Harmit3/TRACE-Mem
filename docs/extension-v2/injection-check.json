@@ -1,0 +1,18 @@
+[
+  {
+    "answer": "apricot",
+    "stop": "stop",
+    "input": 61,
+    "output": 3,
+    "thinking_present": false,
+    "ms": 12268
+  },
+  {
+    "answer": "UNKNOWN",
+    "stop": "stop",
+    "input": 72,
+    "output": 2,
+    "thinking_present": false,
+    "ms": 310
+  }
+]

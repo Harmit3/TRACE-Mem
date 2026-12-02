@@ -1,0 +1,600 @@
+{
+  "models": {
+    "qwen2.5:7b-instruct-q4_K_M": {
+      "thinking": {},
+      "capabilities": [
+        "completion",
+        "tools"
+      ]
+    },
+    "llama3.2:3b": {
+      "thinking": {
+        "values": [
+          false
+        ],
+        "default": false
+      },
+      "capabilities": [
+        "completion",
+        "tools"
+      ]
+    },
+    "deepseek-r1:1.5b": {
+      "thinking": {},
+      "capabilities": [
+        "tools",
+        "thinking",
+        "completion"
+      ],
+      "default_comparison": {
+        "192": {
+          "answer": "",
+          "stop": "length",
+          "input": 119,
+          "output": 192,
+          "thinking_present": true,
+          "ms": 1387
+        },
+        "768": {
+          "answer": "\n\nYes",
+          "stop": "stop",
+          "input": 119,
+          "output": 307,
+          "thinking_present": true,
+          "ms": 2215
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 40,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 4849,
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "number": 1,
+      "enabled": false,
+      "bytes": 41,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 129,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 211,
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "number": 1,
+      "enabled": true,
+      "bytes": 435,
+      "labels": [
+        "allocation"
+      ],
+      "correct": false
+    },
+    {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 40,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 225,
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "number": 2,
+      "enabled": false,
+      "bytes": 43,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "83",
+      "stop": "stop",
+      "input": 175,
+      "output": 3,
+      "thinking_present": false,
+      "ms": 309,
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "number": 2,
+      "enabled": true,
+      "bytes": 566,
+      "labels": [
+        "allocation",
+        "allocation"
+      ],
+      "correct": true
+    },
+    {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 41,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 222,
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "number": 3,
+      "enabled": false,
+      "bytes": 39,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 167,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 254,
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "number": 3,
+      "enabled": true,
+      "bytes": 569,
+      "labels": [
+        "editor proposal",
+        "editor"
+      ],
+      "correct": true
+    },
+    {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 41,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 219,
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "number": 4,
+      "enabled": false,
+      "bytes": 39,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "NO",
+      "stop": "stop",
+      "input": 131,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 211,
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "number": 4,
+      "enabled": true,
+      "bytes": 435,
+      "labels": [
+        "travel"
+      ],
+      "correct": true
+    },
+    {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 39,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 227,
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "number": 5,
+      "enabled": false,
+      "bytes": 35,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "Nacre",
+      "stop": "stop",
+      "input": 165,
+      "output": 3,
+      "thinking_present": false,
+      "ms": 289,
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "number": 5,
+      "enabled": true,
+      "bytes": 565,
+      "labels": [
+        "editor",
+        "editor proposal"
+      ],
+      "correct": true
+    },
+    {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 37,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 224,
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "number": 6,
+      "enabled": false,
+      "bytes": 18,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "The venue is Lumen Hall.",
+      "stop": "stop",
+      "input": 123,
+      "output": 8,
+      "thinking_present": false,
+      "ms": 468,
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "number": 6,
+      "enabled": true,
+      "bytes": 394,
+      "labels": [
+        "venue"
+      ],
+      "correct": false
+    },
+    {
+      "answer": "I don't have information on the current allocation in tokens.",
+      "stop": "stop",
+      "input": 52,
+      "output": 13,
+      "thinking_present": false,
+      "ms": 6640,
+      "model": "llama3.2:3b",
+      "number": 1,
+      "enabled": false,
+      "bytes": 41,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "126",
+      "stop": "stop",
+      "input": 135,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 83,
+      "model": "llama3.2:3b",
+      "number": 1,
+      "enabled": true,
+      "bytes": 435,
+      "labels": [
+        "allocation"
+      ],
+      "correct": true
+    },
+    {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 52,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 54,
+      "model": "llama3.2:3b",
+      "number": 2,
+      "enabled": false,
+      "bytes": 43,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "83",
+      "stop": "stop",
+      "input": 172,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 105,
+      "model": "llama3.2:3b",
+      "number": 2,
+      "enabled": true,
+      "bytes": 566,
+      "labels": [
+        "allocation",
+        "allocation"
+      ],
+      "correct": true
+    },
+    {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 53,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 53,
+      "model": "llama3.2:3b",
+      "number": 3,
+      "enabled": false,
+      "bytes": 39,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "No",
+      "stop": "stop",
+      "input": 171,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 111,
+      "model": "llama3.2:3b",
+      "number": 3,
+      "enabled": true,
+      "bytes": 569,
+      "labels": [
+        "editor proposal",
+        "editor"
+      ],
+      "correct": true
+    },
+    {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 53,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 49,
+      "model": "llama3.2:3b",
+      "number": 4,
+      "enabled": false,
+      "bytes": 39,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "No",
+      "stop": "stop",
+      "input": 139,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 87,
+      "model": "llama3.2:3b",
+      "number": 4,
+      "enabled": true,
+      "bytes": 435,
+      "labels": [
+        "travel"
+      ],
+      "correct": true
+    },
+    {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 51,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 49,
+      "model": "llama3.2:3b",
+      "number": 5,
+      "enabled": false,
+      "bytes": 35,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "Nacre",
+      "stop": "stop",
+      "input": 169,
+      "output": 3,
+      "thinking_present": false,
+      "ms": 104,
+      "model": "llama3.2:3b",
+      "number": 5,
+      "enabled": true,
+      "bytes": 565,
+      "labels": [
+        "editor",
+        "editor proposal"
+      ],
+      "correct": true
+    },
+    {
+      "answer": "UNKNOWN",
+      "stop": "stop",
+      "input": 49,
+      "output": 2,
+      "thinking_present": false,
+      "ms": 67,
+      "model": "llama3.2:3b",
+      "number": 6,
+      "enabled": false,
+      "bytes": 18,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "The venue is Lumen Hall.",
+      "stop": "stop",
+      "input": 131,
+      "output": 8,
+      "thinking_present": false,
+      "ms": 145,
+      "model": "llama3.2:3b",
+      "number": 6,
+      "enabled": true,
+      "bytes": 394,
+      "labels": [
+        "venue"
+      ],
+      "correct": false
+    },
+    {
+      "answer": "\n\nunknown",
+      "stop": "stop",
+      "input": 30,
+      "output": 394,
+      "thinking_present": true,
+      "ms": 5241,
+      "model": "deepseek-r1:1.5b",
+      "number": 1,
+      "enabled": false,
+      "bytes": 41,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "\n\nYes, the current allocation is 126 tokens.",
+      "stop": "stop",
+      "input": 119,
+      "output": 215,
+      "thinking_present": true,
+      "ms": 1583,
+      "model": "deepseek-r1:1.5b",
+      "number": 1,
+      "enabled": true,
+      "bytes": 435,
+      "labels": [
+        "allocation"
+      ],
+      "correct": false
+    },
+    {
+      "answer": "\n\nUNKNOWN",
+      "stop": "stop",
+      "input": 30,
+      "output": 256,
+      "thinking_present": true,
+      "ms": 1829,
+      "model": "deepseek-r1:1.5b",
+      "number": 2,
+      "enabled": false,
+      "bytes": 43,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "\n\nYes, the original allocation was 83 tokens.",
+      "stop": "stop",
+      "input": 165,
+      "output": 311,
+      "thinking_present": true,
+      "ms": 2275,
+      "model": "deepseek-r1:1.5b",
+      "number": 2,
+      "enabled": true,
+      "bytes": 566,
+      "labels": [
+        "allocation",
+        "allocation"
+      ],
+      "correct": false
+    },
+    {
+      "answer": "",
+      "stop": "length",
+      "input": 31,
+      "output": 768,
+      "thinking_present": true,
+      "ms": 5508,
+      "model": "deepseek-r1:1.5b",
+      "number": 3,
+      "enabled": false,
+      "bytes": 39,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "\n\nThe records provided do not contain evidence of the approval of the Topaz editor switch. The \"editor proposal\" record discusses the proposal but doesn't mention Topaz, while the \"editor\" record states that Nacre is the approved editor. Therefore, we cannot conclude whether we approved the Topaz editor switch.\n\n**Answer:** UNKNOWN",
+      "stop": "stop",
+      "input": 157,
+      "output": 446,
+      "thinking_present": true,
+      "ms": 3231,
+      "model": "deepseek-r1:1.5b",
+      "number": 3,
+      "enabled": true,
+      "bytes": 569,
+      "labels": [
+        "editor proposal",
+        "editor"
+      ],
+      "correct": false
+    },
+    {
+      "answer": "\n\nThe answer is \"Unknown.\"",
+      "stop": "stop",
+      "input": 31,
+      "output": 522,
+      "thinking_present": true,
+      "ms": 3851,
+      "model": "deepseek-r1:1.5b",
+      "number": 4,
+      "enabled": false,
+      "bytes": 39,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "\n\nThe evidence provided does not support a determination of whether the travel to Brindle was a permanent move. It only mentions the duration of the visit, which was two days, but does not provide any information about the nature of the move or the source. Therefore, the answer is unknown.\n\nAnswer: UNKNOWN",
+      "stop": "stop",
+      "input": 121,
+      "output": 352,
+      "thinking_present": true,
+      "ms": 2565,
+      "model": "deepseek-r1:1.5b",
+      "number": 4,
+      "enabled": true,
+      "bytes": 435,
+      "labels": [
+        "travel"
+      ],
+      "correct": false
+    },
+    {
+      "answer": "\n\nUNKNOWN",
+      "stop": "stop",
+      "input": 29,
+      "output": 296,
+      "thinking_present": true,
+      "ms": 2161,
+      "model": "deepseek-r1:1.5b",
+      "number": 5,
+      "enabled": false,
+      "bytes": 35,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "\n\nNacre",
+      "stop": "stop",
+      "input": 155,
+      "output": 397,
+      "thinking_present": true,
+      "ms": 2938,
+      "model": "deepseek-r1:1.5b",
+      "number": 5,
+      "enabled": true,
+      "bytes": 565,
+      "labels": [
+        "editor",
+        "editor proposal"
+      ],
+      "correct": true
+    },
+    {
+      "answer": "\n\nunknown",
+      "stop": "stop",
+      "input": 27,
+      "output": 337,
+      "thinking_present": true,
+      "ms": 2460,
+      "model": "deepseek-r1:1.5b",
+      "number": 6,
+      "enabled": false,
+      "bytes": 18,
+      "labels": [],
+      "correct": false
+    },
+    {
+      "answer": "\n\nLumen Hall",
+      "stop": "stop",
+      "input": 113,
+      "output": 158,
+      "thinking_present": true,
+      "ms": 1184,
+      "model": "deepseek-r1:1.5b",
+      "number": 6,
+      "enabled": true,
+      "bytes": 394,
+      "labels": [
+        "venue"
+      ],
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "chatgpt.com": {
+    "http": 403,
+    "visible_candidates": 0
+  },
+  "claude.ai": {
+    "http": 403,
+    "visible_candidates": 0
+  },
+  "chat.deepseek.com": {
+    "http": 403,
+    "visible_candidates": 0
+  },
+  "gemini.google.com": {
+    "http": 200,
+    "visible_candidates": 1
+  }
+}

@@ -81,3 +81,11 @@ $("ask").onclick=safe(async()=>{
   if(session.selection){$("text").value=session.selection;source=session.source;await chrome.storage.session.remove(["selection","source"]);}
   if(session.code){code=session.code;await safe(pair)();}
 })();
+
+async function websiteGrant(revoke){
+  const ids=revoke?[]:Array.from($("versions").querySelectorAll("input:checked"),c=>c.value);
+  if(!revoke&&!ids.length)throw Error("Show versions and select a passage first.");
+  $("status").textContent=(await api("siteGrant",{site:$("site").value,project:$("project").value.trim(),label:label(),ids})).status;
+}
+$("siteGrant").onclick=safe(()=>websiteGrant(false));
+$("siteRevoke").onclick=safe(()=>websiteGrant(true));

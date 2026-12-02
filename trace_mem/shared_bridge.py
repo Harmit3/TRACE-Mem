@@ -14,6 +14,7 @@ from urllib.error import URLError
 
 from trace_mem.mcp_store import Practice, initialize, LABEL
 from trace_mem.practice_v6 import ACTOR, action
+from trace_mem import site_assist
 
 PORT=38761
 ORIGIN="chrome-extension://phoghnbkiocpmfoobdkekhjbogbelonb"
@@ -77,7 +78,13 @@ def open_shared(root):
         marker.touch()
     if not marker.is_file():
         raise ValueError("Choose a new dedicated extension practice folder")
-    return SharedPractice(root)
+    if (root/"practice.dpapi").is_file():
+        from trace_mem.sealed_practice import ProtectedPractice
+        store=ProtectedPractice(root)
+    else:
+        store=SharedPractice(root)
+    site_assist.setup(store)
+    return store
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -137,6 +144,10 @@ class Handler(BaseHTTPRequestHandler):
                     result={"status":"Connected"}
                 elif op=="share":
                     result=s.store.share(p["client"],p["label"],p["ids"])
+                elif op=="siteGrant":
+                    result=site_assist.grant(s.store,p)
+                elif op in ("candidates","compose"):
+                    result=site_assist.assist(s.store,p)
                 elif op=="recall":
                     day=date.fromisoformat(p["date"]).isoformat()
                     result=s.store.read(ACTOR,"recall",p["label"],day,1)
