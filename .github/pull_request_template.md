@@ -17,4 +17,4 @@ Describe any effect on frozen results, source authorization, personal data, or l
 - [ ] Record any unavailable or cancelled optional checks and alternative verification; satisfy all required branch-protection checks.
 - [ ] Preserve frozen research artifacts and document remaining limitations.
 
-See [CONTRIBUTING.md](../CONTRIBUTING.md) for the review procedure.
+See [CONTRIBUTING.md](https://github.com/Harmit3/TRACE-Mem/blob/main/CONTRIBUTING.md) for the review procedure.
