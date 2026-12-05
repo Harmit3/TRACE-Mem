@@ -1,0 +1,3498 @@
+{
+  "repo": "requests",
+  "head": "b25c87d7cb8d6a18a37fa12442b5f883f9e41741",
+  "rows": [
+    {
+      "sha": "03957eb1c2b9a1e5e6d61f5e930d7c5ed7cfe853",
+      "query_hash": "8b9eba0c237fea12dca4d602a82dc0db59ae787276ef823dfda8a9db06291caf",
+      "features": [
+        0.03598484848484851,
+        1.0,
+        1.0,
+        0.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "requests/__init__.py",
+        "requests/__version__.py"
+      ],
+      "base": "requests/__init__.py",
+      "alternate": "requests/adapters.py",
+      "valid": true,
+      "index_seconds": 0.9532732998486608,
+      "input": 123,
+      "output": 2,
+      "seconds": 0.4025147999636829,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "589c4547338b592b1fb77c65663d8aa6fbb7e38b",
+      "query_hash": "eeaa79a791393672974890514750a31eb452d7502bcbd1adf1582fa0d87517f4",
+      "features": [
+        0.011305361305361333,
+        1.0,
+        1.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "requests/utils.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/cookies.py",
+      "valid": true,
+      "index_seconds": 0.13282719999551773,
+      "input": 129,
+      "output": 2,
+      "seconds": 0.2503033000975847,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "b223291693402bdc2a20e58906eb026325b67f2d",
+      "query_hash": "d9d0bf90c46c3b75526ce47b1474e4172b6cc8a1b12d63c41c5dcaa7ebe1aeb2",
+      "features": [
+        0.008928571428571425,
+        1.0,
+        0.0,
+        0.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "requests/__init__.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/sessions.py",
+      "valid": true,
+      "index_seconds": 0.08314220001921058,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.18886949983425438,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "6de4f104cd8813e3fb2fca6c8297211794728cad",
+      "query_hash": "d039ad8e773284d5b34e63079d5081eba3f3a20d331ab2ff0b95d7904dd73feb",
+      "features": [
+        0.006222943722943741,
+        1.0,
+        0.0,
+        1.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "requests/sessions.py"
+      ],
+      "base": "requests/__init__.py",
+      "alternate": "requests/sessions.py",
+      "valid": true,
+      "index_seconds": 0.08150040009059012,
+      "input": 125,
+      "output": 2,
+      "seconds": 0.23410089989192784,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "c2b307dbefe21177af03f9feb37181a89a799fcc",
+      "query_hash": "2f86073f7dcbe2cce1b713774946649ac3253331eceffa2909a4ee6e33743957",
+      "features": [
+        0.04104229104229101,
+        1.0,
+        1.0,
+        1.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "requests/__version__.py"
+      ],
+      "base": "requests/__version__.py",
+      "alternate": "requests/__version__.py",
+      "valid": true,
+      "index_seconds": 0.07416409999132156,
+      "input": 121,
+      "output": 2,
+      "seconds": 0.1688636001199484,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "8c211a96cdbe9fe320d63d9e1ae15c5c07e179f8",
+      "query_hash": "050cd9bdf015518753e341111a93057c4149c0da4b41e08889fed4ae133dbe0d",
+      "features": [
+        0.022477522477522494,
+        1.0,
+        1.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "requests/sessions.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/cookies.py",
+      "valid": true,
+      "index_seconds": 0.07665450009517372,
+      "input": 133,
+      "output": 2,
+      "seconds": 0.17844130005687475,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "54336568789e0ec41f70c800a96384e4fac58dd9",
+      "query_hash": "a46db3e100a5b81269ed296ebca50c8a98a29dccf32da6c0e747b73b511c2bd8",
+      "features": [
+        0.01190476190476189,
+        1.0,
+        0.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "requests/models.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/sessions.py",
+      "valid": true,
+      "index_seconds": 0.08556539984419942,
+      "input": 142,
+      "output": 2,
+      "seconds": 0.17595100007019937,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "c2674158826050ad8e134da3e09546f36466777b",
+      "query_hash": "aa5485eae365fbc3ba7a6cb7aacae09f95c3b16be3fbb3d82f94ff3470ad4c81",
+      "features": [
+        0.05691530691530691,
+        1.0,
+        1.0,
+        1.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "requests/api.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/sessions.py",
+      "valid": true,
+      "index_seconds": 0.08180149993859231,
+      "input": 150,
+      "output": 2,
+      "seconds": 0.19407789991237223,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "05a1a21593c9c8e79393d35fae12c9c27a6f7605",
+      "query_hash": "b7c08a99763ba3250e98e28aecbe3719c5585a46ed885f8bc549bfd72cc6a2b9",
+      "features": [
+        0.003676470588235309,
+        0.0,
+        1.0,
+        0.0,
+        2.5649493574615367
+      ],
+      "gold": [
+        "requests/exceptions.py",
+        "requests/models.py"
+      ],
+      "base": "requests/utils.py",
+      "alternate": "requests/utils.py",
+      "valid": false,
+      "index_seconds": 0.07280069985426962,
+      "input": 144,
+      "output": 12,
+      "seconds": 0.5402710000053048,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "2ed84f55b22f19a1e1e8eea2e50963dce62052d3",
+      "query_hash": "a84ccde23b9184296ada109e37fa1740da310b97cb1534cfae414af309417bb2",
+      "features": [
+        0.013791763791763806,
+        0.0,
+        0.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "requests/__init__.py",
+        "requests/compat.py",
+        "requests/help.py",
+        "requests/models.py",
+        "requests/packages.py"
+      ],
+      "base": "requests/models.py",
+      "alternate": "requests/utils.py",
+      "valid": true,
+      "index_seconds": 0.141370200086385,
+      "input": 136,
+      "output": 2,
+      "seconds": 0.18042510002851486,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "24630743cecd3d0e9db7bee7e47381dbadf2d789",
+      "query_hash": "84faa7f7f172654bc191e9c3732ae90ebb64c7a14e4fe74756fff764b8ce8a14",
+      "features": [
+        0.018315018315018305,
+        0.0,
+        1.0,
+        0.0,
+        2.5649493574615367
+      ],
+      "gold": [
+        "requests/utils.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/api.py",
+      "valid": true,
+      "index_seconds": 0.30143680004402995,
+      "input": 146,
+      "output": 2,
+      "seconds": 0.21593399997800589,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "5351469472eccee7ed1a6cae53341446c520d807",
+      "query_hash": "6955fb844907ee798594cc921d762bfeae00765472b8221d86ddca93ab1871c1",
+      "features": [
+        0.008928571428571425,
+        0.0,
+        1.0,
+        0.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "requests/utils.py"
+      ],
+      "base": "requests/__init__.py",
+      "alternate": "requests/models.py",
+      "valid": true,
+      "index_seconds": 0.07054939982481301,
+      "input": 128,
+      "output": 2,
+      "seconds": 0.17836069990880787,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "a1a6a549a0143d9b32717dbe3d75cd543ae5a4f6",
+      "query_hash": "53e84081a5aadcdab496b034d40033b046f4d3098a88f87dcd8be368cb0d7a91",
+      "features": [
+        0.03966131907308379,
+        1.0,
+        1.0,
+        0.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "requests/__version__.py"
+      ],
+      "base": "requests/__init__.py",
+      "alternate": "requests/__init__.py",
+      "valid": true,
+      "index_seconds": 0.07599300006404519,
+      "input": 123,
+      "output": 2,
+      "seconds": 0.16469260002486408,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "db575eeedcfdb03bf31285afd3033e301df8b685",
+      "query_hash": "01892ee334142b2719764bc393a94e1e5d0ff384f51517f25dd6b193b08fd0ce",
+      "features": [
+        0.03138528138528138,
+        1.0,
+        0.0,
+        1.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "requests/__init__.py",
+        "requests/compat.py",
+        "requests/exceptions.py",
+        "requests/models.py"
+      ],
+      "base": "requests/models.py",
+      "alternate": "requests/models.py",
+      "valid": true,
+      "index_seconds": 0.08499539992772043,
+      "input": 142,
+      "output": 2,
+      "seconds": 0.24193249992094934,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "d8829f9f242149174e50f45e021ffb81fbbced70",
+      "query_hash": "87ff02e2d84e4d2fb7c773ff3a197c21f2298bbcdc27bce6cf94f12e91e28ce8",
+      "features": [
+        0.020833333333333343,
+        1.0,
+        0.0,
+        0.0,
+        2.5649493574615367
+      ],
+      "gold": [
+        "requests/utils.py"
+      ],
+      "base": "requests/utils.py",
+      "alternate": "requests/utils.py",
+      "valid": true,
+      "index_seconds": 0.2543657999485731,
+      "input": 148,
+      "output": 2,
+      "seconds": 0.21174780000001192,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "10968357a19a146332c8dfd8e6d17006d746e580",
+      "query_hash": "09216ee926094ebf9abde79c615751b853314227c45b98d9d088e44bc3d13bf1",
+      "features": [
+        0.00874125874125875,
+        0.0,
+        1.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "requests/adapters.py"
+      ],
+      "base": "requests/exceptions.py",
+      "alternate": "requests/exceptions.py",
+      "valid": true,
+      "index_seconds": 0.06942710001021624,
+      "input": 146,
+      "output": 2,
+      "seconds": 0.18940129992552102,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "fc106ab586b9bfeca37c54780387b24b5d2b13b4",
+      "query_hash": "06e58f650233a7421230a96888b99c5c38d95f746edda81039b65f9419e3ac39",
+      "features": [
+        0.02797202797202797,
+        1.0,
+        1.0,
+        0.0,
+        1.6094379124341003
+      ],
+      "gold": [
+        "requests/utils.py"
+      ],
+      "base": "requests/__init__.py",
+      "alternate": "requests/utils.py",
+      "valid": true,
+      "index_seconds": 0.07301889988593757,
+      "input": 113,
+      "output": 2,
+      "seconds": 0.2479705000296235,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "99b3b492418d0751ca960178d274f89805095e4c",
+      "query_hash": "867b2cfe99e65f576e9c7f89c595b126dc07c536c1136b9adeeacac973686a1f",
+      "features": [
+        0.027056277056277084,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "requests/sessions.py",
+        "requests/utils.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/sessions.py",
+      "valid": true,
+      "index_seconds": 0.09620439982973039,
+      "input": 131,
+      "output": 2,
+      "seconds": 0.1931750001385808,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "2d2447e210cf0b9e8c7484bfc6f158de9b24c171",
+      "query_hash": "b7b8966cab25d096b8c3b3e90dbf1a90e961cbbdb6fd04c20d7797dab8e3ba6f",
+      "features": [
+        0.002081252081252094,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "requests/utils.py"
+      ],
+      "base": "requests/models.py",
+      "alternate": "requests/utils.py",
+      "valid": true,
+      "index_seconds": 0.14015089999884367,
+      "input": 139,
+      "output": 2,
+      "seconds": 0.2556018999312073,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "7556ea421387e7738464b88e0a8c67e0d953ea11",
+      "query_hash": "d74c37e08b0d0024a479270f7f4e6b66a0124ed0439049c6510c680fce6aa2cd",
+      "features": [
+        0.013986013986013984,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "requests/adapters.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/models.py",
+      "valid": true,
+      "index_seconds": 0.07891799998469651,
+      "input": 133,
+      "output": 2,
+      "seconds": 0.23216919996775687,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "2b06a952a9e6e23e9eda2c8759adb62739730a75",
+      "query_hash": "327008e26d037c8e403a07051761ca60ae804f0a76d0cc9ee4279dbed07c5c49",
+      "features": [
+        0.04745254745254743,
+        1.0,
+        1.0,
+        1.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "requests/exceptions.py",
+        "requests/models.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/utils.py",
+      "valid": true,
+      "index_seconds": 0.07316979998722672,
+      "input": 131,
+      "output": 2,
+      "seconds": 0.2207913000602275,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "d09659997cd1e3eca49a07c59ece5557071c0ab9",
+      "query_hash": "7fab229a84a228198ca46269d8f8e3d05645e6e03487eca5cb8d92824a472b49",
+      "features": [
+        0.013986013986013984,
+        1.0,
+        1.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "requests/models.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/cookies.py",
+      "valid": true,
+      "index_seconds": 0.14101210003718734,
+      "input": 131,
+      "output": 2,
+      "seconds": 0.21065289992839098,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "28d537dde33b35c3b7071afd99122eff3538b42c",
+      "query_hash": "6bb79ac4cd1447ca3104fdb5d30d2f88ea6542404fec6fba201540c4266875d3",
+      "features": [
+        0.022477522477522494,
+        1.0,
+        1.0,
+        0.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "requests/utils.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/sessions.py",
+      "valid": true,
+      "index_seconds": 0.08074050000868738,
+      "input": 139,
+      "output": 2,
+      "seconds": 0.2704964999575168,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "77d1e9aa3e000b40fdf93cfc355e1fe7cc52b6ac",
+      "query_hash": "96b90c182c93dfd5d9a9be9e106184c2caa037656cd3224b037dfc8b5793ffd6",
+      "features": [
+        0.020396270396270372,
+        1.0,
+        0.0,
+        1.0,
+        2.833213344056216
+      ],
+      "gold": [
+        "requests/utils.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/models.py",
+      "valid": true,
+      "index_seconds": 0.09606019989587367,
+      "input": 173,
+      "output": 2,
+      "seconds": 0.23248380003497005,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "0192aac24123735b3eaf9b08df46429bb770c283",
+      "query_hash": "b9cae6c8fcc89199086933f6f2d03b42c81229f8abe3f84ce936173263cc8adf",
+      "features": [
+        0.0007284382284382385,
+        1.0,
+        1.0,
+        0.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "requests/__version__.py"
+      ],
+      "base": "requests/adapters.py",
+      "alternate": "requests/adapters.py",
+      "valid": true,
+      "index_seconds": 0.09261830011382699,
+      "input": 120,
+      "output": 2,
+      "seconds": 0.17329349997453392,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "8fa9724398c4f44090997ff430a1dd3e935a9057",
+      "query_hash": "3c16beffadf32739ff984b1d7aa0e380276215222004d377948bbeb6e4d0998e",
+      "features": [
+        0.0026806526806526787,
+        0.0,
+        0.0,
+        1.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "requests/utils.py"
+      ],
+      "base": "requests/models.py",
+      "alternate": "requests/auth.py",
+      "valid": true,
+      "index_seconds": 0.11824159999378026,
+      "input": 136,
+      "output": 2,
+      "seconds": 0.19675750005990267,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "31a89d9c8463c3394ca00f408f4b86d814421a09",
+      "query_hash": "5a6c01c73a9730ef921fd830d8f0ee34019fc7da53668385144c13f7d32b9ba4",
+      "features": [
+        0.03554778554778554,
+        1.0,
+        1.0,
+        1.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "requests/__version__.py"
+      ],
+      "base": "requests/__version__.py",
+      "alternate": "requests/__version__.py",
+      "valid": true,
+      "index_seconds": 0.097580999834463,
+      "input": 121,
+      "output": 2,
+      "seconds": 0.19017660012468696,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "fa1b0a367abc8488542f7ce7c02a3614ad8aa09d",
+      "query_hash": "895808fe66546e443ed509d1ef00197e000ea643362f648f40312f0c8a63676b",
+      "features": [
+        0.0025464731347084324,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "requests/exceptions.py"
+      ],
+      "base": "requests/exceptions.py",
+      "alternate": "requests/exceptions.py",
+      "valid": true,
+      "index_seconds": 0.08532859990373254,
+      "input": 138,
+      "output": 2,
+      "seconds": 0.20729930000379682,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "95f456733656ed93645ff0250bfa54f6d256f6fe",
+      "query_hash": "085357105d300bc2d8bcd6dd1cf992daad291ded7c7761d4989309ebe4752f55",
+      "features": [
+        0.04723707664884136,
+        1.0,
+        1.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "requests/models.py"
+      ],
+      "base": "requests/adapters.py",
+      "alternate": "requests/exceptions.py",
+      "valid": true,
+      "index_seconds": 0.09559549996629357,
+      "input": 147,
+      "output": 2,
+      "seconds": 0.25878260005265474,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "79f60274f7e461b8fd2f579e741f748438d7eadb",
+      "query_hash": "315e9de1b482b0e3652bc526c0500d19b3aa870a38a629eaa2cf4d6e7ee66f6e",
+      "features": [
+        0.02840909090909091,
+        1.0,
+        1.0,
+        0.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "requests/sessions.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/certs.py",
+      "valid": true,
+      "index_seconds": 0.08015279984101653,
+      "input": 139,
+      "output": 2,
+      "seconds": 0.1868755999021232,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "8bce583b9547c7b82d44c8e97f37cf9a16cbe758",
+      "query_hash": "70eb5d3e4ee8ed86a7ac04b7627c5faa6f4ed308266df843f58b78992c7c20b0",
+      "features": [
+        0.02913752913752915,
+        1.0,
+        1.0,
+        1.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "requests/_internal_utils.py",
+        "requests/adapters.py",
+        "requests/compat.py",
+        "requests/help.py",
+        "requests/models.py",
+        "requests/sessions.py",
+        "requests/utils.py"
+      ],
+      "base": "requests/__init__.py",
+      "alternate": "requests/__init__.py",
+      "valid": true,
+      "index_seconds": 0.08381709991954267,
+      "input": 108,
+      "output": 2,
+      "seconds": 0.1608470999635756,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.14285714285714285,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.14285714285714285,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.14285714285714285,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.14285714285714285,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.14285714285714285,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.14285714285714285,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.14285714285714285,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "2d5517682b3b38547634d153cea43d48fbc8cdb5",
+      "query_hash": "01bd08e9b779ec9e4a48aa29debee36bababe012b178d38b50fe2ff74097a35c",
+      "features": [
+        0.013986013986013984,
+        1.0,
+        1.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "requests/models.py"
+      ],
+      "base": "requests/exceptions.py",
+      "alternate": "requests/exceptions.py",
+      "valid": true,
+      "index_seconds": 0.45574879995547235,
+      "input": 136,
+      "output": 2,
+      "seconds": 0.18079030001536012,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "2a6f290bc09324406708a4d404a88a45d848ddf9",
+      "query_hash": "4709b1813c0bc3aacb571e6d6630fa611907dd55ba43438936dc7f2b150e6851",
+      "features": [
+        0.012633200133200156,
+        1.0,
+        1.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "requests/__init__.py",
+        "requests/__version__.py",
+        "requests/_internal_utils.py",
+        "requests/adapters.py",
+        "requests/api.py",
+        "requests/auth.py",
+        "requests/certs.py",
+        "requests/compat.py",
+        "requests/cookies.py",
+        "requests/exceptions.py",
+        "requests/help.py",
+        "requests/hooks.py",
+        "requests/models.py",
+        "requests/packages.py",
+        "requests/sessions.py",
+        "requests/status_codes.py",
+        "requests/structures.py",
+        "requests/utils.py"
+      ],
+      "base": "requests/adapters.py",
+      "alternate": "requests/adapters.py",
+      "valid": true,
+      "index_seconds": 0.08964899997226894,
+      "input": 132,
+      "output": 2,
+      "seconds": 0.21518130018375814,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "79f2ec3acc4e24fef6e6ce31ad7b1d4e2f77be31",
+      "query_hash": "542d35fd1805a4801744cf3ad4831effd1e78b4780fc5b4e74ce7a04f0ae2467",
+      "features": [
+        0.0318181818181818,
+        1.0,
+        1.0,
+        0.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "requests/utils.py"
+      ],
+      "base": "requests/utils.py",
+      "alternate": "requests/utils.py",
+      "valid": true,
+      "index_seconds": 1.109330200124532,
+      "input": 109,
+      "output": 2,
+      "seconds": 0.1871627001091838,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "210095fd08f790a1ce640354a91c1a264a291360",
+      "query_hash": "c4acfb4f6cf5a7b05aabada46c6e66698cb5c3d4eec507a80a95bb530e114d08",
+      "features": [
+        0.03554778554778554,
+        1.0,
+        1.0,
+        1.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "requests/utils.py"
+      ],
+      "base": "requests/utils.py",
+      "alternate": "requests/utils.py",
+      "valid": true,
+      "index_seconds": 0.09565109992399812,
+      "input": 129,
+      "output": 2,
+      "seconds": 0.18895159987732768,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "e36f34597ca96c40dbb81d63a8fe9ac0860b8dc3",
+      "query_hash": "50173fadadfe35824db65fb89f13643be1373e6088c2189dbfd042c40c314271",
+      "features": [
+        0.017399267399267365,
+        0.0,
+        0.0,
+        0.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "requests/_internal_utils.py",
+        "requests/utils.py"
+      ],
+      "base": "requests/utils.py",
+      "alternate": "requests/utils.py",
+      "valid": true,
+      "index_seconds": 0.09582570008933544,
+      "input": 130,
+      "output": 2,
+      "seconds": 0.22146730008535087,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "da9996fe4dc63356e9467d0a5e10df3d89a8528e",
+      "query_hash": "cfde300b5ff78c397fa5341a227ed99061eef63b9b1954955e9e2bb6cb8d383f",
+      "features": [
+        0.0029480323597970426,
+        0.0,
+        0.0,
+        0.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "requests/__version__.py"
+      ],
+      "base": "requests/__init__.py",
+      "alternate": "requests/__init__.py",
+      "valid": false,
+      "index_seconds": 0.13936889986507595,
+      "input": 121,
+      "output": 12,
+      "seconds": 0.5688704000785947,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "73793ce43e3d940a0f8d6b9b8ff125617828d8a1",
+      "query_hash": "3c710742532666e0cf1c1898fadd59b4c12adb1b65db51dc6d23c2a0eadfa0b9",
+      "features": [
+        0.03394850763271823,
+        1.0,
+        1.0,
+        0.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "requests/__init__.py"
+      ],
+      "base": "requests/__init__.py",
+      "alternate": "requests/sessions.py",
+      "valid": true,
+      "index_seconds": 0.07844589999876916,
+      "input": 172,
+      "output": 2,
+      "seconds": 0.2569825001992285,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "16b418b44a04981ec452df607730079a6178a804",
+      "query_hash": "d715e5789011fe479ef6435c5c2d4ca3214041fc99d3492084413a016a3284c0",
+      "features": [
+        0.025890775890775902,
+        0.0,
+        0.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "requests/models.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/sessions.py",
+      "valid": true,
+      "index_seconds": 0.07672220002859831,
+      "input": 136,
+      "output": 2,
+      "seconds": 0.18267639982514083,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "4d394574f5555a8ddcc38f707e0c9f57f55d9a3b",
+      "query_hash": "b9faaeca8f023ffca17e775df49e120716280525633b75d04072fd287f35e67a",
+      "features": [
+        0.04356060606060608,
+        1.0,
+        1.0,
+        1.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "requests/__version__.py"
+      ],
+      "base": "requests/__version__.py",
+      "alternate": "requests/__version__.py",
+      "valid": true,
+      "index_seconds": 0.09773700009100139,
+      "input": 121,
+      "output": 2,
+      "seconds": 0.17778020002879202,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "bda7f0171f8bba17989d3a2c28dfa9a9261b1b65",
+      "query_hash": "4e47fa8bbe0755edbe3415414b322ebf327b1b1dd44a35d4edac83a1db3287ea",
+      "features": [
+        0.00784313725490196,
+        0.0,
+        0.0,
+        1.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "requests/models.py"
+      ],
+      "base": "requests/sessions.py",
+      "alternate": "requests/sessions.py",
+      "valid": true,
+      "index_seconds": 0.07582559995353222,
+      "input": 130,
+      "output": 2,
+      "seconds": 0.21980060008354485,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "c57f1f0ca10e61771b459c857182c23626607312",
+      "query_hash": "5c0a51c139d47471d4bb091d7dc181427232173d101d24ab85fd6af7f27baaf5",
+      "features": [
+        0.0505050505050505,
+        1.0,
+        1.0,
+        1.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "requests/__init__.py"
+      ],
+      "base": "requests/__init__.py",
+      "alternate": "requests/models.py",
+      "valid": true,
+      "index_seconds": 0.07853249995969236,
+      "input": 147,
+      "output": 2,
+      "seconds": 0.19022260000929236,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "61c324da43dd8b775d3930d76265538b3ca27bc1",
+      "query_hash": "a56014229f13ee1892175707c32cf12918c5245d6aed7e34bd24c9dd6da7d738",
+      "features": [
+        0.04356060606060608,
+        1.0,
+        1.0,
+        1.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "requests/__version__.py"
+      ],
+      "base": "requests/__version__.py",
+      "alternate": "requests/__version__.py",
+      "valid": true,
+      "index_seconds": 0.07443769997917116,
+      "input": 123,
+      "output": 2,
+      "seconds": 0.1719455998390913,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "e90852d20c9bc44c465e55234c01432711627d94",
+      "query_hash": "b585f471b3c206600c53f13464c46b68a3c7d8dcd77d926b47d919b2ca93edce",
+      "features": [
+        0.038961038961038946,
+        1.0,
+        1.0,
+        0.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "requests/api.py"
+      ],
+      "base": "requests/models.py",
+      "alternate": "requests/structures.py",
+      "valid": true,
+      "index_seconds": 0.07378350012004375,
+      "input": 122,
+      "output": 2,
+      "seconds": 0.2035081998910755,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "7f694b79e114c06fac5ec06019cada5a61e5570f",
+      "query_hash": "04fce587878ee2bf3bed4b2c7eea1db90ddfe5c76aad74f9db6d278a93b89bfe",
+      "features": [
+        0.03554778554778554,
+        1.0,
+        1.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "requests/_internal_utils.py",
+        "requests/utils.py"
+      ],
+      "base": "requests/utils.py",
+      "alternate": "requests/utils.py",
+      "valid": true,
+      "index_seconds": 0.09013939998112619,
+      "input": 151,
+      "output": 2,
+      "seconds": 0.21535860002040863,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "26bea1e498d6e234fbc9ce8e07c0389bac73810b",
+      "query_hash": "1dff6a8541db1d3ef65917cc9c53c69b4f050c2a919da29d6b2c02b896fc0d4a",
+      "features": [
+        0.0026806526806526787,
+        1.0,
+        0.0,
+        0.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "requests/adapters.py"
+      ],
+      "base": "requests/models.py",
+      "alternate": "requests/models.py",
+      "valid": true,
+      "index_seconds": 0.14857119997031987,
+      "input": 128,
+      "output": 2,
+      "seconds": 0.24972859979607165,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "87d63de8739263bbe17034fba2285c79780da7e8",
+      "query_hash": "0823712fe17e3df032ded940e759ac5defa4c4c9c6d1c98e14562fc1c502fd21",
+      "features": [
+        0.0015151515151514972,
+        0.0,
+        0.0,
+        0.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "requests/__version__.py"
+      ],
+      "base": "requests/__init__.py",
+      "alternate": "requests/adapters.py",
+      "valid": true,
+      "index_seconds": 0.08201159979216754,
+      "input": 120,
+      "output": 2,
+      "seconds": 0.2169137999881059,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "f2629e9e3c7ce3c3c8c025bcd8db551101cbc773",
+      "query_hash": "06f1da25762faef51599d6bcd9a27b5b62081f97b47f132e56bbf1c01a801a21",
+      "features": [
+        0.020861491449726738,
+        1.0,
+        1.0,
+        0.0,
+        1.6094379124341003
+      ],
+      "gold": [
+        "requests/adapters.py"
+      ],
+      "base": "requests/adapters.py",
+      "alternate": "requests/adapters.py",
+      "valid": true,
+      "index_seconds": 0.10450050001963973,
+      "input": 112,
+      "output": 2,
+      "seconds": 0.18670249986462295,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    }
+  ]
+}
