@@ -1,0 +1,453 @@
+{
+  "revision": "a6493188efc836d6511ed5e4163fe3ba87da30ff",
+  "model": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "prediction_hashes": {
+    "creative_designer": "01c240c2e1539537ecd858d074719fb2da8f3f0db41273f468bbb0a20393e2a4",
+    "financial_analyst": "157828c66db3dc0d8e076d35a3c5a7e14993a05b61c2cf811c45e577c6a07eb9",
+    "management_consultant": "0cefbcc0c72415b639fc3a297ae72a63152c01dea21650d79a60e0ee5654d34e",
+    "marketing_manager": "1c1a1df884e68940a3fab5f6ede1fe0572abbd275ba1dc2226ab893668ff98e9",
+    "sales_manager": "5f065d6d931eb531dfbbdd0f9670985627e0f36f39ffad9755d7e3e27dc1147b",
+    "software_engineer": "5513ef2056fe368ea40c0b8144fb7bc2229a825a2af7f768c4ffaf830f9e7eb6",
+    "startup_founder": "fe666f0feedfc7342012498d462b410d701ff7fb70e8b7d3b2742ff24fe6e7d3"
+  },
+  "personas": {
+    "creative_designer": {
+      "sessions": 147,
+      "user_turns": 1120,
+      "arms": {
+        "v5": {
+          "n": 15,
+          "fama": 0.25666666666666665,
+          "scores": [
+            0.0,
+            0.0,
+            0.6666666666666666,
+            0.3333333333333333,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.1,
+            0.8333333333333334,
+            0.5833333333333334,
+            0.33333333333333337
+          ],
+          "abstained": 6,
+          "memory_presence_correct": 14,
+          "memory_presence_total": 47,
+          "forgetting_absence_correct": 24,
+          "forgetting_absence_total": 27
+        },
+        "bm25_first": {
+          "n": 15,
+          "fama": 0.07333333333333333,
+          "scores": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.1,
+            0.5,
+            0.25,
+            0.25
+          ],
+          "abstained": 0,
+          "memory_presence_correct": 5,
+          "memory_presence_total": 47,
+          "forgetting_absence_correct": 25,
+          "forgetting_absence_total": 27
+        }
+      }
+    },
+    "financial_analyst": {
+      "sessions": 156,
+      "user_turns": 1162,
+      "arms": {
+        "v5": {
+          "n": 15,
+          "fama": 0.15801346801346802,
+          "scores": [
+            0.0,
+            0.0,
+            0.3333333333333333,
+            0.0,
+            0.0,
+            0.0,
+            0.4,
+            0.0,
+            0.0,
+            0.75,
+            0.2,
+            0.2222222222222222,
+            0.1313131313131313,
+            0.08333333333333334,
+            0.25
+          ],
+          "abstained": 3,
+          "memory_presence_correct": 13,
+          "memory_presence_total": 57,
+          "forgetting_absence_correct": 15,
+          "forgetting_absence_total": 19
+        },
+        "bm25_first": {
+          "n": 15,
+          "fama": 0.04814814814814815,
+          "scores": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.1111111111111111,
+            0.1111111111111111,
+            0.25,
+            0.25
+          ],
+          "abstained": 0,
+          "memory_presence_correct": 4,
+          "memory_presence_total": 57,
+          "forgetting_absence_correct": 19,
+          "forgetting_absence_total": 19
+        }
+      }
+    },
+    "management_consultant": {
+      "sessions": 157,
+      "user_turns": 1230,
+      "arms": {
+        "v5": {
+          "n": 15,
+          "fama": 0.15666666666666668,
+          "scores": [
+            0.0,
+            0.0,
+            0.3333333333333333,
+            0.0,
+            0.0,
+            0.4,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.33333333333333337,
+            0.2,
+            0.25,
+            0.33333333333333337,
+            0.5
+          ],
+          "abstained": 5,
+          "memory_presence_correct": 11,
+          "memory_presence_total": 46,
+          "forgetting_absence_correct": 31,
+          "forgetting_absence_total": 34
+        },
+        "bm25_first": {
+          "n": 15,
+          "fama": 0.11666666666666667,
+          "scores": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.4,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.1,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "abstained": 0,
+          "memory_presence_correct": 7,
+          "memory_presence_total": 46,
+          "forgetting_absence_correct": 32,
+          "forgetting_absence_total": 34
+        }
+      }
+    },
+    "marketing_manager": {
+      "sessions": 156,
+      "user_turns": 1149,
+      "arms": {
+        "v5": {
+          "n": 15,
+          "fama": 0.11047619047619046,
+          "scores": [
+            0.0,
+            0.0,
+            0.6666666666666666,
+            0.3333333333333333,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.2,
+            0.1,
+            0.0,
+            0.3571428571428571
+          ],
+          "abstained": 5,
+          "memory_presence_correct": 8,
+          "memory_presence_total": 53,
+          "forgetting_absence_correct": 26,
+          "forgetting_absence_total": 27
+        },
+        "bm25_first": {
+          "n": 15,
+          "fama": 0.07666666666666667,
+          "scores": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.2,
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.1,
+            0.1,
+            0.25,
+            0.25
+          ],
+          "abstained": 0,
+          "memory_presence_correct": 6,
+          "memory_presence_total": 53,
+          "forgetting_absence_correct": 27,
+          "forgetting_absence_total": 27
+        }
+      }
+    },
+    "sales_manager": {
+      "sessions": 163,
+      "user_turns": 1225,
+      "arms": {
+        "v5": {
+          "n": 15,
+          "fama": 0.12555555555555556,
+          "scores": [
+            0.0,
+            0.0,
+            0.3333333333333333,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.25,
+            0.1,
+            0.2,
+            0.0,
+            0.0
+          ],
+          "abstained": 4,
+          "memory_presence_correct": 6,
+          "memory_presence_total": 50,
+          "forgetting_absence_correct": 20,
+          "forgetting_absence_total": 21
+        },
+        "bm25_first": {
+          "n": 15,
+          "fama": 0.11888888888888889,
+          "scores": [
+            0.0,
+            0.0,
+            0.0,
+            0.3333333333333333,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.25,
+            0.1,
+            0.1,
+            0.25,
+            0.25
+          ],
+          "abstained": 0,
+          "memory_presence_correct": 7,
+          "memory_presence_total": 50,
+          "forgetting_absence_correct": 21,
+          "forgetting_absence_total": 21
+        }
+      }
+    },
+    "software_engineer": {
+      "sessions": 163,
+      "user_turns": 1274,
+      "arms": {
+        "v5": {
+          "n": 15,
+          "fama": 0.1388888888888889,
+          "scores": [
+            0.0,
+            0.0,
+            0.3333333333333333,
+            0.3333333333333333,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.6666666666666666,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.75,
+            0.0
+          ],
+          "abstained": 5,
+          "memory_presence_correct": 7,
+          "memory_presence_total": 44,
+          "forgetting_absence_correct": 26,
+          "forgetting_absence_total": 27
+        },
+        "bm25_first": {
+          "n": 15,
+          "fama": 0.10740740740740741,
+          "scores": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.1111111111111111,
+            0.25,
+            0.25
+          ],
+          "abstained": 0,
+          "memory_presence_correct": 5,
+          "memory_presence_total": 44,
+          "forgetting_absence_correct": 26,
+          "forgetting_absence_total": 27
+        }
+      }
+    },
+    "startup_founder": {
+      "sessions": 155,
+      "user_turns": 1200,
+      "arms": {
+        "v5": {
+          "n": 15,
+          "fama": 0.12876068376068375,
+          "scores": [
+            0.0,
+            0.0,
+            0.6666666666666666,
+            0.3333333333333333,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.22307692307692306,
+            0.125,
+            0.0,
+            0.0,
+            0.5833333333333334
+          ],
+          "abstained": 5,
+          "memory_presence_correct": 10,
+          "memory_presence_total": 47,
+          "forgetting_absence_correct": 22,
+          "forgetting_absence_total": 25
+        },
+        "bm25_first": {
+          "n": 15,
+          "fama": 0.07888888888888888,
+          "scores": [
+            0.0,
+            0.0,
+            0.3333333333333333,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.1,
+            0.25,
+            0.25,
+            0.0,
+            0.25
+          ],
+          "abstained": 0,
+          "memory_presence_correct": 5,
+          "memory_presence_total": 47,
+          "forgetting_absence_correct": 25,
+          "forgetting_absence_total": 25
+        }
+      }
+    }
+  },
+  "reader": {
+    "attempts": 105,
+    "cost_usd": "0",
+    "input_tokens": 37680,
+    "output_tokens": 1069,
+    "latency_ms": 105180.05019938573,
+    "statuses": {
+      "ok": 105
+    },
+    "cache_hits": 0,
+    "models": [
+      "qwen2.5:7b-instruct-q4_K_M"
+    ]
+  },
+  "judge": {
+    "attempts": 1022,
+    "cost_usd": "0",
+    "input_tokens": 152124,
+    "output_tokens": 8930,
+    "latency_ms": 637771.12689754,
+    "statuses": {
+      "ok": 1022
+    },
+    "cache_hits": 26,
+    "models": [
+      "qwen2.5:7b-instruct-q4_K_M"
+    ]
+  },
+  "macro": {
+    "v5": 0.15357544571830287,
+    "bm25_first": 0.08857142857142858
+  }
+}

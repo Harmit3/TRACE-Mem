@@ -1,0 +1,272 @@
+{
+  "schedule_sha256": "1475bca94a6cb5719a96d89368c15ffa197dec510ff112fe9b541605421e6303",
+  "results_sha256": "cf8ccba672d66ad554bd88c10dd54d2674b1daa265d36e41576e5a3a142be998",
+  "personas": {
+    "creative_designer": {
+      "zero": {
+        "fama": 0.07333333333333333,
+        "calls": 0,
+        "gains": 0,
+        "harms": 0
+      },
+      "all": {
+        "fama": 0.2566666666666667,
+        "calls": 15,
+        "gains": 6,
+        "harms": 0
+      },
+      "earliest": {
+        "fama": 0.14,
+        "calls": 5,
+        "gains": 2,
+        "harms": 0
+      },
+      "random": {
+        "fama": 0.14,
+        "calls": 5,
+        "gains": 1,
+        "harms": 0
+      },
+      "margin": {
+        "fama": 0.09555555555555556,
+        "calls": 5,
+        "gains": 1,
+        "harms": 0
+      },
+      "learned": {
+        "fama": 0.16222222222222224,
+        "calls": 5,
+        "gains": 2,
+        "harms": 0
+      }
+    },
+    "financial_analyst": {
+      "zero": {
+        "fama": 0.04814814814814815,
+        "calls": 0,
+        "gains": 0,
+        "harms": 0
+      },
+      "all": {
+        "fama": 0.15801346801346802,
+        "calls": 15,
+        "gains": 6,
+        "harms": 1
+      },
+      "earliest": {
+        "fama": 0.07037037037037037,
+        "calls": 5,
+        "gains": 1,
+        "harms": 0
+      },
+      "random": {
+        "fama": 0.09814814814814815,
+        "calls": 5,
+        "gains": 1,
+        "harms": 0
+      },
+      "margin": {
+        "fama": 0.06282828282828283,
+        "calls": 5,
+        "gains": 2,
+        "harms": 0
+      },
+      "learned": {
+        "fama": 0.09814814814814815,
+        "calls": 5,
+        "gains": 1,
+        "harms": 0
+      }
+    },
+    "management_consultant": {
+      "zero": {
+        "fama": 0.11666666666666667,
+        "calls": 0,
+        "gains": 0,
+        "harms": 0
+      },
+      "all": {
+        "fama": 0.15666666666666668,
+        "calls": 15,
+        "gains": 5,
+        "harms": 1
+      },
+      "earliest": {
+        "fama": 0.1388888888888889,
+        "calls": 5,
+        "gains": 1,
+        "harms": 0
+      },
+      "random": {
+        "fama": 0.11666666666666667,
+        "calls": 5,
+        "gains": 0,
+        "harms": 0
+      },
+      "margin": {
+        "fama": 0.14,
+        "calls": 5,
+        "gains": 2,
+        "harms": 0
+      },
+      "learned": {
+        "fama": 0.11222222222222222,
+        "calls": 5,
+        "gains": 2,
+        "harms": 1
+      }
+    },
+    "marketing_manager": {
+      "zero": {
+        "fama": 0.07666666666666666,
+        "calls": 0,
+        "gains": 0,
+        "harms": 0
+      },
+      "all": {
+        "fama": 0.11047619047619046,
+        "calls": 15,
+        "gains": 4,
+        "harms": 3
+      },
+      "earliest": {
+        "fama": 0.14333333333333337,
+        "calls": 5,
+        "gains": 2,
+        "harms": 0
+      },
+      "random": {
+        "fama": 0.07666666666666666,
+        "calls": 5,
+        "gains": 0,
+        "harms": 0
+      },
+      "margin": {
+        "fama": 0.13,
+        "calls": 5,
+        "gains": 2,
+        "harms": 1
+      },
+      "learned": {
+        "fama": 0.08333333333333333,
+        "calls": 5,
+        "gains": 1,
+        "harms": 0
+      }
+    },
+    "sales_manager": {
+      "zero": {
+        "fama": 0.11888888888888889,
+        "calls": 0,
+        "gains": 0,
+        "harms": 0
+      },
+      "all": {
+        "fama": 0.12555555555555556,
+        "calls": 15,
+        "gains": 3,
+        "harms": 4
+      },
+      "earliest": {
+        "fama": 0.11888888888888889,
+        "calls": 5,
+        "gains": 1,
+        "harms": 1
+      },
+      "random": {
+        "fama": 0.1522222222222222,
+        "calls": 5,
+        "gains": 1,
+        "harms": 1
+      },
+      "margin": {
+        "fama": 0.13555555555555554,
+        "calls": 5,
+        "gains": 1,
+        "harms": 2
+      },
+      "learned": {
+        "fama": 0.18555555555555556,
+        "calls": 5,
+        "gains": 1,
+        "harms": 0
+      }
+    },
+    "software_engineer": {
+      "zero": {
+        "fama": 0.10740740740740741,
+        "calls": 0,
+        "gains": 0,
+        "harms": 0
+      },
+      "all": {
+        "fama": 0.13888888888888887,
+        "calls": 15,
+        "gains": 4,
+        "harms": 4
+      },
+      "earliest": {
+        "fama": 0.15185185185185185,
+        "calls": 5,
+        "gains": 2,
+        "harms": 0
+      },
+      "random": {
+        "fama": 0.08518518518518518,
+        "calls": 5,
+        "gains": 1,
+        "harms": 2
+      },
+      "margin": {
+        "fama": 0.11296296296296296,
+        "calls": 5,
+        "gains": 2,
+        "harms": 2
+      },
+      "learned": {
+        "fama": 0.11851851851851851,
+        "calls": 5,
+        "gains": 1,
+        "harms": 1
+      }
+    },
+    "startup_founder": {
+      "zero": {
+        "fama": 0.07888888888888888,
+        "calls": 0,
+        "gains": 0,
+        "harms": 0
+      },
+      "all": {
+        "fama": 0.12876068376068378,
+        "calls": 15,
+        "gains": 4,
+        "harms": 2
+      },
+      "earliest": {
+        "fama": 0.12333333333333334,
+        "calls": 5,
+        "gains": 2,
+        "harms": 0
+      },
+      "random": {
+        "fama": 0.07888888888888888,
+        "calls": 5,
+        "gains": 0,
+        "harms": 0
+      },
+      "margin": {
+        "fama": 0.0761111111111111,
+        "calls": 5,
+        "gains": 1,
+        "harms": 2
+      },
+      "learned": {
+        "fama": 0.10098290598290598,
+        "calls": 5,
+        "gains": 2,
+        "harms": 1
+      }
+    }
+  }
+}
