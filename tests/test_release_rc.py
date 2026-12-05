@@ -9,6 +9,17 @@ from trace_mem.practice_v6 import ACTOR
 from scripts.rc_review import blind,load,score,write
 
 
+def test_duplicate_desk_fails_before_creating_profile(tmp_path):
+    from trace_mem.release import DeskServer, Desk, running
+
+    duplicate = tmp_path / "duplicate"
+    with DeskServer(("127.0.0.1", 0), Desk) as first:
+        with pytest.raises(OSError):
+            with running(duplicate, first.server_port):
+                pytest.fail("Second desk claimed an occupied port")
+    assert not duplicate.exists()
+
+
 def test_desk_authorization_and_date(tmp_path,monkeypatch):
     s=open_shared(tmp_path/"fiction")
     host=SimpleNamespace(store=s)
