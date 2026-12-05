@@ -104,7 +104,12 @@ if __name__=="__main__":
     for name in ("train","out"):p.add_argument(name,type=Path)
     a=p.parse_args()
     if a.out.exists():p.error("Choose a fresh path")
-    result=collect()
+    checkpoint=a.out.with_suffix(".observations.json")
+    if checkpoint.exists():
+        result=json.loads(checkpoint.read_text())
+    else:
+        result=collect()
+        with checkpoint.open("x",encoding="utf-8") as f:json.dump(result,f)
     rows=result["rows"]
     if rows:
         result["metrics"]=evaluate(json.loads(a.train.read_text())["rows"],rows)

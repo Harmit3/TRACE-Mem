@@ -90,7 +90,7 @@ def evaluate(dev,rows):
                 retrieval={a:{m:float(np.mean([r["arms"][a][m] for r in rows]))
                               for m in row} for a,row in rows[0]["arms"].items()},
                 intervals={a:interval([r["arms"]["fusion"]["recall3"]-r["arms"][a]["recall3"]
-                                       for r in rows]) for a in ["whole","history"]},
+                                       for r in rows]) for a in ("whole","history","recent") if a in rows[0]["arms"]},
                 policies={a:summarize(rows,sel) for a,sel in schedules.items()},
                 downstream_minus_random=interval([reward(r)*(int(i in schedules["downstream"])-int(i in schedules["random"]))
                                                   for i,r in enumerate(rows)]),
