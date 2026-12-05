@@ -16,6 +16,10 @@ The owner authorizes Codex and other AI development tools to work autonomously o
 
 Apply institutional and instructor requirements to assessed work. The documented November 23, 2026 verbal authorization covers AI-assisted TRACE-Mem coding and software development for CS9548. The historical record and separate course requirements for the assessed report and presentation are in [docs/ethics_and_permissions.md](docs/ethics_and_permissions.md).
 
+## Owner preservation rule (2026-12-05)
+
+The owner explicitly supersedes any earlier authorization to remove obsolete files. Preserve the entire existing project; do not delete existing files, directories, branches, tags, research artifacts, datasets, results, local profiles, or uncommitted work. Improve existing files in place where appropriate, or add new modules and directories on dedicated development branches. Keep prior behavior and reproducibility available. Do not restart the project from scratch, force-push, rewrite history, run destructive cleanup/reset commands, or overwrite existing local data. If a change genuinely requires removal or an irreversible migration, stop that specific change and obtain explicit owner approval first. Use separate worktrees or disposable test profiles for experiments and leave existing local work untouched. This rule applies to all agents and future development tasks.
+
 ## Research and operational safeguards
 
 - Prefer local models and free resources. Obtain approval before incurring financial costs.
