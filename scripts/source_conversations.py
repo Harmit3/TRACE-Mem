@@ -24,9 +24,9 @@ def clean(body):
 
 def fetch():
     records={}
-    for page in range(1,9):
-        endpoint=("repos/pandas-dev/pandas/pulls/comments?per_page=100&sort=created"
-                  f"&direction=asc&since=2024-10-01T00:00:00Z&page={page}")
+    for page in range(501,509):
+        endpoint=("repos/pandas-dev/pandas/pulls/comments?per_page=100"
+                  f"&page={page}")
         data=subprocess.check_output(["gh","api",endpoint,"--jq",
              '[.[] | {id,created_at,updated_at,pull_request_url,in_reply_to_id,body,human:(.user.type=="User")}]'])
         batch=json.loads(data)
