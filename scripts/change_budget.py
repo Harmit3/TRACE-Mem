@@ -7,7 +7,7 @@ import random
 
 import numpy as np
 
-from scripts.change_localization import history, features, local_choice, rank, terms
+from scripts.change_localization import HEAD, history, features, local_choice, rank, terms
 
 
 def allocations(rows):
@@ -38,8 +38,8 @@ def summarize(rows, selected):
                 seconds=sum(r["seconds"] for r in calls))
 
 
-def collect(repo, fit):
-    events, paths = history(repo)
+def collect(repo, fit, head=HEAD, package="click"):
+    events, paths = history(repo, head, package)
     postings, last, counts = defaultdict(Counter), {}, Counter()
     excerpts = defaultdict(lambda: deque(maxlen=2))
     weights = fit["weights"]["learned"]

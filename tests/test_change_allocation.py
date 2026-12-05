@@ -19,3 +19,11 @@ def test_matched_nonoracle_selection_is_label_invariant():
         summary = summarize(rows, ids)
         assert summary["correct"] == sum(r["base"] for r in rows) + summary["gains"] - summary["harms"]
         assert summary["input"] == 48 and summary["output"] == 12
+
+def test_causal_schedule_future_scores_cannot_change_prefix():
+    from scripts.change_utility import causal_allocation
+
+    for tail in ([-8]*5,[8]*5):
+        result = causal_allocation([1,-1,1]+tail,0,3)
+        assert result[:2] == [0,2] and len(set(result)) == 3
+    assert causal_allocation([-2]*8,0,3) == [5,6,7]
