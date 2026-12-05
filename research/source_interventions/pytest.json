@@ -1,0 +1,1707 @@
+[
+  {
+    "sha": "7e7503c0b015f61d9d21d3b5f55990b7fcd683f7",
+    "issue": 11728,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.0625,
+        "hit6": 0
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.16666666666666666,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.1,
+        "hit6": 0
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "ebc454043668016c556fd171bc6f8db37a9b48b2",
+    "issue": 7166,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.058823529411764705,
+        "hit6": 0
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.08333333333333333,
+        "hit6": 0
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.125,
+        "hit6": 0
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.09090909090909091,
+        "hit6": 0
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.09090909090909091,
+        "hit6": 0
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.06666666666666667,
+        "hit6": 0
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.09090909090909091,
+        "hit6": 0
+      }
+    }
+  },
+  {
+    "sha": "feaae2fb35b17ea5da0ba587090a70a74ac947dd",
+    "issue": 12204,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 0.5,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 0.5,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 0.5,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 0.5,
+        "mrr": 1.0,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "4c5298c3954efa71436364efaf531d3851a6aeb4",
+    "issue": 11706,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.2,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "8efbefb2d7968e44ea3e220ab102872c0f96ccff",
+    "issue": 12231,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.06666666666666667,
+        "hit6": 0
+      },
+      "whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "d4223b9ae22cfab318a30683ec4ed242d5806469",
+    "issue": 12275,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 0.5,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 0.5,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 0.5,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 0.5,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 0.5,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 0.5,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "704792ecbdd9d6550a10084fc9f0da9bacbeae6f",
+    "issue": 12120,
+    "arms": {
+      "history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.2,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.125,
+        "hit6": 0
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.16666666666666666,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "fa1d5be3e8b0a34106b35eff092adaa67c9de503",
+    "issue": 12308,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.05555555555555555,
+        "hit6": 0
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.14285714285714285,
+        "hit6": 0
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "fdf3aa3fc35ee6d336eafef5016f308b5e57bddb",
+    "issue": 12328,
+    "arms": {
+      "history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "f8dfc1d5f0e576d5af4e84712e90d73b06763c89",
+    "issue": 12367,
+    "arms": {
+      "history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "9f121e85a78310e50acde71082dc0df3e5ce895c",
+    "issue": 12383,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.14285714285714285,
+        "hit6": 0
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.14285714285714285,
+        "hit6": 0
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.2,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.2,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.14285714285714285,
+        "hit6": 0
+      }
+    }
+  },
+  {
+    "sha": "177f2ae6c4d60d3ca4a8be8f302f9241254e857e",
+    "issue": 12381,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.0625,
+        "hit6": 0
+      },
+      "whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.2,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "d4dbe771f0f32366baf6a594a37bb69caa2b65da",
+    "issue": 12355,
+    "arms": {
+      "history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "f94109937123ff5a9c780a74ed043e9467c4f1f2",
+    "issue": 12430,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.09090909090909091,
+        "hit6": 0
+      },
+      "whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "23ca9798f7a119615017c177fc884e2f77c23abc",
+    "issue": 12437,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.07692307692307693,
+        "hit6": 0
+      },
+      "whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 0.6666666666666666,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 0.3333333333333333,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 0.3333333333333333,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 0.3333333333333333,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 0.3333333333333333,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.2,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "08a39bf9b7121807cd8629a92a6a02c67231ded9",
+    "issue": 11797,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.07692307692307693,
+        "hit6": 0
+      },
+      "whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "0adcc21f4833f4f5177e9d2b9ac377cab851159f",
+    "issue": 12544,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "e19ad1f7a11ab51d020107dcbbf588db8cee669f",
+    "issue": 12552,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.05555555555555555,
+        "hit6": 0
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.058823529411764705,
+        "hit6": 0
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.04,
+        "hit6": 0
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.041666666666666664,
+        "hit6": 0
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.043478260869565216,
+        "hit6": 0
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.05263157894736842,
+        "hit6": 0
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.041666666666666664,
+        "hit6": 0
+      }
+    }
+  },
+  {
+    "sha": "cf5369db0f14df40c6145b0a90a85577782a13c3",
+    "issue": 9876,
+    "arms": {
+      "history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "6933bef0b0f193a32a3716a72a26e7184542376b",
+    "issue": 12577,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.043478260869565216,
+        "hit6": 0
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.1,
+        "hit6": 0
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.09090909090909091,
+        "hit6": 0
+      }
+    }
+  },
+  {
+    "sha": "d489247505a953885a156e61d4473497cbc167ea",
+    "issue": 6962,
+    "arms": {
+      "history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "78fe8b61fa716cd9775f1e37b395bab7679734a6",
+    "issue": 12652,
+    "arms": {
+      "history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.2,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.07142857142857142,
+        "hit6": 0
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.125,
+        "hit6": 0
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "6d59143aa4170a9174d253adc826043eb7545788",
+    "issue": 12663,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.1,
+        "hit6": 0
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "bf379f44b6e4f19c6242edd65344f961243a29f4",
+    "issue": 12659,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "bc913d194ec009699194b016ca619d5ae7f22c91",
+    "issue": 9422,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 0.2857142857142857,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 0.14285714285714285,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 0.2857142857142857,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 0.2857142857142857,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 0.14285714285714285,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 0.2857142857142857,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 0.2857142857142857,
+        "mrr": 0.5,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "a9910a413a691e1b216e2235a9cbec0921117702",
+    "issue": 12446,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.16666666666666666,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.058823529411764705,
+        "hit6": 0
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.14285714285714285,
+        "hit6": 0
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.09090909090909091,
+        "hit6": 0
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.125,
+        "hit6": 0
+      }
+    }
+  },
+  {
+    "sha": "3d3ec5724c6f76bc07d0631ec8061f26f9ecac4c",
+    "issue": 12592,
+    "arms": {
+      "history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "1b474e221d5ced2c8c73924a0087e6e24ab6cd61",
+    "issue": 9353,
+    "arms": {
+      "history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "179b690a724819d62f1cad6549671a753ed831b6",
+    "issue": 13026,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.16666666666666666,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.09090909090909091,
+        "hit6": 0
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.0625,
+        "hit6": 0
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.1111111111111111,
+        "hit6": 0
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.09090909090909091,
+        "hit6": 0
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.1111111111111111,
+        "hit6": 0
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.125,
+        "hit6": 0
+      }
+    }
+  },
+  {
+    "sha": "f1c6bab42d696b0d2c5158038c5c891b6c7f8e69",
+    "issue": 13083,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.2,
+        "hit6": 1
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.5,
+        "hit6": 1
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.25,
+        "hit6": 1
+      },
+      "no_chunk": {
+        "top1": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 1.0,
+        "hit6": 1
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 1,
+        "recall3": 1.0,
+        "mrr": 0.3333333333333333,
+        "hit6": 1
+      }
+    }
+  },
+  {
+    "sha": "3419674225a3a7b7d6f93650d75f6de52fe637d5",
+    "issue": 12888,
+    "arms": {
+      "history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.047619047619047616,
+        "hit6": 0
+      },
+      "whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.0625,
+        "hit6": 0
+      },
+      "chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.08333333333333333,
+        "hit6": 0
+      },
+      "fusion": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.05263157894736842,
+        "hit6": 0
+      },
+      "no_history": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.07142857142857142,
+        "hit6": 0
+      },
+      "no_chunk": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.05,
+        "hit6": 0
+      },
+      "no_whole": {
+        "top1": 0,
+        "hit3": 0,
+        "recall3": 0.0,
+        "mrr": 0.05263157894736842,
+        "hit6": 0
+      }
+    }
+  }
+]

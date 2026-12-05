@@ -1,0 +1,5290 @@
+{
+  "repo": "click",
+  "head": "00fadb8904387158ce6e9aa1573be770446895c1",
+  "rows": [
+    {
+      "sha": "ce152bd7215038f762ee918e6e181a5309ad57c9",
+      "query_hash": "52458e202a700dad6639728191093fb340499bb535f9aace4edb1f5a10c654e3",
+      "features": [
+        0.042395104895104896,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/shell_completion.py"
+      ],
+      "base": "src/click/parser.py",
+      "alternate": "src/click/types.py",
+      "valid": true,
+      "index_seconds": 0.9394372999668121,
+      "input": 147,
+      "output": 2,
+      "seconds": 6.505153799895197,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "5d759e0ab383136f9869cdb5e14f00c78b38a9c9",
+      "query_hash": "397610f00fa5b5b8c1b969bcecf7230b72a04ddf270ecc6d7a71b29efb98fffd",
+      "features": [
+        0.0064102564102563875,
+        1.0,
+        0.0,
+        0.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/termui.py",
+      "alternate": "src/click/termui.py",
+      "valid": true,
+      "index_seconds": 0.14493770012632012,
+      "input": 149,
+      "output": 2,
+      "seconds": 0.2149440001230687,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "c3687bf1d2d5c175ee50dc083fce5b19de152de0",
+      "query_hash": "52458e202a700dad6639728191093fb340499bb535f9aace4edb1f5a10c654e3",
+      "features": [
+        0.015313852813852835,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/decorators.py",
+        "src/click/types.py"
+      ],
+      "base": "src/click/parser.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.0861627000849694,
+      "input": 145,
+      "output": 2,
+      "seconds": 0.17010420002043247,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "cd5d1888e2009bc4ea17ab1869a36475f1678970",
+      "query_hash": "52458e202a700dad6639728191093fb340499bb535f9aace4edb1f5a10c654e3",
+      "features": [
+        0.003462224050459345,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/types.py"
+      ],
+      "base": "src/click/parser.py",
+      "alternate": "src/click/types.py",
+      "valid": true,
+      "index_seconds": 0.2111249000299722,
+      "input": 147,
+      "output": 2,
+      "seconds": 0.15801459993235767,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "8acb40d6faeda86b80d4658acaa22c989f843010",
+      "query_hash": "52458e202a700dad6639728191093fb340499bb535f9aace4edb1f5a10c654e3",
+      "features": [
+        0.010523789935554667,
+        0.0,
+        0.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/_termui_impl.py"
+      ],
+      "base": "src/click/types.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.07780770002864301,
+      "input": 145,
+      "output": 2,
+      "seconds": 0.21052680001594126,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "d11059393ddeb8f8f399b3c6fd4ce71f4fdb534b",
+      "query_hash": "b04a33613b1b0f0c3e7e20062050f0838cb9d2efd78d9535d5aa5115bb280899",
+      "features": [
+        0.0007284382284382662,
+        1.0,
+        1.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/_termui_impl.py",
+        "src/click/core.py",
+        "src/click/decorators.py",
+        "src/click/globals.py",
+        "src/click/termui.py",
+        "src/click/utils.py"
+      ],
+      "base": "src/click/parser.py",
+      "alternate": "src/click/types.py",
+      "valid": true,
+      "index_seconds": 0.070144800003618,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.1805418999865651,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "655918a61e22cade722dacb9bf798e86b13093af",
+      "query_hash": "b04a33613b1b0f0c3e7e20062050f0838cb9d2efd78d9535d5aa5115bb280899",
+      "features": [
+        0.010450660450660482,
+        1.0,
+        1.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/termui.py"
+      ],
+      "base": "src/click/parser.py",
+      "alternate": "src/click/types.py",
+      "valid": true,
+      "index_seconds": 0.36545059992931783,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.1099744001403451,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "0a81393fdf41edb0ab9d2f527eccdc8ce38d7d42",
+      "query_hash": "b04a33613b1b0f0c3e7e20062050f0838cb9d2efd78d9535d5aa5115bb280899",
+      "features": [
+        0.01371863430686962,
+        1.0,
+        1.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/parser.py",
+      "alternate": "src/click/types.py",
+      "valid": true,
+      "index_seconds": 0.0776568001601845,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.14842969994060695,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "65eceb08e392e74dcc761be2090e951274ccbe36",
+      "query_hash": "b04a33613b1b0f0c3e7e20062050f0838cb9d2efd78d9535d5aa5115bb280899",
+      "features": [
+        0.006142876731111996,
+        1.0,
+        1.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/termui.py",
+        "src/click/types.py"
+      ],
+      "base": "src/click/parser.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.08063079998828471,
+      "input": 142,
+      "output": 2,
+      "seconds": 0.1584660999942571,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "0c85d80b07742b9f9ed4d583d694c37fce1d1292",
+      "query_hash": "b04a33613b1b0f0c3e7e20062050f0838cb9d2efd78d9535d5aa5115bb280899",
+      "features": [
+        0.0029480323597970426,
+        0.0,
+        0.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/_compat.py",
+        "src/click/types.py",
+        "src/click/utils.py"
+      ],
+      "base": "src/click/types.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.18655729992315173,
+      "input": 142,
+      "output": 2,
+      "seconds": 0.18746809987351298,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "6411f425fae545f42795665af4162006b36c5e4a",
+      "query_hash": "e5373c3bbd52329a1ec5865e77b4646837fe66d8c578ecabaf3a70d0dd8e06df",
+      "features": [
+        0.0009157509157509125,
+        0.0,
+        0.0,
+        0.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "src/click/__init__.py",
+        "src/click/core.py",
+        "src/click/termui.py",
+        "src/click/utils.py"
+      ],
+      "base": "src/click/termui.py",
+      "alternate": "src/click/termui.py",
+      "valid": true,
+      "index_seconds": 0.1893414999358356,
+      "input": 144,
+      "output": 2,
+      "seconds": 0.2509174000006169,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "9e9fe41a53d885d96e43dec7cd9eb69e352f801a",
+      "query_hash": "b04a33613b1b0f0c3e7e20062050f0838cb9d2efd78d9535d5aa5115bb280899",
+      "features": [
+        0.002764779080568547,
+        1.0,
+        1.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/_compat.py",
+        "src/click/_termui_impl.py",
+        "src/click/core.py",
+        "src/click/termui.py",
+        "src/click/testing.py"
+      ],
+      "base": "src/click/parser.py",
+      "alternate": "src/click/types.py",
+      "valid": true,
+      "index_seconds": 0.2535731000825763,
+      "input": 142,
+      "output": 2,
+      "seconds": 0.1951206000521779,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "e4ef249cbdeda3cf15acf662a329cb451a679b8b",
+      "query_hash": "52458e202a700dad6639728191093fb340499bb535f9aace4edb1f5a10c654e3",
+      "features": [
+        0.0025141525141525456,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/globals.py",
+        "src/click/termui.py"
+      ],
+      "base": "src/click/parser.py",
+      "alternate": "src/click/types.py",
+      "valid": true,
+      "index_seconds": 0.3303536002058536,
+      "input": 147,
+      "output": 2,
+      "seconds": 0.17179640009999275,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "051d57cef4ce59212dc1175ad4550743bf47d840",
+      "query_hash": "52458e202a700dad6639728191093fb340499bb535f9aace4edb1f5a10c654e3",
+      "features": [
+        0.002247752247752255,
+        0.0,
+        0.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/termui.py",
+        "src/click/types.py"
+      ],
+      "base": "src/click/types.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.21847379999235272,
+      "input": 147,
+      "output": 2,
+      "seconds": 0.21029469999484718,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "c63c70dabd3f86ca68678b4f00951f78f52d0270",
+      "query_hash": "b04a33613b1b0f0c3e7e20062050f0838cb9d2efd78d9535d5aa5115bb280899",
+      "features": [
+        0.021728271728271742,
+        0.0,
+        0.0,
+        1.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/decorators.py",
+        "src/click/shell_completion.py"
+      ],
+      "base": "src/click/types.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.19546550000086427,
+      "input": 142,
+      "output": 2,
+      "seconds": 0.15075190016068518,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "0a5cb256647b3da8c8a1179e60753458c2df0087",
+      "query_hash": "b04a33613b1b0f0c3e7e20062050f0838cb9d2efd78d9535d5aa5115bb280899",
+      "features": [
+        0.009906759906759904,
+        0.0,
+        0.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/termui.py"
+      ],
+      "base": "src/click/types.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.20657449983991683,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.26406459999270737,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "e7cff2a3dcb40df267e8cf92b80396a4875dece8",
+      "query_hash": "b04a33613b1b0f0c3e7e20062050f0838cb9d2efd78d9535d5aa5115bb280899",
+      "features": [
+        0.002247752247752255,
+        0.0,
+        0.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/utils.py"
+      ],
+      "base": "src/click/types.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.06761489994823933,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.1772817000746727,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "9072f1809e559898814d58da77b9b9d5a73233fb",
+      "query_hash": "7b01fd53fce8be2f53330d0c60db04e97d42e5f48a6c6bdda14447a5854fc793",
+      "features": [
+        0.004578754578754618,
+        0.0,
+        0.0,
+        0.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "src/click/_unicodefun.py",
+        "src/click/core.py"
+      ],
+      "base": "src/click/termui.py",
+      "alternate": "src/click/_unicodefun.py",
+      "valid": true,
+      "index_seconds": 0.07687980006448925,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.2946747001260519,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "24992ce4606c62cff4df5ceabcb5a4215d991a1d",
+      "query_hash": "af4710d006aef9f0871209e8df8f15c320d011b2c69d49fb96fba092a014858d",
+      "features": [
+        0.009139982824193316,
+        0.0,
+        0.0,
+        0.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/decorators.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/decorators.py",
+      "valid": true,
+      "index_seconds": 0.09504450019448996,
+      "input": 145,
+      "output": 2,
+      "seconds": 0.20336809987202287,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "e934b4191f897df00d0cc0b216ebf5a63c700a9e",
+      "query_hash": "d4d0029a9c7ab7eb0def1983395e67450b9cf368c65583f106221ec89e6180f3",
+      "features": [
+        0.0026806526806526787,
+        0.0,
+        0.0,
+        1.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "src/click/types.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/termui.py",
+      "valid": true,
+      "index_seconds": 0.16684500011615455,
+      "input": 135,
+      "output": 2,
+      "seconds": 0.22212380007840693,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "08ecfd0e7c238a2444886d239de6d0e9d83530ec",
+      "query_hash": "4fab7c02159dc63ad2dbb14da559102245e0cb3ccf0dcdeacd542ab97fbc4437",
+      "features": [
+        0.024242424242424232,
+        1.0,
+        1.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/types.py"
+      ],
+      "base": "src/click/types.py",
+      "alternate": "src/click/termui.py",
+      "valid": true,
+      "index_seconds": 0.09213479980826378,
+      "input": 142,
+      "output": 2,
+      "seconds": 0.2009377998765558,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "166b31261f55ba3126456bbc2ff9e16142115e56",
+      "query_hash": "8c8eca3fd03a6ccd98884b30f1d6ad4a7212df4618ce6c99c66cf8e87a2e76d2",
+      "features": [
+        0.02894327894327897,
+        0.0,
+        1.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.08863979997113347,
+      "input": 145,
+      "output": 2,
+      "seconds": 0.1829990001861006,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "c9c406bebdf2b027864216fb881278a8bfa14bb8",
+      "query_hash": "4ca5d93fad0899901dd66489854a95645fd4348faa285d4fabf1921048326fae",
+      "features": [
+        0.005627705627705648,
+        1.0,
+        1.0,
+        0.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/decorators.py"
+      ],
+      "base": "src/click/_compat.py",
+      "alternate": "src/click/_compat.py",
+      "valid": true,
+      "index_seconds": 0.09995269984938204,
+      "input": 146,
+      "output": 2,
+      "seconds": 0.18843370000831783,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "22d3886f47feab6c3bfa93810fbd2bfb13f513c3",
+      "query_hash": "e432b0fbb0740d2256d454d1a06bf95a0326d9fee27b0c9e4152e494fd749882",
+      "features": [
+        0.05129870129870129,
+        1.0,
+        1.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/decorators.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/parser.py",
+      "valid": true,
+      "index_seconds": 0.15168370003812015,
+      "input": 147,
+      "output": 2,
+      "seconds": 0.21223880001343787,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "4262661a0fffabe3803f1bd876b19244f587dafa",
+      "query_hash": "5e062e50c3d9c9e3851880a12463fa2cd10e851836e093cee93d39dabb93f311",
+      "features": [
+        0.034632034632034625,
+        1.0,
+        1.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.15903880004771054,
+      "input": 145,
+      "output": 2,
+      "seconds": 0.18382159993052483,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "c01e2b8ed17d3ea65981bc62784363d0e38e3092",
+      "query_hash": "e79ed7fae1b421dd74f9ae2317d54db998fa0674ced77cd82219d97108bd979b",
+      "features": [
+        0.02575757575757573,
+        0.0,
+        0.0,
+        1.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.10101159987971187,
+      "input": 142,
+      "output": 2,
+      "seconds": 0.1908046999014914,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "deb1f0e1d736774ae17ce423ba452de937ffa402",
+      "query_hash": "78cc8b56f906ace055d9dbb51c907c463be23223f6cc6d4b4f84692fbcb066ec",
+      "features": [
+        0.02913752913752915,
+        1.0,
+        1.0,
+        1.0,
+        2.6390573296152584
+      ],
+      "gold": [
+        "src/click/termui.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.11704430007375777,
+      "input": 158,
+      "output": 2,
+      "seconds": 0.22134039993397892,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "4a888774ef3c5c80cf3c416d7407e13ad22359f0",
+      "query_hash": "4279dbd417c63df121ee517ce3b9c8a7121fd6c25b793870bae6fc0aaeb62ccd",
+      "features": [
+        0.00874125874125875,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/utils.py"
+      ],
+      "base": "src/click/utils.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.08629680005833507,
+      "input": 138,
+      "output": 2,
+      "seconds": 0.19518269994296134,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "f6a681adc13d5961073c00e57044e3855c3b76bd",
+      "query_hash": "089fd1bfd7984881b240f77e7996f6077073f4104dedf4a82e1b414d4d1e5542",
+      "features": [
+        0.02450980392156865,
+        0.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/decorators.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/decorators.py",
+      "valid": true,
+      "index_seconds": 0.10002360004000366,
+      "input": 140,
+      "output": 2,
+      "seconds": 0.22979769995436072,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "55b27155db458ada65a35b9a590956ff256a5df7",
+      "query_hash": "9b01b58f95be371781d3ac819b4f6841b830eecbb88f0db423cb13168340a6ff",
+      "features": [
+        0.022727272727272707,
+        1.0,
+        1.0,
+        1.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "src/click/decorators.py"
+      ],
+      "base": "src/click/decorators.py",
+      "alternate": "src/click/decorators.py",
+      "valid": true,
+      "index_seconds": 0.09248190000653267,
+      "input": 148,
+      "output": 2,
+      "seconds": 0.18091719993390143,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "5ba2320454065a78dbb4176e582ab21c990d358c",
+      "query_hash": "58bf0d50cc741211ff57e38746b47b84fd189cf24bdb773c0c084e4cbe4e85cd",
+      "features": [
+        0.014610389610389601,
+        0.0,
+        0.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/decorators.py"
+      ],
+      "base": "src/click/types.py",
+      "alternate": "src/click/exceptions.py",
+      "valid": true,
+      "index_seconds": 0.07942590001039207,
+      "input": 138,
+      "output": 2,
+      "seconds": 0.2065018001012504,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "bf9da4838986af3bc09a1b16974d154c61dcbe3f",
+      "query_hash": "f5557ca79d259e3aa8d16299c2414611b7283588d21f3aa660cf524b3bd5fbdc",
+      "features": [
+        0.021561771561771553,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/utils.py"
+      ],
+      "base": "src/click/_compat.py",
+      "alternate": "src/click/_compat.py",
+      "valid": true,
+      "index_seconds": 0.08697649999521673,
+      "input": 136,
+      "output": 2,
+      "seconds": 0.185552200069651,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "19be092b6db4e4300e31906498e354ec0adf870c",
+      "query_hash": "8e8ba21881cf6c6aa4f55d56c1ee6b97097af2e8c7e41285db5f76087d8d55a3",
+      "features": [
+        0.018315018315018305,
+        0.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.09539070003665984,
+      "input": 139,
+      "output": 2,
+      "seconds": 0.1922470999415964,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "d251cb0abc9b0dbda2402d4d831c18718cfb51bf",
+      "query_hash": "2f662e674448ff77c14d2a6985414e5b36fc2e646571ea005c9968299a67b6b8",
+      "features": [
+        0.006660006660006684,
+        0.0,
+        0.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/types.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/types.py",
+      "valid": true,
+      "index_seconds": 0.10320760007016361,
+      "input": 139,
+      "output": 2,
+      "seconds": 0.19902559998445213,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "ef11be6e49e19a055fe7e5a89f0f1f4062c68dba",
+      "query_hash": "e8014a0a0178abb4518069a379a9480388efc01dcd5021ef30db4eeccbef003f",
+      "features": [
+        0.007575757575757569,
+        1.0,
+        0.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/shell_completion.py"
+      ],
+      "base": "src/click/shell_completion.py",
+      "alternate": "src/click/shell_completion.py",
+      "valid": true,
+      "index_seconds": 0.09329440002329648,
+      "input": 155,
+      "output": 2,
+      "seconds": 0.20100060012191534,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "20c88f02788586a80e6d867854c8313eaba5ad6e",
+      "query_hash": "800d4f93728165e0389359e7893273949e71c77612403e37dafafe8bab72b34c",
+      "features": [
+        0.003409090909090917,
+        0.0,
+        1.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.17936720000579953,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.17785580013878644,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "e4aceee8d2bf7fe9461915b0a21c4359ddcb8dc2",
+      "query_hash": "8da8ab105f94113eab12625d21787e652cfe1ecfd36fab5b8d484af1a5eaf7fc",
+      "features": [
+        0.030652680652680675,
+        0.0,
+        0.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "src/click/__init__.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/_winconsole.py",
+      "valid": true,
+      "index_seconds": 0.09812940005213022,
+      "input": 173,
+      "output": 2,
+      "seconds": 0.21807110006920993,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "f467dd3aefc3f01563e20e649d0d3c3ba978325e",
+      "query_hash": "606283ebeaa596e65364732ede9e31ef1242c1f3b5d2f98a9d81600ec1673b8e",
+      "features": [
+        0.0111111111111111,
+        0.0,
+        1.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/__init__.py"
+      ],
+      "base": "src/click/decorators.py",
+      "alternate": "src/click/shell_completion.py",
+      "valid": true,
+      "index_seconds": 0.0926177001092583,
+      "input": 162,
+      "output": 2,
+      "seconds": 0.23074800008907914,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "c1d0729bbb26e3f8b0a28440fb0ebca352535c25",
+      "query_hash": "37a19a0c2e64b79d7b1ad0d7f805e7e5350dcf4e263bc4e9237c3e07b30286c0",
+      "features": [
+        0.00013320013320014534,
+        1.0,
+        1.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/decorators.py"
+      ],
+      "base": "src/click/parser.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.08924459991976619,
+      "input": 141,
+      "output": 2,
+      "seconds": 0.1869753000792116,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "a8910b382d37cce14adeb44a73aca1d4e87c2413",
+      "query_hash": "37a19a0c2e64b79d7b1ad0d7f805e7e5350dcf4e263bc4e9237c3e07b30286c0",
+      "features": [
+        0.006277056277056242,
+        0.0,
+        0.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/types.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/decorators.py",
+      "valid": true,
+      "index_seconds": 0.15174979995936155,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.2426090999506414,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "0aec1168ac591e159baf6f61026d6ae322c53aaf",
+      "query_hash": "37a19a0c2e64b79d7b1ad0d7f805e7e5350dcf4e263bc4e9237c3e07b30286c0",
+      "features": [
+        0.006277056277056242,
+        0.0,
+        0.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/decorators.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/decorators.py",
+      "valid": true,
+      "index_seconds": 0.08897570008412004,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.17183899995870888,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "5e75fe7f9c1b820d71f482599cd6996523332d06",
+      "query_hash": "37a19a0c2e64b79d7b1ad0d7f805e7e5350dcf4e263bc4e9237c3e07b30286c0",
+      "features": [
+        0.006277056277056242,
+        0.0,
+        0.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/termui.py",
+        "src/click/testing.py",
+        "src/click/types.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/decorators.py",
+      "valid": true,
+      "index_seconds": 0.17855309997685254,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.10029949992895126,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "cba52fa76135af2edf46c154203b47106f898eb3",
+      "query_hash": "37a19a0c2e64b79d7b1ad0d7f805e7e5350dcf4e263bc4e9237c3e07b30286c0",
+      "features": [
+        0.002247752247752255,
+        0.0,
+        0.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/_compat.py",
+        "src/click/_termui_impl.py",
+        "src/click/core.py",
+        "src/click/decorators.py",
+        "src/click/exceptions.py",
+        "src/click/testing.py",
+        "src/click/types.py",
+        "src/click/utils.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/decorators.py",
+      "valid": true,
+      "index_seconds": 0.219008999876678,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.15677739982493222,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.375,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.125,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.375,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.375,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "b0538dffe889ff5d03934927c31a9b71e5129848",
+      "query_hash": "37a19a0c2e64b79d7b1ad0d7f805e7e5350dcf4e263bc4e9237c3e07b30286c0",
+      "features": [
+        0.002247752247752255,
+        0.0,
+        0.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/decorators.py",
+      "valid": true,
+      "index_seconds": 0.5413836999796331,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.16351100010797381,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "7271763ea3b33d6b7e089501173fe3234fb1a594",
+      "query_hash": "37a19a0c2e64b79d7b1ad0d7f805e7e5350dcf4e263bc4e9237c3e07b30286c0",
+      "features": [
+        0.01623376623376621,
+        0.0,
+        0.0,
+        1.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/decorators.py",
+        "src/click/parser.py",
+        "src/click/shell_completion.py",
+        "src/click/utils.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/decorators.py",
+      "valid": true,
+      "index_seconds": 0.09925440000370145,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.1603878999594599,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "2de3b317733f3510d18143328124202ff3d46670",
+      "query_hash": "37a19a0c2e64b79d7b1ad0d7f805e7e5350dcf4e263bc4e9237c3e07b30286c0",
+      "features": [
+        0.00825928457507405,
+        1.0,
+        1.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/decorators.py"
+      ],
+      "base": "src/click/parser.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.3654441998805851,
+      "input": 141,
+      "output": 2,
+      "seconds": 0.16237380006350577,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "d9af5cfa009c927a96d10ed38a3e37979876a12e",
+      "query_hash": "37a19a0c2e64b79d7b1ad0d7f805e7e5350dcf4e263bc4e9237c3e07b30286c0",
+      "features": [
+        0.003246753246753248,
+        1.0,
+        1.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/_compat.py",
+        "src/click/_termui_impl.py",
+        "src/click/core.py",
+        "src/click/decorators.py",
+        "src/click/exceptions.py",
+        "src/click/parser.py",
+        "src/click/shell_completion.py",
+        "src/click/termui.py",
+        "src/click/testing.py",
+        "src/click/types.py",
+        "src/click/utils.py"
+      ],
+      "base": "src/click/parser.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.1754290999379009,
+      "input": 141,
+      "output": 2,
+      "seconds": 0.09221839997917414,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2727272727272727,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2727272727272727,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.18181818181818182,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2727272727272727,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2727272727272727,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2727272727272727,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2727272727272727,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "b765b12c7c90d90e16d165180bfc2fa693c24299",
+      "query_hash": "37a19a0c2e64b79d7b1ad0d7f805e7e5350dcf4e263bc4e9237c3e07b30286c0",
+      "features": [
+        0.006277056277056242,
+        0.0,
+        0.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/_compat.py",
+        "src/click/decorators.py",
+        "src/click/shell_completion.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/types.py",
+      "valid": true,
+      "index_seconds": 0.6993516001384705,
+      "input": 142,
+      "output": 2,
+      "seconds": 0.22058279998600483,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "f5e47a6fc29c515c5c23bab297e1454c054844cb",
+      "query_hash": "d7d938866bfd070867ad46712ef64aca710b308d27b57cac24d15e4d72d8608f",
+      "features": [
+        0.015151515151515194,
+        1.0,
+        1.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "src/click/decorators.py",
+        "src/click/types.py"
+      ],
+      "base": "src/click/termui.py",
+      "alternate": "src/click/termui.py",
+      "valid": true,
+      "index_seconds": 0.20491929980926216,
+      "input": 154,
+      "output": 2,
+      "seconds": 0.22957070008851588,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "edcd2dc240f7f97ca5ef5b3c1f43c34234e2fee3",
+      "query_hash": "c0bdde89c3558d69e154ec83c081dc5acd5e29ce03f9995825b82cfb3c50677e",
+      "features": [
+        0.00965700965700969,
+        1.0,
+        1.0,
+        0.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "src/click/__init__.py",
+        "src/click/core.py",
+        "src/click/shell_completion.py",
+        "src/click/testing.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.1792466000188142,
+      "input": 151,
+      "output": 2,
+      "seconds": 0.20927250012755394,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "988c683963b14ced1b32a8cda9f9b466c32d9df1",
+      "query_hash": "bdb818554725d020222749dcd56aecc21f1dac038e5087a5d19b7dccf9ff8909",
+      "features": [
+        0.019480519480519487,
+        0.0,
+        1.0,
+        0.0,
+        1.6094379124341003
+      ],
+      "gold": [
+        "src/click/__init__.py",
+        "src/click/core.py",
+        "src/click/formatting.py",
+        "src/click/parser.py",
+        "src/click/shell_completion.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.3025966000277549,
+      "input": 133,
+      "output": 2,
+      "seconds": 0.2245767000131309,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "56db54650fd083cc35bc4891ffbda6e5e08e2762",
+      "query_hash": "f5662ad4882427eec8b911b9349bcfd3a643a797a1439d5bcb269e24a228cd6c",
+      "features": [
+        0.01818181818181816,
+        0.0,
+        0.0,
+        0.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "src/click/__init__.py",
+        "src/click/_compat.py",
+        "src/click/_termui_impl.py",
+        "src/click/_textwrap.py",
+        "src/click/_winconsole.py",
+        "src/click/core.py",
+        "src/click/decorators.py",
+        "src/click/exceptions.py",
+        "src/click/formatting.py",
+        "src/click/globals.py",
+        "src/click/parser.py",
+        "src/click/shell_completion.py",
+        "src/click/termui.py",
+        "src/click/testing.py",
+        "src/click/types.py",
+        "src/click/utils.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.35478250007145107,
+      "input": 129,
+      "output": 2,
+      "seconds": 0.1971098999492824,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "a3277513d7340d8a0e29076fe2769a8837f756ae",
+      "query_hash": "4b03ea550b37527e1251b3b7103a5a4dd3192fd0da6bb9cb4894b394c7606d72",
+      "features": [
+        0.006843156843156811,
+        0.0,
+        1.0,
+        0.0,
+        1.6094379124341003
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/testing.py",
+      "alternate": "src/click/termui.py",
+      "valid": true,
+      "index_seconds": 1.081755599938333,
+      "input": 121,
+      "output": 2,
+      "seconds": 0.1760602998547256,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "b63ace28d50b53e74b5260f6cb357ccfe5560133",
+      "query_hash": "76f53c61e1ed06181a800036ed40852185fe8a461e9e0447d8fd22a0bea6e9c7",
+      "features": [
+        0.0037296037296037365,
+        1.0,
+        0.0,
+        0.0,
+        1.6094379124341003
+      ],
+      "gold": [
+        "src/click/__init__.py"
+      ],
+      "base": "src/click/__init__.py",
+      "alternate": "src/click/__init__.py",
+      "valid": true,
+      "index_seconds": 0.11073870002292097,
+      "input": 135,
+      "output": 2,
+      "seconds": 0.19434839999303222,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "9c5e989d52509498ce78a4015ebc7d9408f70c56",
+      "query_hash": "440ca463c888ace08a9dfbc8b6773ab1bf19098a5b6690c9435d4c5ccc40f5dc",
+      "features": [
+        0.01038961038961042,
+        1.0,
+        1.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "src/click/decorators.py"
+      ],
+      "base": "src/click/parser.py",
+      "alternate": "src/click/parser.py",
+      "valid": true,
+      "index_seconds": 0.09796240017749369,
+      "input": 146,
+      "output": 2,
+      "seconds": 0.20377800008282065,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "93b7ab57817311eb0c24b6112759f2f90507ea4c",
+      "query_hash": "8cdf74c31fb954eceb9c826f8afc1abbaac880a09948550f73dc344360a98a70",
+      "features": [
+        0.004089477773688344,
+        0.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/decorators.py"
+      ],
+      "base": "src/click/_termui_impl.py",
+      "alternate": "src/click/termui.py",
+      "valid": true,
+      "index_seconds": 0.09899029997177422,
+      "input": 144,
+      "output": 2,
+      "seconds": 0.20362559985369444,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "1a3baf77d4882f23c9f50995073c6c916c07dff0",
+      "query_hash": "3e801f051a491b6bc69415164e04dbf4c5ec90043a417d2cb9dd3f7e33aaf249",
+      "features": [
+        0.02777777777777779,
+        1.0,
+        0.0,
+        0.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "src/click/_compat.py",
+        "src/click/_termui_impl.py",
+        "src/click/_winconsole.py",
+        "src/click/core.py",
+        "src/click/parser.py",
+        "src/click/termui.py",
+        "src/click/testing.py",
+        "src/click/types.py",
+        "src/click/utils.py"
+      ],
+      "base": "src/click/types.py",
+      "alternate": "src/click/decorators.py",
+      "valid": true,
+      "index_seconds": 0.09707159991376102,
+      "input": 141,
+      "output": 2,
+      "seconds": 0.18787979986518621,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2222222222222222,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2222222222222222,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2222222222222222,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2222222222222222,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "cab9483a30379f9b8e3ddb72d5a4e88f88d517b6",
+      "query_hash": "1b09f5d2cd600765cb67de9eef092492fc3051f50139c42dc6dd090f8450f052",
+      "features": [
+        0.029736929736929762,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/parser.py",
+      "alternate": "src/click/parser.py",
+      "valid": true,
+      "index_seconds": 0.644712399924174,
+      "input": 161,
+      "output": 2,
+      "seconds": 0.20895920018665493,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "15959d92fd88d929e2eaecf25dffd1d35fbcd7fb",
+      "query_hash": "ad0e002729be83a6fb10c737d2139e20183be3685b7fef3e5bc39f78cfe09b9e",
+      "features": [
+        0.003607503607503615,
+        1.0,
+        1.0,
+        0.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "src/click/__init__.py",
+        "src/click/_termui_impl.py",
+        "src/click/core.py",
+        "src/click/decorators.py",
+        "src/click/globals.py",
+        "src/click/parser.py"
+      ],
+      "base": "src/click/_termui_impl.py",
+      "alternate": "src/click/_termui_impl.py",
+      "valid": true,
+      "index_seconds": 0.11008009989745915,
+      "input": 122,
+      "output": 2,
+      "seconds": 0.20177149982191622,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "471c20a5955b8449d97e90c5d4db654022d0f2a2",
+      "query_hash": "ad0e002729be83a6fb10c737d2139e20183be3685b7fef3e5bc39f78cfe09b9e",
+      "features": [
+        0.010551948051948062,
+        1.0,
+        1.0,
+        0.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/_termui_impl.py",
+      "alternate": "src/click/_termui_impl.py",
+      "valid": true,
+      "index_seconds": 0.4118357999250293,
+      "input": 122,
+      "output": 2,
+      "seconds": 0.16963679995387793,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "99015e1456b6952054fda8312b40ea646737168d",
+      "query_hash": "37a19a0c2e64b79d7b1ad0d7f805e7e5350dcf4e263bc4e9237c3e07b30286c0",
+      "features": [
+        0.002247752247752255,
+        0.0,
+        0.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/testing.py",
+        "src/click/types.py",
+        "src/click/utils.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/parser.py",
+      "valid": true,
+      "index_seconds": 0.10089810006320477,
+      "input": 144,
+      "output": 2,
+      "seconds": 0.1809197999536991,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "1a4d8c1bb1e8f8e214ede7223bd2c05dc2ce006a",
+      "query_hash": "5b3c6ad1b5e2cc40393c744d285f8c6c002f4abb96af53b1f3627fb07aaa4920",
+      "features": [
+        0.007575757575757569,
+        1.0,
+        0.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "src/click/types.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.27840219996869564,
+      "input": 158,
+      "output": 2,
+      "seconds": 0.22475489997304976,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "a6e0d2936891030f5092c9869c7391104f6721d9",
+      "query_hash": "c0b62177f459c86957af85c8dd0d483e0e8059126ff23a44643197ab7e779675",
+      "features": [
+        0.013986013986013957,
+        0.0,
+        1.0,
+        1.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.09999220003373921,
+      "input": 163,
+      "output": 2,
+      "seconds": 0.22336609987542033,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "948d7a707a0abda8ce0a1b39ba87390f11ffcd5e",
+      "query_hash": "d2264fead1648a5bca0811cfceaf3e5146bdaefbd7170aa10c0508199ec728b0",
+      "features": [
+        0.0403138528138528,
+        0.0,
+        1.0,
+        1.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/types.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/termui.py",
+      "valid": true,
+      "index_seconds": 0.11461719986982644,
+      "input": 154,
+      "output": 2,
+      "seconds": 0.21518170018680394,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "0e0c00324a5af35f8995c7ff88df67b0f5594a58",
+      "query_hash": "11c7997e7f0ce4e7a00d2993a3f75b8d3002aeb294e807c87d81ced6a74aab2b",
+      "features": [
+        0.007575757575757569,
+        1.0,
+        1.0,
+        0.0,
+        2.5649493574615367
+      ],
+      "gold": [
+        "src/click/testing.py"
+      ],
+      "base": "src/click/testing.py",
+      "alternate": "src/click/testing.py",
+      "valid": true,
+      "index_seconds": 0.18786609987728298,
+      "input": 172,
+      "output": 2,
+      "seconds": 0.21411359985359013,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "1b524bb30d0bd39528369c7029b9296e7663cf19",
+      "query_hash": "7e7d0640b16511fb595d0c2840bf8b9ff70f6ac1989575a6af0f5938f1a301d5",
+      "features": [
+        0.045343137254901966,
+        0.0,
+        0.0,
+        1.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.09472819999791682,
+      "input": 151,
+      "output": 2,
+      "seconds": 0.19183999998494983,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "c326df95e9e3da0425360e030413f6a3ee25fdee",
+      "query_hash": "e04e71079670e5df2adfd1d47ffb5796403c4d1c8a5320d814f5dd017eb0990e",
+      "features": [
+        0.02857142857142858,
+        0.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.08944960008375347,
+      "input": 147,
+      "output": 2,
+      "seconds": 0.1925042998045683,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "fcd85032cff78aa536a6d2b455fb83bfcc02b228",
+      "query_hash": "34aa8d03fe300203bacd852e3bd5d7786f14e0a710e8962fad11aa9538d83222",
+      "features": [
+        0.02156177156177158,
+        1.0,
+        1.0,
+        0.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "src/click/_termui_impl.py",
+        "src/click/termui.py"
+      ],
+      "base": "src/click/termui.py",
+      "alternate": "src/click/termui.py",
+      "valid": true,
+      "index_seconds": 0.10231260000728071,
+      "input": 153,
+      "output": 2,
+      "seconds": 0.19623260013759136,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "380008389b32ca2b7de7c73f670a9eee1562004e",
+      "query_hash": "136fc912eb3ae9b4b09ee310a31b118aec3766fcdac9ef1b4459fc5bbb3392a8",
+      "features": [
+        0.0348193473193473,
+        0.0,
+        1.0,
+        1.0,
+        2.4849066497880004
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.1685880001168698,
+      "input": 174,
+      "output": 2,
+      "seconds": 0.21525600017048419,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "1787497713fa389435ed732c9b26274c3cdc458d",
+      "query_hash": "0bfa5879c16e3e803b2844747c4de635dcf9930990d4424a8ddc5f2e58600c52",
+      "features": [
+        0.04356060606060608,
+        1.0,
+        1.0,
+        1.0,
+        2.4849066497880004
+      ],
+      "gold": [
+        "src/click/core.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/core.py",
+      "valid": true,
+      "index_seconds": 0.10642760014161468,
+      "input": 170,
+      "output": 2,
+      "seconds": 0.21314590005204082,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "4271fe283dc9365563aebb369ada8d20eee015a8",
+      "query_hash": "3fe2a4d6d71f3fe2c57a011d26e909709baf116b989f2ffe2b15bd098e5dd647",
+      "features": [
+        0.013986013986013957,
+        1.0,
+        1.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "src/click/types.py"
+      ],
+      "base": "src/click/types.py",
+      "alternate": "src/click/types.py",
+      "valid": true,
+      "index_seconds": 0.12685929983854294,
+      "input": 146,
+      "output": 2,
+      "seconds": 0.2473236999940127,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "d8763b93021c416549b5f8b4b5497234619410db",
+      "query_hash": "562bcb3252d71ac41d58985664352e52569cd3734b85efabd7201e2be5516dc4",
+      "features": [
+        0.02913752913752915,
+        1.0,
+        1.0,
+        1.0,
+        2.772588722239781
+      ],
+      "gold": [
+        "src/click/core.py",
+        "src/click/exceptions.py"
+      ],
+      "base": "src/click/core.py",
+      "alternate": "src/click/shell_completion.py",
+      "valid": true,
+      "index_seconds": 0.11625689989887178,
+      "input": 203,
+      "output": 2,
+      "seconds": 0.2605107999406755,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    }
+  ]
+}
