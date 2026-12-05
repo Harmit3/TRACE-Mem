@@ -15,7 +15,7 @@ from sklearn.linear_model import LogisticRegression
 
 HEAD = "00fadb8904387158ce6e9aa1573be770446895c1"
 MODEL = "qwen2.5:7b-instruct-q4_K_M"
-MODULE = re.compile(r"src/click/[^/]+\.py$")
+
 FEATURES = {"learned": [0, 1, 2, 3], "lexical_only": [0, 3], "history_only": [1, 2]}
 
 
@@ -27,10 +27,11 @@ def git(repo, *args):
     return subprocess.check_output(["git", "-C", repo, *args], encoding="utf-8", errors="strict")
 
 
-def history(repo):
+def history(repo, head=HEAD, package="click"):
     # No path filter: even zero-target transitions count toward the time split.
     raw = git(repo, "log", "--first-parent", "--max-count=600", "--format=@@%H%x09%s",
-              "--diff-merges=first-parent", "--no-renames", "--name-status", HEAD)
+              "--diff-merges=first-parent", "--no-renames", "--name-status", head)
+    module = re.compile(rf"src/{re.escape(package)}/[^/]+\.py$")
     events = []
     for line in raw.splitlines():
         if line.startswith("@@"):
@@ -38,13 +39,13 @@ def history(repo):
             events.append((sha, subject, {}))
         elif "\t" in line:
             action, path = line.split("\t", 1)
-            if MODULE.fullmatch(path):
+            if module.fullmatch(path):
                 events[-1][2][path] = action
     events.reverse()
     if len(events) != 600:
         raise ValueError("Incomplete first-parent history")
-    files = git(repo, "ls-tree", "-r", "--name-only", events[0][0] + "^1", "src/click")
-    return events, {p for p in files.splitlines() if MODULE.fullmatch(p)}
+    files = git(repo, "ls-tree", "-r", "--name-only", events[0][0] + "^1", f"src/{package}")
+    return events, {p for p in files.splitlines() if module.fullmatch(p)}
 
 
 def rank(scores):
