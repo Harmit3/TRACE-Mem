@@ -1,0 +1,3103 @@
+{
+  "head": "2c1b30d0503cfb064f1cb252e6614a06915a362a",
+  "eligible": 71,
+  "means": {
+    "bm25": {
+      "top1": 0.3380281690140845,
+      "hit3": 0.5774647887323944,
+      "recall3": 0.44472669349429916,
+      "mrr": 0.5063530170924538
+    },
+    "recent": {
+      "top1": 0.352112676056338,
+      "hit3": 0.5633802816901409,
+      "recall3": 0.4093477531857813,
+      "mrr": 0.5121069324673303
+    },
+    "frequency": {
+      "top1": 0.3380281690140845,
+      "hit3": 0.6338028169014085,
+      "recall3": 0.45688296445338694,
+      "mrr": 0.5219768103570921
+    },
+    "fusion": {
+      "top1": 0.3380281690140845,
+      "hit3": 0.5915492957746479,
+      "recall3": 0.46233232729711604,
+      "mrr": 0.518470223047688
+    },
+    "learned": {
+      "top1": 0.38028169014084506,
+      "hit3": 0.676056338028169,
+      "recall3": 0.5327548625083837,
+      "mrr": 0.5684500945064327
+    },
+    "fusion3": {
+      "top1": 0.36619718309859156,
+      "hit3": 0.6338028169014085,
+      "recall3": 0.46979376257545274,
+      "mrr": 0.5589254251226083
+    }
+  },
+  "delta": 0.06296109993293092,
+  "interval": [
+    -0.04192655935613681,
+    0.153169014084507
+  ],
+  "rows": [
+    {
+      "step": 402,
+      "sha": "7ee9ceb71e868944a46e1ff00b506772a53a4f1d",
+      "seconds": 0.0007756,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 403,
+      "sha": "7ed89d3f9d2207c9a607f5dcdce106c0278e1332",
+      "seconds": 0.000997,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "step": 410,
+      "sha": "fa0ceb62f26579c3c7d9e18926af3e6f3e6e425c",
+      "seconds": 0.0007956,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "step": 411,
+      "sha": "c9a5660cfd0be150b598325697f6f19019af0ef8",
+      "seconds": 0.00091,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 412,
+      "sha": "e1e4e82096efbf25aa3c65b706aec60f1b00dec7",
+      "seconds": 0.0008618,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07142857142857142
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        }
+      }
+    },
+    {
+      "step": 413,
+      "sha": "a05c0c6b7232aac38899234a6c4f071f9005a502",
+      "seconds": 0.0008504,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        }
+      }
+    },
+    {
+      "step": 414,
+      "sha": "59f81950fe4fb059ad58b8b8c171831ae5214460",
+      "seconds": 0.0008214,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 417,
+      "sha": "6931b252935188744415b301ab2e3d3bd5ee5498",
+      "seconds": 0.0008896,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.06666666666666667
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "step": 420,
+      "sha": "a4ea5df5d565128118b6ceaaf372233eef23e238",
+      "seconds": 0.0008782,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 423,
+      "sha": "b4345cb4eb692c58d00579543228946ee5ad7510",
+      "seconds": 0.0009097,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 428,
+      "sha": "eb33b8c8096322becac743fb6eb466aebf7af6b9",
+      "seconds": 0.0008934,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 429,
+      "sha": "5f4072423ec6ee0c71d5995bec41e59d044e7737",
+      "seconds": 0.0009022,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.058823529411764705
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        }
+      }
+    },
+    {
+      "step": 430,
+      "sha": "345f18442ceb29f9e365af99fc85bdc5986323d2",
+      "seconds": 0.0008343,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 431,
+      "sha": "0867dce42c1a193bfe7fb5f92f0ccaa622643f48",
+      "seconds": 0.00092,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 432,
+      "sha": "f07fb2b607c1eaa724ca9bfe43e2dc20d97d34de",
+      "seconds": 0.0009569,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 433,
+      "sha": "0bc7356ce1ae11e633426902aba76d525f4523da",
+      "seconds": 0.0008823,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 434,
+      "sha": "9532cba45d2339e90ebf04f178b1e4f2064e7328",
+      "seconds": 0.000862,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 435,
+      "sha": "70f906c51ce49c485f1d355703e9cc3386b1cc2b",
+      "seconds": 0.0009471,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        }
+      }
+    },
+    {
+      "step": 437,
+      "sha": "adedb2a64ea7703369bc89021710b439ee79f8dc",
+      "seconds": 0.000905,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07142857142857142
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "step": 438,
+      "sha": "4cf8b78c6c674048a393acf0280f08761a5cb2a5",
+      "seconds": 0.0009358,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 444,
+      "sha": "57e926c7916ef5fd7d4abac965273ea185e497d2",
+      "seconds": 0.0008646,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "step": 446,
+      "sha": "31fd9c87912a7020a00d83d2135559433173708c",
+      "seconds": 0.0008299,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        }
+      }
+    },
+    {
+      "step": 451,
+      "sha": "935ee742b49cfcda876eaf366d53bf150bcafd44",
+      "seconds": 0.0008795,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 453,
+      "sha": "4bcd4be6b7d69521115ef695a379361732bcaea6",
+      "seconds": 0.0008476,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 466,
+      "sha": "3237fff4b86227a84913d3885b600738bb9479a0",
+      "seconds": 0.0008297,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "step": 470,
+      "sha": "6a12b191f7058a179237b4b3dfc146e559777d9b",
+      "seconds": 0.0009037,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "step": 471,
+      "sha": "0e0e8ddcdc2bd572cdecd371bc0f309ac62ee9c4",
+      "seconds": 0.0009165,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 472,
+      "sha": "1d8b53f782570b56296d7682cbbf104b6737e805",
+      "seconds": 0.0009583,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.125,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.125,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 473,
+      "sha": "90967ccb9ab1f757c2637a68ea2e16b8da2605f4",
+      "seconds": 0.000859,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "step": 474,
+      "sha": "65271c105f7c247ecffc9a7121815276e092bd10",
+      "seconds": 0.0008431,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 476,
+      "sha": "faef9a0fcef307f1a1c380a477b392fa4371d83d",
+      "seconds": 0.0008303,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 481,
+      "sha": "438edcdf01c392619449a6bdbb18f6cf72ef7bb9",
+      "seconds": 0.0008645,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 490,
+      "sha": "9a12f34bbee68a14301bc234f50c4a9fea9003fd",
+      "seconds": 0.0008367,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 493,
+      "sha": "d61198941adcb191ddb591f08d7d912e40bde8bc",
+      "seconds": 0.0008091,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 496,
+      "sha": "399aa8531c60faee26333bcdae5a70b01bae2d54",
+      "seconds": 0.0009287,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 497,
+      "sha": "12a1c4940d3fe2fc68a7ca68df48c3f04941c53c",
+      "seconds": 0.0008294,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "step": 500,
+      "sha": "7b5e176d1ab23e183d0403573358299ed6562dce",
+      "seconds": 0.0008155,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "step": 501,
+      "sha": "4df377cfbfc1d15e962a61c18920b22aebc9aa41",
+      "seconds": 0.0008313,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.14285714285714285,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.21428571428571427,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.21428571428571427,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.14285714285714285,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.14285714285714285,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.21428571428571427,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 504,
+      "sha": "6b422a05f37641ca0b84422f2436e9d4bd144376",
+      "seconds": 0.0008278,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 507,
+      "sha": "6ab71ed7cf92a2dea7c18ddc9c2b4f3e685ea1fb",
+      "seconds": 0.0008905,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 509,
+      "sha": "aee16df63bbd7f6a7479fcd01b509f5ebaca3a0d",
+      "seconds": 0.0008475,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "step": 513,
+      "sha": "ccf125bf30102beedafb3ecef72376bfb6c90a4d",
+      "seconds": 0.0008144,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "step": 517,
+      "sha": "4f42c642036e6fdd915dd492b263c3b887cdb2d9",
+      "seconds": 0.0008402,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "step": 519,
+      "sha": "d64ecfb244d38b5f31d6dd8f6a9f55731038c093",
+      "seconds": 0.0009444,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "step": 525,
+      "sha": "d718ecf6d3dfc4656d262154c59672437c1ea075",
+      "seconds": 0.000898,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 529,
+      "sha": "a8956feba1e40105e7bc78fa62ce36c58d1c91e1",
+      "seconds": 0.0008562,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 532,
+      "sha": "4e6384da325f5c328526b998d199c6f957f90ea8",
+      "seconds": 0.0009318,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 541,
+      "sha": "dffe3034825edc4f84aded013fc9c6590e545ed5",
+      "seconds": 0.0008816,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 545,
+      "sha": "e8b91cd38aadafdf733558bbcea4810fa65bb849",
+      "seconds": 0.000829,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.42857142857142855,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.42857142857142855,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.42857142857142855,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.42857142857142855,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.42857142857142855,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.42857142857142855,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 546,
+      "sha": "99ce7ed0e40686ec2583f90bd1cca37a207b4ea7",
+      "seconds": 0.0008704,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 548,
+      "sha": "6f2014d353d514e404c1f40e8f0a24e2bf62b941",
+      "seconds": 0.0009279,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 549,
+      "sha": "ce08bc704e24c01582052f5c544fae181d08386f",
+      "seconds": 0.0008882,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 550,
+      "sha": "7522c4bcdb10449dc919e0ffbdebb92fe66822b5",
+      "seconds": 0.0008738,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "step": 551,
+      "sha": "a20bcff8dc4e263312cfd74c11e432bfe8c194c1",
+      "seconds": 0.0008737,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 553,
+      "sha": "10bdf61a0f751f3cb000f8f8ac5ac5b4bb535677",
+      "seconds": 0.0009898,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 554,
+      "sha": "7b21d43d4c763b874bc86d4c2d69a48ee492dc22",
+      "seconds": 0.0008941,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 555,
+      "sha": "2eab96a32a92ceb4b6947102626f896816a0291d",
+      "seconds": 0.0008742,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "step": 556,
+      "sha": "22c48a738b5fb5b5cf09fb77270139f116069748",
+      "seconds": 0.0009097,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        }
+      }
+    },
+    {
+      "step": 562,
+      "sha": "ea08f155d8d37d515559534bbe0f80ef5185466c",
+      "seconds": 0.0009053,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.06666666666666667
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "step": 563,
+      "sha": "f2674c5bb4f7a79f836069859a346b81771eeee5",
+      "seconds": 0.0009721,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        }
+      }
+    },
+    {
+      "step": 567,
+      "sha": "165af0a090e229e94ccd93896efc15b9fe0488da",
+      "seconds": 0.0008423,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 570,
+      "sha": "5ea0ab8ea21b0c11ee6098e6b052463687af602a",
+      "seconds": 0.0009462,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 572,
+      "sha": "315ebc11765ed3b9da8b5271602e89a403376c24",
+      "seconds": 0.0010048,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "step": 576,
+      "sha": "e7851665071cb93b3c70b1e7103f82d1e6d01f5d",
+      "seconds": 0.0008623,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0625
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091
+        }
+      }
+    },
+    {
+      "step": 577,
+      "sha": "941efd4a36ed0f27e13758874f95e3aa1d3ee163",
+      "seconds": 0.0008509,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 578,
+      "sha": "73d6504063bfa00666a92b07a28aaf906c532f09",
+      "seconds": 0.0008592,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        }
+      }
+    },
+    {
+      "step": 583,
+      "sha": "f04c5e696400badaa52b3450ded53e9091c2078a",
+      "seconds": 0.000888,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 589,
+      "sha": "24824ff666e096c4c07d0b75a889088571afe4a6",
+      "seconds": 0.0009629,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.06666666666666667
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        }
+      }
+    },
+    {
+      "step": 592,
+      "sha": "1dfd7cd5555d9e62a2e198a131c366242e724b35",
+      "seconds": 0.0010054,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "step": 595,
+      "sha": "38b4c1e19b50494cfcdc9332899e09b7fed34979",
+      "seconds": 0.0013651,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "step": 596,
+      "sha": "d8259eb11900285af9b80b0fa47f841174c054e3",
+      "seconds": 0.0008331,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.06666666666666667
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333
+        }
+      }
+    }
+  ],
+  "postings_bytes": 18871
+}

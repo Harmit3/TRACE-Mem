@@ -1,0 +1,1653 @@
+{
+  "head": "b55ab2aabb68c0ce94c3903139b062d0c2790152",
+  "coverage": {
+    "eligible": 64,
+    "candidates": 32,
+    "repeat": 1
+  },
+  "rows": [
+    {
+      "sha": "7e7503c0b015f61d9d21d3b5f55990b7fcd683f7",
+      "issue": 11728,
+      "title_sha256": "ec2fafb5f1c2c0fdea0ec3d3076196564dd77e3637db0ae756e564fda4d2b271",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.024390243902439025
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.034482758620689655
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.02857142857142857
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0625
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.03571428571428571
+        }
+      },
+      "benefit_estimate": -0.13876830538972812,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": false,
+      "selected": "src/_pytest/fixtures.py",
+      "default_path": "src/_pytest/fixtures.py",
+      "input": 302,
+      "output": 2,
+      "seconds": 0.6282633999362588
+    },
+    {
+      "sha": "ebc454043668016c556fd171bc6f8db37a9b48b2",
+      "issue": 7166,
+      "title_sha256": "1fe3ac03a8764ae49463dccc1a1fed8ecaa46594c9a196097887f5058a134628",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.02702702702702703
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0625
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.04
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.058823529411764705
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.047619047619047616
+        }
+      },
+      "benefit_estimate": -0.3117953032312197,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": false,
+      "selected": "src/_pytest/python.py",
+      "default_path": "src/_pytest/fixtures.py",
+      "input": 298,
+      "output": 2,
+      "seconds": 0.3283396998886019
+    },
+    {
+      "sha": "feaae2fb35b17ea5da0ba587090a70a74ac947dd",
+      "issue": 12204,
+      "title_sha256": "bbed3d5e4d4f2852aa42899481987f0c51881deecdda8ba2a87ee4b9fd648588",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      },
+      "benefit_estimate": -0.054501284284943996,
+      "spend": false,
+      "base": 0,
+      "second": 1,
+      "reachable": true,
+      "selected": "src/_pytest/fixtures.py",
+      "default_path": "src/_pytest/terminal.py",
+      "input": 310,
+      "output": 2,
+      "seconds": 0.35762810008600354
+    },
+    {
+      "sha": "4c5298c3954efa71436364efaf531d3851a6aeb4",
+      "issue": 11706,
+      "title_sha256": "7e4be06639b13e99c24b134466d593ed4fe5e56f533ecf8e160fc1445389fb42",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      },
+      "benefit_estimate": -0.08441669434032205,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": true,
+      "selected": "src/_pytest/fixtures.py",
+      "default_path": "src/_pytest/junitxml.py",
+      "input": 337,
+      "output": 2,
+      "seconds": 0.5457168999128044
+    },
+    {
+      "sha": "8efbefb2d7968e44ea3e220ab102872c0f96ccff",
+      "issue": 12231,
+      "title_sha256": "757ff69a40cf9ff9bdb48b52377707e1dd596acaca5234d1606a00debde07ea8",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.02702702702702703
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0625
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.06666666666666667
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.034482758620689655
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.06666666666666667
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.043478260869565216
+        }
+      },
+      "benefit_estimate": -0.14251584217171342,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": false,
+      "selected": "src/_pytest/runner.py",
+      "default_path": "src/_pytest/outcomes.py",
+      "input": 325,
+      "output": 2,
+      "seconds": 0.34992419998161495
+    },
+    {
+      "sha": "d4223b9ae22cfab318a30683ec4ed242d5806469",
+      "issue": 12275,
+      "title_sha256": "05f82551e050378eae677b7db4562ba2fd4f7f2ce15f31b11107519d573addaa",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091
+        }
+      },
+      "benefit_estimate": -0.09505285952227933,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": true,
+      "selected": "src/_pytest/runner.py",
+      "default_path": "src/_pytest/terminal.py",
+      "input": 336,
+      "output": 2,
+      "seconds": 0.4008824999909848
+    },
+    {
+      "sha": "704792ecbdd9d6550a10084fc9f0da9bacbeae6f",
+      "issue": 12120,
+      "title_sha256": "de0afe7968a4556064dec5a55fd27de19c2787cfee7e1072410e1d8aca045642",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.043478260869565216
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      },
+      "benefit_estimate": -0.05586982687149397,
+      "spend": false,
+      "base": 1,
+      "second": 1,
+      "reachable": true,
+      "selected": "src/_pytest/python.py",
+      "default_path": "src/_pytest/python.py",
+      "input": 323,
+      "output": 2,
+      "seconds": 0.375541300047189
+    },
+    {
+      "sha": "fa1d5be3e8b0a34106b35eff092adaa67c9de503",
+      "issue": 12308,
+      "title_sha256": "69d03f3982788f93e380f5fd5e91aade1383f464a285724cef12760a8ebd8633",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.038461538461538464
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.058823529411764705
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05555555555555555
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.06666666666666667
+        }
+      },
+      "benefit_estimate": -0.13280599607456506,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": false,
+      "selected": "src/_pytest/python.py",
+      "default_path": "src/_pytest/runner.py",
+      "input": 338,
+      "output": 2,
+      "seconds": 0.4097323000896722
+    },
+    {
+      "sha": "fdf3aa3fc35ee6d336eafef5016f308b5e57bddb",
+      "issue": 12328,
+      "title_sha256": "ec5a67de01ad0b252b17e6975956ef1a700ab544e28b3b744b684c1c67a6f803",
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "benefit_estimate": -0.3924384427957097,
+      "spend": false,
+      "base": 1,
+      "second": 1,
+      "reachable": true,
+      "selected": "src/_pytest/fixtures.py",
+      "default_path": "src/_pytest/fixtures.py",
+      "input": 293,
+      "output": 2,
+      "seconds": 0.3381717000156641
+    },
+    {
+      "sha": "f8dfc1d5f0e576d5af4e84712e90d73b06763c89",
+      "issue": 12367,
+      "title_sha256": "37c527b9493240a3884179e4edefceca179aff84a0b67eb74aec1d83049d1d9c",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        }
+      },
+      "benefit_estimate": -0.0022389860556312202,
+      "spend": false,
+      "base": 1,
+      "second": 1,
+      "reachable": true,
+      "selected": "src/_pytest/unittest.py",
+      "default_path": "src/_pytest/unittest.py",
+      "input": 327,
+      "output": 2,
+      "seconds": 0.37557110004127026
+    },
+    {
+      "sha": "9f121e85a78310e50acde71082dc0df3e5ce895c",
+      "issue": 12383,
+      "title_sha256": "ddd3a94632a429b0b19941dce463e563960423bb59fe55977bf9be9d0ee6c37a",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      },
+      "benefit_estimate": -0.15792879963537348,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": false,
+      "selected": "src/_pytest/python.py",
+      "default_path": "src/_pytest/python.py",
+      "input": 303,
+      "output": 2,
+      "seconds": 0.36704490007832646
+    },
+    {
+      "sha": "177f2ae6c4d60d3ca4a8be8f302f9241254e857e",
+      "issue": 12381,
+      "title_sha256": "177a19f54018dfddf442cbd9a6994dba8302b700052712a86f67227964ced864",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0625
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0625
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        }
+      },
+      "benefit_estimate": -0.13317406796196718,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": false,
+      "selected": "src/_pytest/tmpdir.py",
+      "default_path": "src/_pytest/fixtures.py",
+      "input": 328,
+      "output": 2,
+      "seconds": 0.3624440999701619
+    },
+    {
+      "sha": "d4dbe771f0f32366baf6a594a37bb69caa2b65da",
+      "issue": 12355,
+      "title_sha256": "be606214ca36aca049c7c6fc89dbd5bbb3016ac5049165ed54baa0673ff0fc1d",
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "benefit_estimate": -0.2660155831882369,
+      "spend": false,
+      "base": 1,
+      "second": 1,
+      "reachable": true,
+      "selected": "src/_pytest/fixtures.py",
+      "default_path": "src/_pytest/fixtures.py",
+      "input": 311,
+      "output": 2,
+      "seconds": 0.3595392999704927
+    },
+    {
+      "sha": "f94109937123ff5a9c780a74ed043e9467c4f1f2",
+      "issue": 12430,
+      "title_sha256": "66b2fc3a45b9386b535f3a69eac70a07c804f95db6f8b073c41be5a79baa043b",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07142857142857142
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        }
+      },
+      "benefit_estimate": -0.14669661572565507,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": false,
+      "selected": "src/_pytest/main.py",
+      "default_path": "src/_pytest/fixtures.py",
+      "input": 308,
+      "output": 2,
+      "seconds": 0.36112060002051294
+    },
+    {
+      "sha": "23ca9798f7a119615017c177fc884e2f77c23abc",
+      "issue": 12437,
+      "title_sha256": "89ddb4ab4c2794bde4fb9dd0bb57c0cd7975bbb15ee060a649694298df5e575a",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        }
+      },
+      "benefit_estimate": -0.07433984530099287,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": false,
+      "selected": "src/_pytest/python.py",
+      "default_path": "src/_pytest/python.py",
+      "input": 335,
+      "output": 2,
+      "seconds": 0.5938486999366432
+    },
+    {
+      "sha": "08a39bf9b7121807cd8629a92a6a02c67231ded9",
+      "issue": 11797,
+      "title_sha256": "805639709a6c6081cb5762f03037f91d100250e876fe723a2c31422c81200988",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.038461538461538464
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.06666666666666667
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.06666666666666667
+        }
+      },
+      "benefit_estimate": -0.030434996184002833,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": false,
+      "selected": "src/_pytest/nodes.py",
+      "default_path": "src/_pytest/pathlib.py",
+      "input": 318,
+      "output": 2,
+      "seconds": 0.3567060998175293
+    },
+    {
+      "sha": "0adcc21f4833f4f5177e9d2b9ac377cab851159f",
+      "issue": 12544,
+      "title_sha256": "d58a0ec0f07efeb973d9d460d85c6b03fa50ed87a6ef7b906331b89b82d5ad3b",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0625
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      },
+      "benefit_estimate": 0.021754795018547657,
+      "spend": true,
+      "base": 0,
+      "second": 0,
+      "reachable": true,
+      "selected": "src/_pytest/python_api.py",
+      "default_path": "src/_pytest/python_api.py",
+      "input": 378,
+      "output": 2,
+      "seconds": 0.3957026000134647
+    },
+    {
+      "sha": "e19ad1f7a11ab51d020107dcbbf588db8cee669f",
+      "issue": 12552,
+      "title_sha256": "0fe0c3b088d17acd68edfff6d545631afd9141c3adbebc3deaf346bfd13b54fb",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.034482758620689655
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05263157894736842
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0625
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.03571428571428571
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05555555555555555
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.04
+        }
+      },
+      "benefit_estimate": -0.2633161353906757,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": false,
+      "selected": "src/_pytest/fixtures.py",
+      "default_path": "src/_pytest/fixtures.py",
+      "input": 381,
+      "output": 2,
+      "seconds": 0.4099451000802219
+    },
+    {
+      "sha": "cf5369db0f14df40c6145b0a90a85577782a13c3",
+      "issue": 9876,
+      "title_sha256": "2570a4b98bef7e191b1c18c2b3e1e7eba96841519a849b108905aa3c349b5395",
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0625
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      },
+      "benefit_estimate": -0.13941892914300322,
+      "spend": false,
+      "base": 1,
+      "second": 1,
+      "reachable": true,
+      "selected": "src/_pytest/terminal.py",
+      "default_path": "src/_pytest/terminal.py",
+      "input": 368,
+      "output": 2,
+      "seconds": 0.4014992001466453
+    },
+    {
+      "sha": "6933bef0b0f193a32a3716a72a26e7184542376b",
+      "issue": 12577,
+      "title_sha256": "e063eba3167cdd6154af2bcdb37209b200c2cfd62ca52ce25949f8664ae61628",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.043478260869565216
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.058823529411764705
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05263157894736842
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.043478260869565216
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.045454545454545456
+        }
+      },
+      "benefit_estimate": -0.2168639737652522,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": false,
+      "selected": "src/_pytest/python.py",
+      "default_path": "src/_pytest/python_api.py",
+      "input": 366,
+      "output": 2,
+      "seconds": 0.4015873000025749
+    },
+    {
+      "sha": "d489247505a953885a156e61d4473497cbc167ea",
+      "issue": 6962,
+      "title_sha256": "3da39576c0ba58877762787d54976a1c386fef9e690a4d3bee5b378a35ad7103",
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0625
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "benefit_estimate": -0.34318264097622436,
+      "spend": false,
+      "base": 1,
+      "second": 1,
+      "reachable": true,
+      "selected": "src/_pytest/fixtures.py",
+      "default_path": "src/_pytest/fixtures.py",
+      "input": 345,
+      "output": 2,
+      "seconds": 0.394253300037235
+    },
+    {
+      "sha": "78fe8b61fa716cd9775f1e37b395bab7679734a6",
+      "issue": 12652,
+      "title_sha256": "802c720fdffe9f06610dd062d41ab4bf9a746a891467da9164a6086e81a25a78",
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "benefit_estimate": -0.15045859757337454,
+      "spend": false,
+      "base": 1,
+      "second": 1,
+      "reachable": true,
+      "selected": "src/_pytest/main.py",
+      "default_path": "src/_pytest/main.py",
+      "input": 384,
+      "output": 2,
+      "seconds": 0.41246829996816814
+    },
+    {
+      "sha": "6d59143aa4170a9174d253adc826043eb7545788",
+      "issue": 12663,
+      "title_sha256": "1d39e42e18889b1a5e2284157fa0f57943835b13157708f885dff1ea5856e74f",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.058823529411764705
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05555555555555555
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05555555555555555
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091
+        }
+      },
+      "benefit_estimate": -0.23182300329978944,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": false,
+      "selected": "src/_pytest/main.py",
+      "default_path": "src/_pytest/main.py",
+      "input": 405,
+      "output": 2,
+      "seconds": 0.43466110015287995
+    },
+    {
+      "sha": "bf379f44b6e4f19c6242edd65344f961243a29f4",
+      "issue": 12659,
+      "title_sha256": "641050cf910e78c0119f34886dce9b89dada8cd2ab683245f621164f91ba133e",
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.029411764705882353
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        }
+      },
+      "benefit_estimate": -0.08186015009064003,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": true,
+      "selected": "src/_pytest/runner.py",
+      "default_path": "src/_pytest/runner.py",
+      "input": 502,
+      "output": 2,
+      "seconds": 0.6929528000764549
+    },
+    {
+      "sha": "bc913d194ec009699194b016ca619d5ae7f22c91",
+      "issue": 9422,
+      "title_sha256": "11be33462cc2491ab2914ca6c5af603b3a7cb7d9655effc2c3390f05a751b479",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.14285714285714285,
+          "mrr": 0.3333333333333333
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2857142857142857,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.14285714285714285,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2857142857142857,
+          "mrr": 0.5
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.14285714285714285,
+          "mrr": 0.3333333333333333
+        }
+      },
+      "benefit_estimate": 0.031057965408222588,
+      "spend": true,
+      "base": 0,
+      "second": 0,
+      "reachable": true,
+      "selected": "src/_pytest/terminal.py",
+      "default_path": "src/_pytest/terminal.py",
+      "input": 500,
+      "output": 2,
+      "seconds": 0.5643420999404043
+    },
+    {
+      "sha": "a9910a413a691e1b216e2235a9cbec0921117702",
+      "issue": 12446,
+      "title_sha256": "e058822a104ff1d6f44a9aaf80b5c828f02b5c0996faa1d29972f7f4a45ce55a",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      },
+      "benefit_estimate": -0.04376391264020649,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": true,
+      "selected": "src/_pytest/unittest.py",
+      "default_path": "src/_pytest/unittest.py",
+      "input": 531,
+      "output": 2,
+      "seconds": 0.5357365999370813
+    },
+    {
+      "sha": "3d3ec5724c6f76bc07d0631ec8061f26f9ecac4c",
+      "issue": 12592,
+      "title_sha256": "1ecf2aa4aa71b2dccced7bd4a1ec0682cfc360fadace16cd68567225a050de10",
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      },
+      "benefit_estimate": -0.08471617766351017,
+      "spend": false,
+      "base": 1,
+      "second": 1,
+      "reachable": true,
+      "selected": "src/_pytest/pathlib.py",
+      "default_path": "src/_pytest/pathlib.py",
+      "input": 512,
+      "output": 2,
+      "seconds": 0.5463979002088308
+    },
+    {
+      "sha": "1b474e221d5ced2c8c73924a0087e6e24ab6cd61",
+      "issue": 9353,
+      "title_sha256": "d808b0714db30b2dc51ffc2a5385a7dcaf0403a512974611ff30eb82030dad78",
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.037037037037037035
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        }
+      },
+      "benefit_estimate": 0.12180065501988602,
+      "spend": true,
+      "base": 1,
+      "second": 1,
+      "reachable": true,
+      "selected": "src/_pytest/python_api.py",
+      "default_path": "src/_pytest/python_api.py",
+      "input": 397,
+      "output": 2,
+      "seconds": 0.4245519998949021
+    },
+    {
+      "sha": "179b690a724819d62f1cad6549671a753ed831b6",
+      "issue": 13026,
+      "title_sha256": "d34ac043dd19cc8f7149e5c75b0d943e967f4e66128ed8c056f2b025dd2f12f6",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      },
+      "benefit_estimate": 0.008532379380749355,
+      "spend": true,
+      "base": 0,
+      "second": 0,
+      "reachable": true,
+      "selected": "src/_pytest/hookspec.py",
+      "default_path": "src/_pytest/hookspec.py",
+      "input": 466,
+      "output": 2,
+      "seconds": 0.4776113999541849
+    },
+    {
+      "sha": "f1c6bab42d696b0d2c5158038c5c891b6c7f8e69",
+      "issue": 13083,
+      "title_sha256": "1e02cf21016197a160adae1d0d76e02c8ce67c554fd2e34eaa6bb5ba93e4a90d",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "fusion3": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "benefit_estimate": -0.06611210700909678,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": true,
+      "selected": "src/_pytest/python.py",
+      "default_path": "src/_pytest/runner.py",
+      "input": 496,
+      "output": 2,
+      "seconds": 0.551711100153625
+    },
+    {
+      "sha": "3419674225a3a7b7d6f93650d75f6de52fe637d5",
+      "issue": 12888,
+      "title_sha256": "f13216879dc62dd447d049c3be4b66950f274a1f4a366f6935acb7741a794042",
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.038461538461538464
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0625
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05263157894736842
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.045454545454545456
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.047619047619047616
+        },
+        "fusion3": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.047619047619047616
+        }
+      },
+      "benefit_estimate": -0.08137597742571281,
+      "spend": false,
+      "base": 0,
+      "second": 0,
+      "reachable": false,
+      "selected": "src/_pytest/main.py",
+      "default_path": "src/_pytest/main.py",
+      "input": 439,
+      "output": 2,
+      "seconds": 0.4970154999755323
+    }
+  ]
+}

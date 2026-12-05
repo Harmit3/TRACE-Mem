@@ -1,0 +1,5225 @@
+{
+  "commits": [
+    "c7ef4bab075479830a349f9ee2020b7a953c27ff",
+    "55682f6f5348f5220a557f89c3a796321a52aebf",
+    "2dbc14ea43a522210d98136e39b2552f4e0e5c75",
+    "72f1f3e20834d05832cdfc361ca401d586c371f8",
+    "7a10fe1fbcba466714cfaadcc6c51cdcb656568e",
+    "5d1df0e042b2f8b0dee8f6dd9ce74edce331a950",
+    "1b14bbe8670755719d2c4290e0206db6b086b23d",
+    "60ef759d0eb480d843c69bae2ce1c38279686e41",
+    "b8f5744820a1359291f11ae8bf8ad85313da000c",
+    "c9633645dd5f568e9ab6a1cf39df9a77b0c83ca2",
+    "3480d2c0d7259a73bca9358d30ebbe9d3fffd395",
+    "570db30db88ec079adae7afdcb5593b521ac08b2",
+    "c67daae57d15508784a700faf95bb9579ce94bad",
+    "763f3eb7a0c3c493ff11bb80df6811cc8ecbc256",
+    "54935507d3bafa63df24db566c268d11789c403b",
+    "d97c93fa8628dad5527478e644fcc219f3c3242a",
+    "7eb990fab5783b32c7028b0aa8a752e6862d0997",
+    "a87829d2c9707fb67d9a33a9f522a5d6c2b11967",
+    "61494320c58f1f24612183e281d5cc11ac12d44e",
+    "ef93b49174540e72c16ad194c39947974f3d5c29",
+    "18b0945b890f1bf2bd99caeebf6923d6aade2f6e",
+    "a43b9477c20fe38c9cb6234858a145c2d3f63a17",
+    "9db53b98915ac4bf540e3e5cf99c7b500f6a90c3",
+    "288a00a5b17693f3f056c050bc4052d861273618",
+    "4cc1b9e938a42bfd97c46f4ff193f48e770f6160",
+    "ba465d9513c5df4d1bd60a8ebd281d03b0c6bd1c",
+    "3f664988e6ca2a04532695068f6be1c8e32f2402",
+    "df1a8f57c3e6467ae277ba487c962239745f392e",
+    "9c456ec2679418442b71b2c1a5e4e62f0b41cbda",
+    "3cb997329c8a30b41a23022b877583a26f39ce72",
+    "1ea6a75059979af2aff6223a03552dfa1a6862f5",
+    "0bfac43549992aa2fda47a00a54e0cc0312b9f18",
+    "19d52734b19e21c08e025c2792e4defe5b5b9370",
+    "da4a50807a0eba898fb359a422ab38f67f54d56e",
+    "b1b4449cda6767f022372890998d6b0eb895d041",
+    "fdceb39d344603fc73a4d9761766b5701f69236d",
+    "789ba880b1bf234d0ee0927b2ce8e715420170d8",
+    "3bf974cc5274fd73a928daaaff708f10ac01ab16",
+    "961a441af08dd24ff539e4640b6e6261a4006d22",
+    "21d512597ac2db5a3f713895e3fda797c24d5c66",
+    "d2818ec89873ac8ff3e158b1e0829bcc25e5a543",
+    "43cb9864680283af37416d3b6ac186fab9bd73ff",
+    "467fb8dfa466b2bf7daa678f6829fb01ec8fe840",
+    "cb29f88dfa01808d121d658e5368335364fc464b",
+    "1782e21d7b6dc50db522e329dcaf61b9c3a30af1",
+    "bd597172d7d6c7bd6d0a89ea89c0fd234452b290",
+    "b4d2d3202d5b81746bc93cb7a2044c5773a21afc",
+    "bc53a964691844d33675beb60d1d9921312258ef",
+    "7cc7434b18928ae9128c4ee2fedeed4c44e75002",
+    "a00e01845100ce2b3d5288a2b655aad260346361",
+    "c70d4636831e391016895587f7ed10e96f49773e",
+    "fb0a7a7b369c50d1c7c100316370edef6db2b8d5",
+    "1dee2552f3555b4299f00d03b4bd971f1ce89555",
+    "16da1e9a25dc652c5cda28fbf86f218a04257448",
+    "341e4711ca19c36ca06b985490840ddcd34b1979",
+    "895bb96e779d5c8683c9d116713317c80f40762c",
+    "ea213fc5051d88254c67557c182590012004f655",
+    "a49c20772d0882113d558592094c687da0e8223a",
+    "692cb32d7af42123af2dfe0035dc328585dccffb",
+    "bf307371b3b5eda1b3170b58e6f89df3913336c4",
+    "39e46e09cb0d61394da6ec26c05541ac9a50ed00",
+    "0650d3659fbce0c880a8c300104bd4c74daef8bd",
+    "4861896150037fd29a2791ddeb3d4a44c3f7b6ed",
+    "f27a8dfee2d89c0d9787ed0deaf2d0ea50fadc8e",
+    "c9146862440fb6a58c7efc8d9a483f2359feabad",
+    "befb77bfe4b814687d9bd8e15c59ae64f579967c",
+    "d37ff750f4ba4aa5af6104f5fcaa5d81dcc227d6",
+    "b10c52a9192ec0686e09da145b0dc81ae8118549",
+    "da0ebcb54330fd9fecaa325577f4bb9f68a2106a",
+    "28b85640e8058bdf859e84d3be87aebe1d440fde",
+    "becfca5f66f9e0e97f9895c60deef9f143a7b2f4",
+    "537cd3c4af1c4334ce1edf633ad25c1293ed6ac5",
+    "cd90e833779f2d566734cd8191f84ae45157b525",
+    "6e7d6d6a18342c8345b8c08c151ef9896be3e641",
+    "373a3aef2373192f89768f83b87293c9e11b4a1f",
+    "03e0133a39606dd6b5c1065d5bb23c84c25c4fbb",
+    "dbc785f86aa5b73aa14aca911379addff77823e3",
+    "7463db5c2ce1cf7697f6aeded5798da35fcb4968",
+    "0e088e1d57d1168b09f1c23e674f93c1464fa505",
+    "56314dbdc6075307d2104b2ae640186acb81a8ef",
+    "a0e0328e142f63a6e98e69ae20220a51142251d3",
+    "c2ad12138e24df63ed08d60b4304727e9b752db0",
+    "fb3e9d2edb95c3ac5e77071e7efeb3f42c53a37e",
+    "011fd621967b740080965946ee4938bb6c31fe25",
+    "8df9a6b2847b23de5c65dcb16f715a7691c60743",
+    "b1b8c48345d8accc4dea262b8a41ac5ac1de3af2",
+    "123dd717439d8620d8d6be5574d2c9f007952326",
+    "cf8df8af644908183a52c8371006428d618dd632",
+    "084da90d9bd55c082dec70376f718ee6a7f622fc",
+    "b0c7523494a9f2f7a7be43ee8a8b22157a33b696",
+    "31d19ba9c3e04d518888f68d8ebe3add6e5abc4b",
+    "be28b6c6f9d001f230614b5f9be2c50b30c6cb3a",
+    "df0f81d2401eaaf6634969e82d8b0e32b84f8dce",
+    "752c5e4b6623d97369076b6c03015af1041ea931",
+    "3e17a3d22c6463f0948f52b0bc85b8800f6801a5",
+    "2c622eed402c64e1645db3904c2410f6c05fbf19",
+    "111a4c27234d324503e57fc83964ad59ad9bb567",
+    "8bcd79a1ff9493814b5a09964fbbdd1e70916956",
+    "035bbfaee74242459ab075e5646e5f4a5574c4a9",
+    "7b22cdac4777adc50b922e5fbb0926efeb5245c8",
+    "b93f6ec28c7d725750834a01c57ed6246ad16013",
+    "6e410dc879fa0b5e6e4343d5969ccdc0ed5feec6",
+    "38a2712d596a5df9288c1817748b71197d8c7c57",
+    "770d2591766c15b7844a1bbaf9bb34d0a2701191",
+    "065653e7996a82e219cf2d0ce90fec7b0574ba36",
+    "a589835a5b656eec4bace076ac7e947662c1cc68",
+    "b4d25f807e8a98f87bc60b76839e83302a5d9f3d",
+    "7818f30f6e9e03755f8333c03c3c7dc46b9283a9",
+    "a936b99212c69a36a2cc2828252b2c4280c0c88c",
+    "930ad81d744ce70b344b6d0551befe5f1149a908",
+    "b602e0525974739f1cdfc4dcb9ef6ba7f3a57e34",
+    "9848366c69916e5767c68ebd059ef0c172ddb7b5",
+    "2e856a5281a29eb4293059b37427643c3d52a19a",
+    "0d95fb0d234d2bfe0a29f673399b72b4b42e1fb2",
+    "7d1996456583a0e1550afd4826fac1aec70c895b",
+    "b9a72b4b234b4a8090c7ef085375658ee12aaffe",
+    "3ce663c9e532ca46e516b38f69c0fee5c1fa8bd4",
+    "20a2bd8a13ea681283b8948f18ec73950ee68786",
+    "76bfd8782e12e9d7c782f38724164b72cfacd0f8",
+    "6cf69b7287ec4a63a5154093a995ca7adef81a8c",
+    "71938765f97d28555af547ff1e19df645714d83c",
+    "c16ff82166736748407c2fb00d4de34abc1a10ee",
+    "f4d6ed8e886ddfe97c9ac9dc272c676b17658663",
+    "260f50df43efc2615c6631e81393617208cc82c5",
+    "c6042bf2607c5be22b1efef2e42a94ffd281434c",
+    "a2d440faf5490b9046ac730d353c39222dd7910b",
+    "e6eac0af4a4d7a21946c186ff9ec6475206c9813",
+    "0b1e32b0d6d44590f0dae2e28b99bd7ccb6579f7",
+    "91e5bc36924a3cfbcadcf68d9cb37db37981de72",
+    "f537a208591088499b388b06b2aca4efd5445119",
+    "49fe8fb9459a13aeec0d24a5997167f84c88d26f",
+    "d64eddae7d59cebd24b5100d72147fcf2e7cd1dc",
+    "93b1699cde5fbafe8a237f8f0d21c8f687b78f2f",
+    "a43832228f19d041050940e513652e4e28461ab9",
+    "716a5be90f56ce6cd506bb53d5739d09374b1636",
+    "7d11997002f1087ee7492b457a79a0e39901721e",
+    "ffcce4f0dd1adbc364b78ec5c99acde8ef3ed8df",
+    "9c5769e2c372e506c6efa16d4da0f08150ea1a34",
+    "11abf2bff0f48b7f7b04b38b6a70fb102ef17662",
+    "6944450c5331f2d652d342650b6d9b3b52404baa",
+    "6c454c88b76f7a0be396dba72513bd316cd141e6",
+    "ff06fa2f7b963f185098cd46a789a7e4a51d18b2",
+    "cd35e790c1e41485c18d3e8b5d0891c0280cc96f",
+    "22697863f0a252082226068290eff3d57f79a3ec",
+    "2f398306c742f04883afb5101035c11c3132ad26",
+    "0e630d01452347e5c6f77a4cfb16d4fbde53712d",
+    "f800a6f69e668f5bca874c2ad065d6b12bc450b4",
+    "8b971f73743aa3bec1f09414377d3d01369de1bd",
+    "289913bb608994558ac9132a9f2eefb6bc2c8b7d",
+    "c6ef735953c7263e0e1737a1a165f879030998e5",
+    "4a5ef3cd645e2ddd66d8b18e3967fe897173bc3a",
+    "466d0add86f48502db9c02c32e30287d39ab866b",
+    "8f36eab80a6175cad73450d43b7dc5815656a1b6",
+    "7239794a610f3ccae3aaf8bfe273ac70cc58ff07",
+    "f0c4e4f0d22691c5bb35e1b3bf180d2c4e08f2e1",
+    "8ae9f16f0d109503ef5e49a07462ccf02cb60199",
+    "567929f6179c0e9a0b0fbf1237d6e1264f04fa1c",
+    "1e054e0c8713ed83716a2037bdb17125bb734b33",
+    "c3eac6b887ecc2012b28356c229c443a50523f7f",
+    "19fdc8509a1b946c088512e0e5e388a8d012f0ce",
+    "97de2c97275f52adc5c6ef8bb8aa993ce997fe7e",
+    "bce4ea4ba54e15959cb412d6793634e0c9b24491",
+    "7cc7d4037282819f0c2728d2bcb4c815f73c951d",
+    "951babf84c3ae45a36f524eab9d8399136c8e245",
+    "499140db5b3090dd1d69c3f4ced7976d942c9c43",
+    "334c5c08415a4cf975d0bcd5e9e3448b8a650a53",
+    "da7bf34eb286b3371215b0ae35e0ed1e3781619a",
+    "593db27429920df714590d992924da8e4ceca655",
+    "fef921a4d0c807673d7800af4dd4ca604f6489e4",
+    "7b9a72f89e0725ee654b28ae4740c9a867d63ee2",
+    "11e31fd3a273a86047d160a136f4ef0cae913c1a",
+    "80360e348e8bdf6918818fe169da1fd8d928f602",
+    "2d6c439f10d7d9f120978654b13abf38c5e14b33",
+    "15437749aa27c0b0c8f0c6a3511af2f5b802b6b7",
+    "f634bd0176e705b1e8f47b590d08c51882068161",
+    "76f376cc3776ff3156eb8f9973dc8c53a1c26beb",
+    "9cfa961deed93af69ab43b679f0a0308fd518ecc",
+    "db06b61fd0399c63bbdb26d8d47b84b29aa94ecf",
+    "3bd7182b974cc3c90b5e9568168a0b8ef597a55e",
+    "6bdbea0d00008cc6957667c60c504e1bc298c754",
+    "77ca5206bc420cb9660b312c7b1b960e5a8cdae1",
+    "3ecc05de7190b80ab0dcb9b0acf6168e2c83e066",
+    "4aa8d79e275a5f9c7ece5018a85548d9706da84e",
+    "e8de91d9955ca5a96cf130f24c113ba904b1e9e9",
+    "dfb842d95a7c146d8fe8140c8100065410d95c4d",
+    "090ff260d0e935ca30ba8762268df2436a361e37",
+    "cb008b7d5e0d0182d0bc751b99806b696db9ea1a",
+    "7c6ec44ef80460a5516b3771300eb773cdf7d312",
+    "f3e55b6e2351d506470ccb9ed719eedb34b4c5b4",
+    "fb1ca91ab00a2ce12da84addc459e1983aac2fcf",
+    "637ea206c348100582beda3c76a8c51e9d7437ab",
+    "35f73b8c2c314e56968de8bc483da9a84ac5c53e",
+    "228ca13778af1c2b1fe20191804dfacb09b8586a",
+    "80c32a5bc00c2a1732d03a8d6530ee6f97dd2c82",
+    "b563e1cc517c7ca353e0ac8609c5c54b657d6f44",
+    "7772571c545d913cc117083d9e83f07f15ba1086",
+    "5189067f48ed9a4c95aeff86b877fefdb33b7c35",
+    "28d44c65bc81f2733e811331b8f4782be692cb83",
+    "b09c57902fa5123d483c347e1bdec6cbba115ca2",
+    "5b713bfaa868b98b3720d56ee6221a9d243a30fb",
+    "5eaa4c5cba417fb4b65e5b9f5810e6043a312594",
+    "28154558840b43864acc688ed9248db1c4007a12",
+    "6271cee2e8b2cf9a392377271bc9ed8345ce77c8",
+    "82ca854f587af919789a9baae9a732fe0ce0052c",
+    "6c1eabae3bc08fba81f8b18f8a9111a93f2b0107",
+    "2dafcfd70fe882816a9f6e40947b5088635ba34f",
+    "4e0dd2bf848bd7fc8ac4311d19e5fb81f5b84f7f",
+    "66172ef2673bc7a7d718b36150a1e0b88b2959b1",
+    "77cb2574cb98e0afb9bf294b086425501cc051ce",
+    "97fde8bf50058c19a77d4de46b9c54b1731b1750",
+    "d75ea3345b5fe7b4a162f46e98a6170aef77bf28",
+    "2a35358d654b25e8042c6a85f46946c06444239a",
+    "563b1a7116a6806e699d31d327dd9bca93c40cb3",
+    "990ca8e664a0610fe0583f3aa8924fd49f928a74",
+    "d15f740c4c09f9dcc3f930aa90c92d0654699e6b",
+    "01fc51114abda48a2c8bb5d0fc12b867cf83020f",
+    "ca75bab76829009cc9b0bcfa015f6987840598b6",
+    "0ad4e7985a919041ec590a4d672afb44f05dd162",
+    "4ae204e835d2d45875704c6796ec4f4aecb4b909",
+    "0d438126a047bb52fd91c8a6843dbc54f4da6d35",
+    "10103e3835a381185f786745c0281237f0b238ae",
+    "257153925b67fcd16d98367438d951ecbaf02240",
+    "7147f41d0fd6676a8c0410875f43250dc8e54dc8",
+    "a141a2a1e646434c1d88d45003a1edd2e49d8b41",
+    "fcbaee661309502e70ab617fe867419d3c921e17",
+    "a4bd11c2f9c18daa9c27508cc05073991e39ec9e",
+    "1658d7230ddc85c094895688984488f51c5c6e1e",
+    "5e6d00d2fb3aad5b8263006cba756fd35d7664e8",
+    "4f717ced1e3388d8db6992787ccd777b82c162ec",
+    "34f82023035845a1054d95b2e39f16b9e66c1673",
+    "3984f9efce5a0d15f058e1abe1ea808c6abd243a",
+    "f982de9aedac8f29ccd0c6b0a3414c4f4efae72a",
+    "c4422a984edeb8e26387c9b9bda025fb91847ca9",
+    "47ecf34af4f4b761eb66a15b1d07e5fc4c319992",
+    "6c8301e0ceeee124dc4ae3a51591c5810dc39840",
+    "bc3dd4796f6db8a0fe6ee03872ecebbc0d06a576",
+    "d15d0cdf4f59ea0a0bf6f8a82449e042bc5f9732",
+    "861e04788aae85b54320e5124eb99ccf97049898",
+    "a11a5da0a8459f4098ec884b7cc52534336856db",
+    "25ee3666c9c767af7184ab2b854de1cf39bfac9c",
+    "b631e5a5794369f03d57719a446a65e423366f36",
+    "c067af761a70a6cbb91fa49083a41511207297da",
+    "7332f00ed4c27d8da041788ca6a7aa405f062c76",
+    "8efb348e2bc820aeba60d4cce6939708c6b2b11c",
+    "4aabded1badf94b1de8bb939f11cbebcdd94a22e",
+    "801a29f1a85db0845d1277d8e031800b003eff61",
+    "297150c7566a38fb672828a36b681792513d99b0",
+    "a4763ef93734ccfea497ea10bf0870d588132432",
+    "acc91bc4f47e38f43277fcdfd8ca855734c4fbbc",
+    "5eb46cba463ff3e3894b58f6649c5a13f02a70b1",
+    "89c0093d66964a8b24b1d9074e5982c2a0c84762",
+    "ea7593ac8d644daaf52279cbc574d7e4892f366e",
+    "6b14c63e7ee96c741279622d50f1636a06830505",
+    "82ec44e46d558df6feca900a00a8fea7c05a9ec1",
+    "f0cc87d491e98b8770af0f3be13fba4b688298b3",
+    "9d8ad23f8d9f80464c6566db449611c9e9d7571a",
+    "38bedbf4c4fe46108b0ccbe81ac97c017d81c3c0",
+    "72e7844330c532b4adeb4c6493ca987219424b6a",
+    "ebcc7cbe579504cd33c6fd7ba97ccb3b5025afbd",
+    "6fe4a8d6c3c8e8ad65d79fe1dc7cc732dba0b0ae",
+    "829f3831554f42972200cdff79213ae781833021",
+    "8f9f701f4acb83b5c248a34a1825ee1f1e2b9293",
+    "0b24299f623327c99f293cb0979d548c7978f629",
+    "da4402123559fa340b1f36eee936597ef7750212",
+    "58a25939f0c4594dd5c487eec8906a79539e2810",
+    "e776d405667e080b8b7ed98178af67a8605c795a",
+    "ca1d0170cdb23f6338d8b73d750760236f345657",
+    "ca1cefb9462ab26f96e937677adf1acf43ce377a",
+    "32774891f02e5a74cbb8d159908e71b8d159467e",
+    "dd6d1ce3756fe0b35f063ab443586a8afa4ba0f0",
+    "2fc486c880eda9fdb746ed8baa49416acab9ea6d",
+    "2c2ebaa5de698948d9e60f8ff519b0edf4bdfc78",
+    "082784793f114a2a1d9846990b14c8aeade6f2a7",
+    "6d2e6d04a49b6696d07b9957f97213cfda5b2ded",
+    "cbb970ceeb0fcdd782f857bc784becbc0614aa28",
+    "af54caa2b1dc48b37bb32f598630d771d3ec4fc1",
+    "fbe33bac440d0edef50fc980fb638d2dbbf96b5e",
+    "506e4eb9a5a774851aa667693dd9c86ff029b10a",
+    "a28048f987ac7d20bb9ee86fde61a969247f0290",
+    "7520f9e9b0737d8b14aa50244c7dad330cbfcd0f",
+    "7dd9b12b0d22e5a8a8674488684fd2bb799f2945",
+    "b28bc4c6439d7b01c011e72c09d80574fe75b85b",
+    "4f17161652d67f88deedd6b193dd320f69021539",
+    "90a6c78ae574de35d3783e0d575b688a12f09a3d",
+    "b8a33bf050ce41a398538d03dab6c8450ae76f28",
+    "b41940747860a13e1d12b54d2d55b0cec57f0ce3",
+    "719690a5792aceab7801d26b1805fcbe4cc5f802",
+    "76544cc23e63255e02d9de95867344c0e3f4b6cd",
+    "b905ebc4becd7fd1a74c4c5d698c03d80d6bdc8d",
+    "ea3bb6f1bf5db675f2dec0350f57e704da6ea00b",
+    "890e984174ffd16ac5510ec7fe21263f5ca7c65f",
+    "98e471fb871f211dd40b1bea80942acb7bb9f176",
+    "80086c4b393f2e5532c9ad35b79fee653aa47730",
+    "0805f60cfc7a48b9a951733a81639e7fda430152",
+    "1b1578dbbc706538914221352edc84d532cdd3a4",
+    "c76fea1696c0ffe7edff8a36cadd4686cda8cbfb",
+    "1cd7593676e9c6f90116f7de51cd551b5bf4c313",
+    "40e7756dba0431d8c3953d40511ba41b3c271f3a",
+    "baa91a704d29efb41e8476471d9f97ff075d7b65",
+    "323caf5fd823b6e5370179b2e4b261b9c5fae958",
+    "6f705ddc21ede17c3427a8f624537a8ce5586701",
+    "81bddecfd32fda82fc8421cd316e55a2db8575d1",
+    "69a25da0c0a8a78564f0fef700e1d6e5b21c1e8a",
+    "3018f577cc1d5e7682fd091845df999b86007a6c",
+    "af584b212c25f8479dcedf116f5895ee92c71f2c",
+    "1472e3d697215039f499cb0b51d8bea6a9aa3144",
+    "4c7399eaeb77fae762a96e6aaa714ac591d6661a",
+    "1cb86096124299579156f2c983efe05585f1a01b",
+    "a6fea31dbbb0a753aa47a06fc870d6ef91a3e3da",
+    "cf06e096f90034020b88eefd3a7c531a2614d135",
+    "ab80d1df893b59f25b4eb18e9351207966cc217e",
+    "c78265ad51b426ef6c2a9ae39d92c172d30ade82",
+    "bf3a945b3a220589c67d55dcb73cc1c9a9a175b3",
+    "08583da150d9df25f1566c7390ebf7fa4a2a9395",
+    "9330dbad806a1a76e0c514333cf32fce58e72e86",
+    "d334d8220a96e6488deded07a7a41ad80dfa3dc5",
+    "c0f9c06aa123e75466829bd41985a44a70b6c625",
+    "c4542263a96dd067ed1ded12a83553da05bb61dd",
+    "9907a265a5e2b55c7b66ef5a64ecffcc0ae0ae6b",
+    "b625b9f39082f366dd85ad13024e43c8f5e78b87",
+    "68b3d4f5b4b752e22e1d7e7ee0c6c02fe8ae1bd5",
+    "972becff259e4ffcd220a6cad5096f36a89fdd6d",
+    "3f7319081113a0bdfa8fa0b8c4ff018a8f5e5278",
+    "269a4ae575f7dbfba7cd3f4ea340e9c85ebc9694",
+    "6c7624491911f0b18f869e5d0a989506e7b416f8",
+    "e3594e7f8a76dd15109d29570a6f263e56e412f2",
+    "0dc6d74df5c984ff923f5d17e97bf94a21b3a3cd",
+    "30e7f76a383b7ddba23f564f96871261d6f8800e",
+    "82a83fda1fafd4a43c67755140555bfd5afbd592",
+    "cef43dec86d22413d13573f6c58a45565dbe2861",
+    "21e35874e7d6e829a8093fc720ec4cf51020b79e",
+    "56e79c9675101a46d0865a4f83be780801c4aaa7",
+    "fd4b3d882ff4514df96f55c9d3586cbc55f4cac8",
+    "ffeddbaf0c8226201136593d29324c951f2b2fa3",
+    "ea75c268365d3d965bae3ee1f5345c43d5a9a8c9",
+    "e75705dec2abfef43eb55e98520105d9c531b0a9",
+    "0996e210d37191c88a7fe8ce14ca5e5cfa86039d",
+    "fc4ebb86c8e5fe8e7bdb3d1516f286f16865f538",
+    "0f645cc8204c76cd1d1344ee64ca646e01efc0b9",
+    "1059c205638a12b04f45314d1bb7585cb70b3457",
+    "482e6e6ae7e4da1712c16baf28c2cb239ee35b8a",
+    "5215fc1030ed911c0c67b18e2fcad95fc173dd0e",
+    "ac655f8ac8a13cd45ce96bdc296bd857654088f0",
+    "f51584cf506bec6624435b408ce3cf2f7a10baf6",
+    "9da166957f5848b641231d485467f6140bca2bc0",
+    "b700cf61962d669d9610226e3f08a0dfd423e51f",
+    "27d12bd7fbe61fcfa6d572902b01b33f6c8e0983",
+    "93551dd44ced28fae4bd404cf24ec89b589e6568",
+    "8a04bb0f3e9dff149e966c74902e3bc8801e7a72",
+    "e4301614347d20b90d7fad943a52e9f19bee6be9",
+    "29df8795dc146ddea328e458068185d3314820e5",
+    "af0af571cbbd921d3974a0ff9cf58a4b26bb852b",
+    "8e98529f56b9dd5ae8ef826b73917cc086be56ad",
+    "63702ff6c36b5886cb3a92275afbee567ae78b5b",
+    "cbaa2033cdd2f325b266ccb6a4b04a272144d8c8",
+    "d09ef712972df060080a43cade589405f777369d",
+    "8b48450d5d63c747600e069d4c3e2274f41c8360",
+    "2e9907ae76a6dad31de9c65dd21f3b7787c2ed95",
+    "bb7245e90635f9acbb75df91873431e94756a0e8",
+    "70358c57b20454c262bceaa901ab273b2487d7f3",
+    "ff72d7d50cae327786b73415f0f4dc348996215c",
+    "ce152bd7215038f762ee918e6e181a5309ad57c9",
+    "ddcabdd4f22f438c0c963150b930d0d09b04dea7",
+    "1bb6db39a6cda9023b9d94c73c886a8f3ef728b6",
+    "a6f7ace3aaf91f2c3db5fb26a20e7eaf50755fae",
+    "68e65ee2bf3e057a99d1192cc256cc2cb2a12203",
+    "5d759e0ab383136f9869cdb5e14f00c78b38a9c9",
+    "c3687bf1d2d5c175ee50dc083fce5b19de152de0",
+    "cd5d1888e2009bc4ea17ab1869a36475f1678970",
+    "8acb40d6faeda86b80d4658acaa22c989f843010",
+    "317d699e46f34017d56248480089aa047352dd4d",
+    "7013656192cad1a23e73dbfdff1df9d53e8214ee",
+    "53237639bff402793674b7349dc0cdeacd69f684",
+    "0cf6a1a8ef6e0118fe2ba3cd764640f121bcdd0d",
+    "74d1b081f6e666413ee81d68b26d48a793e0a060",
+    "c1a42a1c545c138266be61c7b0fda02b9a423fe0",
+    "d11059393ddeb8f8f399b3c6fd4ce71f4fdb534b",
+    "e8e4b32f5034b8e6df9f4d5ba7ed952da9394a76",
+    "655918a61e22cade722dacb9bf798e86b13093af",
+    "0a81393fdf41edb0ab9d2f527eccdc8ce38d7d42",
+    "65eceb08e392e74dcc761be2090e951274ccbe36",
+    "0c85d80b07742b9f9ed4d583d694c37fce1d1292",
+    "2996d3c11972ad1d71339481f2119495185e7d8d",
+    "d5932d674d804cf67b20e4f1c3546abf5aa65494",
+    "4b4e2bdab832c1e970b9acc1cd2ead101d6e0308",
+    "6411f425fae545f42795665af4162006b36c5e4a",
+    "9e9fe41a53d885d96e43dec7cd9eb69e352f801a",
+    "e4ef249cbdeda3cf15acf662a329cb451a679b8b",
+    "2198a8c3bfcbfd211dc14c7627c6aea1ba0152e4",
+    "051d57cef4ce59212dc1175ad4550743bf47d840",
+    "c63c70dabd3f86ca68678b4f00951f78f52d0270",
+    "49164faca678dd476f1b11a2584fd0e1c6be70b2",
+    "0a5cb256647b3da8c8a1179e60753458c2df0087",
+    "91b2cd67dd04b2843fd6c71e582876c826f5b78e",
+    "e7cff2a3dcb40df267e8cf92b80396a4875dece8",
+    "9072f1809e559898814d58da77b9b9d5a73233fb",
+    "5828a1645f566df15d8ee40d0c06c63ccc1e5475",
+    "1c42559832d31e9411766673f472c0893eacf9ba",
+    "6ef334011ea413505b431ebe88fc547bb5ca8de2",
+    "bf8c03e81f31a8ad0742a191532f15ad549232fa",
+    "77961478cdaf9cf55c8b15fd1db0681ff75ffcfb",
+    "24992ce4606c62cff4df5ceabcb5a4215d991a1d",
+    "e934b4191f897df00d0cc0b216ebf5a63c700a9e",
+    "a1e5ff6d8dfc8364a397508dba8c85cdc0af24e3",
+    "08ecfd0e7c238a2444886d239de6d0e9d83530ec",
+    "166b31261f55ba3126456bbc2ff9e16142115e56",
+    "c9c406bebdf2b027864216fb881278a8bfa14bb8",
+    "22d3886f47feab6c3bfa93810fbd2bfb13f513c3",
+    "74765746b88e96eac6fec3b736b346db60f78551",
+    "422cb2064eed146dbe03ba3aed5be35daeb70414",
+    "4262661a0fffabe3803f1bd876b19244f587dafa",
+    "c01e2b8ed17d3ea65981bc62784363d0e38e3092",
+    "deb1f0e1d736774ae17ce423ba452de937ffa402",
+    "4a888774ef3c5c80cf3c416d7407e13ad22359f0",
+    "f6a681adc13d5961073c00e57044e3855c3b76bd",
+    "55b27155db458ada65a35b9a590956ff256a5df7",
+    "d14ee193d01096113d5de0428b8552bcd5f368e9",
+    "5ba2320454065a78dbb4176e582ab21c990d358c",
+    "bf9da4838986af3bc09a1b16974d154c61dcbe3f",
+    "19be092b6db4e4300e31906498e354ec0adf870c",
+    "d251cb0abc9b0dbda2402d4d831c18718cfb51bf",
+    "ef11be6e49e19a055fe7e5a89f0f1f4062c68dba",
+    "20c88f02788586a80e6d867854c8313eaba5ad6e",
+    "e4aceee8d2bf7fe9461915b0a21c4359ddcb8dc2",
+    "f467dd3aefc3f01563e20e649d0d3c3ba978325e",
+    "c1d0729bbb26e3f8b0a28440fb0ebca352535c25",
+    "a8910b382d37cce14adeb44a73aca1d4e87c2413",
+    "757c4e6f1bd93add6bb76694ea374294a4ec9785",
+    "808fccff37a34350782487fbca05ef7da3af4145",
+    "14472ffcd80dd86d47ddc08341168152540ee6f2",
+    "6bd8e56de957a423a707362cecfe2d5560afba0b",
+    "0aec1168ac591e159baf6f61026d6ae322c53aaf",
+    "c96545f6f4ba0eab99de6ec8b4ceb77c9bdb2528",
+    "2f9b0f868203b6f9fd1fc1ca4ae8e2716feaa32b",
+    "3d84c53bcf7e70f368f29e2d3c4f36c8ac785e75",
+    "dc918b48fb9006be683a684b42cc7496ad649b83",
+    "08f71b08e2b7ee9b1ea27daf6d3040999fc68551",
+    "fb4327216543d751e2654a0d3bf6ce3d31c435cc",
+    "2b60d8163a45a6feeb55001da40dd4f23e5241e0",
+    "c65c6ad18471448c0fcc59ef53088787288c02cc",
+    "5e75fe7f9c1b820d71f482599cd6996523332d06",
+    "0cc89ada7242c2b1eed1e9643f28a836affe182e",
+    "9595a190d79e80945f6827a79f12937a8212f307",
+    "19da7c1a80ef8c4a8b478810affd28aaca133be7",
+    "725e3e4a8da6f45441d48ec9f6a526583b6e162c",
+    "cba52fa76135af2edf46c154203b47106f898eb3",
+    "347529dde549e5c832aefce799ccee2fd5667944",
+    "7586834cab38c5592d9d6de3ee0ebe75d4353bfb",
+    "f9b166d3e498b2bfd4e230c0629571ec04d9cc58",
+    "328ab1f65662daa06c66d2ab93f597761c9bece3",
+    "fc297303ef957e1741b384078b72f501df61e75c",
+    "7ab7174ce48ed05df69d43f5d08ec8a1248cd688",
+    "58c2d975ef4459c2750f3df9dc93dd970f5f52a7",
+    "19a708fd1d282c6144efc931023ff8e8c60569a2",
+    "e581ee68905d0772333e538a362f318bbcb4af3a",
+    "1de080b90a82c0ae4e34ba187bc3e945e8a85563",
+    "2cfb61ebba129dacc902dde94fff8bb16619cf12",
+    "10876596ef16b3a8759d64e69003c3ddc0870766",
+    "cd7b51cf98b8ac1d773ac726326a041bf4eafc14",
+    "b0538dffe889ff5d03934927c31a9b71e5129848",
+    "7271763ea3b33d6b7e089501173fe3234fb1a594",
+    "145aaee6276f15bfa89c7b9bed96f2c1d10739ac",
+    "8617ad1750803f71ce0d04cef15a7b774b9bb551",
+    "c9f204a77bb0c0873030680e5126fa3b62d3afd8",
+    "d0af32d8e7d78f4fdaf9c3d1559e1ffaac1b2569",
+    "2de3b317733f3510d18143328124202ff3d46670",
+    "3fcf3380570d1d0bcefe9c07f1921ba4fd2754ad",
+    "43d37ffb64b0eece04aa1f8ca39c09d975028be9",
+    "1e8d2d1c4574ffd461b0ece22d3bf8310bb337c9",
+    "70c46480be2c3606db7a17187833436a5aebb91f",
+    "b4989064c2509ac21ac9208e9c5527ce5042c3b1",
+    "187666a07b249838ef3f1bba4252bb1823b718f2",
+    "d9af5cfa009c927a96d10ed38a3e37979876a12e",
+    "f45198a3bcaf41d72d31273f9e6a2e3dfeccd19b",
+    "ed0d3e75ddf86a8fd3cdf5cec087ab0e1fda59c0",
+    "388b0e14093355e30b17ffaff0c7588533d9dbc8",
+    "b765b12c7c90d90e16d165180bfc2fa693c24299",
+    "77dc47f13797dfc63108cd920dac84fe96aa5e1a",
+    "f5e47a6fc29c515c5c23bab297e1454c054844cb",
+    "edcd2dc240f7f97ca5ef5b3c1f43c34234e2fee3",
+    "988c683963b14ced1b32a8cda9f9b466c32d9df1",
+    "56db54650fd083cc35bc4891ffbda6e5e08e2762",
+    "883feba5840d27198b4d98b08b042cddc7744781",
+    "a3277513d7340d8a0e29076fe2769a8837f756ae",
+    "b63ace28d50b53e74b5260f6cb357ccfe5560133",
+    "9c5e989d52509498ce78a4015ebc7d9408f70c56",
+    "8433525aa536e5b1416e05d7d91aa5428b233c7c",
+    "87b653555c6c7f3e0364a5001a4b3c26cabca487",
+    "ca5e1c3d75e95cbc70fa6ed51ef263592e9ac0d0",
+    "93b7ab57817311eb0c24b6112759f2f90507ea4c",
+    "1a3baf77d4882f23c9f50995073c6c916c07dff0",
+    "ac2f208b08e2f626fcdd9fb3d1cc4d59e1c104a4",
+    "b0efabc8ee9895b587230475eae6109b6a5720c9",
+    "c3643039019f285a200bd67ce7b7c566f832c733",
+    "cab9483a30379f9b8e3ddb72d5a4e88f88d517b6",
+    "15959d92fd88d929e2eaecf25dffd1d35fbcd7fb",
+    "6192a4ce4aac5cbe441ed461f2a8bbf236f17de5",
+    "f8857cb03268b5b952b88b2acb3e11d9f0f7b6e4",
+    "73cfe126d82f13b8cb102a5cb7da185cca6b7934",
+    "471c20a5955b8449d97e90c5d4db654022d0f2a2",
+    "03f8149025eafb4d02d4ced829074b8cf3f37caf",
+    "7ac7e2a4aed2b9f328d4527adbe3f910f59f9eed",
+    "f55a5791ed1f590f9cb9aa7b511f06ab87ced21f",
+    "2f70e173a3b676928c006e96a1466e8adcf92462",
+    "2785712a8cf10820355236201dbb7751e917442f",
+    "dd639594be61fc7318b68c5315d81ff57671c41f",
+    "9f63c3b477d444245b0cc21ac23c28f6e8f4c385",
+    "a7167da422dea971a9a5e4a3b6b2132adc983136",
+    "47ed2ee918fb0a3a87a9574424dcf37ad175502c",
+    "923d197b56caa9ffea21edeef5baf1816585b099",
+    "45703ba10a89c912a2b7a898854472d630c5c36f",
+    "14f735cf59618941cf2930e633eb77651b1dc7cb",
+    "af42daed3e8161b13325e1d6b77442748a7c74f8",
+    "72a18ae6bbe69a69ae8b71b5990e18cd5ae5539d",
+    "e16088a8569597c55f108ea89af6245898249ec2",
+    "99015e1456b6952054fda8312b40ea646737168d",
+    "777260815d0b8fba0349e28fa365e2cfb784e066",
+    "0a3b97020d8aa144c91efb784da09f80a0744cba",
+    "4a758f5c38636ecd9d030356d85bcca3d8fbd0ca",
+    "d73083e3960567429428578859d7f7c8fbe0e0a7",
+    "6b6c63a55e6bed25f7e5759c4659621e235a46b0",
+    "02046e7a19480f85fff7e4577486518abe47e401",
+    "1a4d8c1bb1e8f8e214ede7223bd2c05dc2ce006a",
+    "a6e0d2936891030f5092c9869c7391104f6721d9",
+    "948d7a707a0abda8ce0a1b39ba87390f11ffcd5e",
+    "0e0c00324a5af35f8995c7ff88df67b0f5594a58",
+    "1b524bb30d0bd39528369c7029b9296e7663cf19",
+    "a8c05427602d12842c53ce48b03b5d6b5c0c6693",
+    "c326df95e9e3da0425360e030413f6a3ee25fdee",
+    "fcd85032cff78aa536a6d2b455fb83bfcc02b228",
+    "380008389b32ca2b7de7c73f670a9eee1562004e",
+    "1787497713fa389435ed732c9b26274c3cdc458d",
+    "4271fe283dc9365563aebb369ada8d20eee015a8",
+    "d8763b93021c416549b5f8b4b5497234619410db",
+    "0ef55fda47bb3d0dece21197d81d8d72a4250e73",
+    "d791537317947448a3960662d00acf160eff2602",
+    "0d69b6ce8b25fe31ea580c608adb8e45df3805bb",
+    "2cabbe3175026695210fe0bf9b179fd62d52634f",
+    "3b06e0b75aaa68533c7fbd4f89053309f2e4ed8a",
+    "fde47b4b4f978f179b9dff34583cb2b99021f482",
+    "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
+    "88328fc8743d43566081d9f17acad5f5552f5a87",
+    "b5464b7e065bdfd952b1532880941f1be07e4e2b",
+    "4ffa1ef3b6d23208f65ac54f688f02856aa0d660",
+    "45f89cd5d39db37b9aa1a014da000f12da532ddc",
+    "8a47580a00f3404e7071b9ecfec3692a1e18309f",
+    "4ece17a107d7b2e8bc3bd14356c2b53038fe41cf",
+    "82089af2e66f5150edd1355f390f7b5e4028aeff",
+    "24969c08cd312c01e7f590cf199452c6f51f6e0c",
+    "8fcf9b0c5bbfcc9231298d76cde29ae8b0fc50d0",
+    "5dd628854c0b61bbdc07f22004c5da8fa8ee9481",
+    "854cfb14c68fd6aadd56ecf454758115cb4d83eb",
+    "0bf333e1b77b4ae0e85d387531b38930fc657f12",
+    "c9f7d9d8a02f0cf9b24db6210b083e687a5cf020",
+    "f84395c517c3c3c9e793f7988fd3f954da293ec6",
+    "ab21233fc8f9e29d4194956d643af8bc180c7153",
+    "b7c0ab471c339488766d9413349947b2a7b21543",
+    "7318f5f11bd59de62e4f7f73585d19300deb32b2",
+    "9982faee85f2715a9cde03639f8c0382561c09ce",
+    "f14b75063fb36b9208b13a920326926363616b39",
+    "498f8826040fd6644d0f410c4d574df09c35d4b2",
+    "041aa81bf11f2dfeb74a3bc01c4bef4d60508da8",
+    "e3abce688d2ee999196a459442a8a0f2a3725ddf",
+    "b88c4841ad53247e9ca6f9fd39d510e99d6c18f7",
+    "af73ce4793bf38edf11a16e959ef0d8a0dbf6c1f",
+    "2e1c74264b8f8966b31a3d713358f753d6ea1b13",
+    "17251573cde0f6d00f1b49badc6bc0f0d5c111bd",
+    "dce3f9e9828f26936cfd80c69fb59e253b34415b",
+    "937c68dd15130c4ca85011cb72fdb0a7d18fc77e",
+    "2aecb2d71084ef724b7ee61d7dae1b46540b288c",
+    "9ce34f20d2370f2e298268227edf0ffce6b9725f",
+    "011b9f9d190c71310264e6c54bae6259f5e38a9f",
+    "884af5c20fdc95c9c7352df35c37273391464fb9",
+    "b7cf06970e40a3144eb963ff34ed7c38934afb40",
+    "cfa6f4ad3e0078db43f866246b483544afa33ed3",
+    "262bdf02288daf9a37b9e815b44acafd62b5c6fe",
+    "134951fa0124a6758880cae2d95c9c759c2808f0",
+    "2d610e36a429bfebf0adb0ca90cdc0585f296369",
+    "b63239d657aab7c4e04667a62e7177f617b37230",
+    "e269a024f8fc09d81a66c8a2b89ac175eba5b61e",
+    "089275c8eb8c4e70df5c067ea32e8ff4f9c6df82",
+    "7f259be16a65311274e117d39ef1dd88ea0060a9",
+    "91ac02718af3a0b88dbe282501c06642da0785fe",
+    "834e04a75c5693be55f3cd8b8d3580f74086a353",
+    "1f8a4435f68a631bfbba821b47e3d21b4f8163e2",
+    "8bc912710774c7b4c84f5d4effd0c764f3e2bbb9",
+    "a8b41c077b225c30921a78190507a463a20ebb1b",
+    "5926f83c3d84675b30905e8d37ef2ba6a0142f73",
+    "6965a6a56d7996e571671bea8ee70114a335f8b3",
+    "2b01f81965bc3c254a1a8ab373f5fac5a6ec1c6e",
+    "9b13d463a4e2b455310f39122d5e6135abf3835e",
+    "d1ba34cb322e7ff8bcdf21590a03cf8e7ccd73e5",
+    "2170eecdfd69bbda55e160ae9212848e1ec33525",
+    "b0ffa61c1b2d7245e25c3cd315a911192aa81b2a",
+    "0afce31f3b6a8f803acd09cb94e1c40c1a73eb16",
+    "10b77f98f2b2334943cd80b14717a935650cb3d6",
+    "16fe802a3f96c4c8fa3cd382f1a7577fda0c5321",
+    "36deba8a95a2585de1a2aa4475b7f054f52830ac",
+    "2a0e3ba907927ade6951d5732b775f11b54cb766",
+    "00fadb8904387158ce6e9aa1573be770446895c1"
+  ],
+  "train_tasks": 119,
+  "train_pairs": 2023,
+  "rows": [
+    {
+      "sha": "24992ce4606c62cff4df5ceabcb5a4215d991a1d",
+      "step": 401,
+      "target_count": 2,
+      "ranking_ns": 2936300,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      },
+      "qwen": {
+        "selected": "src/click/decorators.py",
+        "input": 130,
+        "output": 2,
+        "seconds": 9.540230399928987,
+        "correct": 1,
+        "reachable": 1
+      }
+    },
+    {
+      "sha": "e934b4191f897df00d0cc0b216ebf5a63c700a9e",
+      "step": 402,
+      "target_count": 1,
+      "ranking_ns": 3103200,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      },
+      "qwen": {
+        "selected": "src/click/core.py",
+        "input": 119,
+        "output": 2,
+        "seconds": 0.2792897999752313,
+        "correct": 0,
+        "reachable": 1
+      }
+    },
+    {
+      "sha": "08ecfd0e7c238a2444886d239de6d0e9d83530ec",
+      "step": 404,
+      "target_count": 1,
+      "ranking_ns": 3403500,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.06666666666666667
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.06666666666666667
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      },
+      "qwen": {
+        "selected": "src/click/core.py",
+        "input": 113,
+        "output": 2,
+        "seconds": 0.28313790005631745,
+        "correct": 0,
+        "reachable": 1
+      }
+    },
+    {
+      "sha": "166b31261f55ba3126456bbc2ff9e16142115e56",
+      "step": 405,
+      "target_count": 1,
+      "ranking_ns": 3519700,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      },
+      "qwen": {
+        "selected": "src/click/core.py",
+        "input": 124,
+        "output": 2,
+        "seconds": 0.24611180019564927,
+        "correct": 1,
+        "reachable": 1
+      }
+    },
+    {
+      "sha": "c9c406bebdf2b027864216fb881278a8bfa14bb8",
+      "step": 406,
+      "target_count": 2,
+      "ranking_ns": 2689200,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      },
+      "qwen": {
+        "selected": "src/click/core.py",
+        "input": 119,
+        "output": 2,
+        "seconds": 0.2258603998925537,
+        "correct": 1,
+        "reachable": 1
+      }
+    },
+    {
+      "sha": "22d3886f47feab6c3bfa93810fbd2bfb13f513c3",
+      "step": 407,
+      "target_count": 2,
+      "ranking_ns": 2720700,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "qwen": {
+        "selected": "src/click/core.py",
+        "input": 122,
+        "output": 2,
+        "seconds": 0.2153538998682052,
+        "correct": 1,
+        "reachable": 1
+      }
+    },
+    {
+      "sha": "4262661a0fffabe3803f1bd876b19244f587dafa",
+      "step": 410,
+      "target_count": 1,
+      "ranking_ns": 2297100,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "qwen": {
+        "selected": "src/click/core.py",
+        "input": 123,
+        "output": 2,
+        "seconds": 0.20306410011835396,
+        "correct": 1,
+        "reachable": 1
+      }
+    },
+    {
+      "sha": "c01e2b8ed17d3ea65981bc62784363d0e38e3092",
+      "step": 411,
+      "target_count": 1,
+      "ranking_ns": 2385400,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "qwen": {
+        "selected": "src/click/core.py",
+        "input": 121,
+        "output": 2,
+        "seconds": 0.19945750012993813,
+        "correct": 1,
+        "reachable": 1
+      }
+    },
+    {
+      "sha": "deb1f0e1d736774ae17ce423ba452de937ffa402",
+      "step": 412,
+      "target_count": 1,
+      "ranking_ns": 2590500,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      },
+      "qwen": {
+        "selected": "src/click/core.py",
+        "input": 124,
+        "output": 2,
+        "seconds": 0.20681619993411005,
+        "correct": 0,
+        "reachable": 1
+      }
+    },
+    {
+      "sha": "4a888774ef3c5c80cf3c416d7407e13ad22359f0",
+      "step": 413,
+      "target_count": 1,
+      "ranking_ns": 2657300,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        }
+      },
+      "qwen": {
+        "selected": "src/click/termui.py",
+        "input": 118,
+        "output": 2,
+        "seconds": 0.1888322001323104,
+        "correct": 0,
+        "reachable": 1
+      }
+    },
+    {
+      "sha": "f6a681adc13d5961073c00e57044e3855c3b76bd",
+      "step": 414,
+      "target_count": 1,
+      "ranking_ns": 2496600,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        }
+      },
+      "qwen": {
+        "selected": "src/click/utils.py",
+        "input": 118,
+        "output": 2,
+        "seconds": 0.1901714000850916,
+        "correct": 0,
+        "reachable": 0
+      }
+    },
+    {
+      "sha": "55b27155db458ada65a35b9a590956ff256a5df7",
+      "step": 415,
+      "target_count": 1,
+      "ranking_ns": 2671500,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      },
+      "qwen": {
+        "selected": "src/click/decorators.py",
+        "input": 120,
+        "output": 2,
+        "seconds": 0.1976028000935912,
+        "correct": 1,
+        "reachable": 1
+      }
+    },
+    {
+      "sha": "5ba2320454065a78dbb4176e582ab21c990d358c",
+      "step": 417,
+      "target_count": 1,
+      "ranking_ns": 2743700,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "sha": "bf9da4838986af3bc09a1b16974d154c61dcbe3f",
+      "step": 418,
+      "target_count": 1,
+      "ranking_ns": 2551500,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        }
+      }
+    },
+    {
+      "sha": "19be092b6db4e4300e31906498e354ec0adf870c",
+      "step": 419,
+      "target_count": 1,
+      "ranking_ns": 2642100,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "sha": "d251cb0abc9b0dbda2402d4d831c18718cfb51bf",
+      "step": 420,
+      "target_count": 1,
+      "ranking_ns": 2637800,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "sha": "ef11be6e49e19a055fe7e5a89f0f1f4062c68dba",
+      "step": 421,
+      "target_count": 2,
+      "ranking_ns": 2568900,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "sha": "20c88f02788586a80e6d867854c8313eaba5ad6e",
+      "step": 422,
+      "target_count": 1,
+      "ranking_ns": 2562300,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "e4aceee8d2bf7fe9461915b0a21c4359ddcb8dc2",
+      "step": 423,
+      "target_count": 1,
+      "ranking_ns": 3005300,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        }
+      }
+    },
+    {
+      "sha": "f467dd3aefc3f01563e20e649d0d3c3ba978325e",
+      "step": 424,
+      "target_count": 1,
+      "ranking_ns": 2414500,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "sha": "c1d0729bbb26e3f8b0a28440fb0ebca352535c25",
+      "step": 425,
+      "target_count": 2,
+      "ranking_ns": 2585600,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "a8910b382d37cce14adeb44a73aca1d4e87c2413",
+      "step": 426,
+      "target_count": 1,
+      "ranking_ns": 2440300,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "sha": "0aec1168ac591e159baf6f61026d6ae322c53aaf",
+      "step": 431,
+      "target_count": 2,
+      "ranking_ns": 2129700,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "5e75fe7f9c1b820d71f482599cd6996523332d06",
+      "step": 440,
+      "target_count": 3,
+      "ranking_ns": 2617500,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "sha": "cba52fa76135af2edf46c154203b47106f898eb3",
+      "step": 445,
+      "target_count": 8,
+      "ranking_ns": 2751100,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "b0538dffe889ff5d03934927c31a9b71e5129848",
+      "step": 459,
+      "target_count": 1,
+      "ranking_ns": 2317700,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "7271763ea3b33d6b7e089501173fe3234fb1a594",
+      "step": 460,
+      "target_count": 5,
+      "ranking_ns": 2126200,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "2de3b317733f3510d18143328124202ff3d46670",
+      "step": 465,
+      "target_count": 2,
+      "ranking_ns": 1401700,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "d9af5cfa009c927a96d10ed38a3e37979876a12e",
+      "step": 472,
+      "target_count": 11,
+      "ranking_ns": 2419100,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.18181818181818182,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2727272727272727,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2727272727272727,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2727272727272727,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2727272727272727,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.18181818181818182,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2727272727272727,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "b765b12c7c90d90e16d165180bfc2fa693c24299",
+      "step": 476,
+      "target_count": 3,
+      "ranking_ns": 1202200,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "sha": "f5e47a6fc29c515c5c23bab297e1454c054844cb",
+      "step": 478,
+      "target_count": 2,
+      "ranking_ns": 2333700,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "sha": "edcd2dc240f7f97ca5ef5b3c1f43c34234e2fee3",
+      "step": 479,
+      "target_count": 4,
+      "ranking_ns": 2320100,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "sha": "988c683963b14ced1b32a8cda9f9b466c32d9df1",
+      "step": 480,
+      "target_count": 5,
+      "ranking_ns": 1730200,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "56db54650fd083cc35bc4891ffbda6e5e08e2762",
+      "step": 481,
+      "target_count": 16,
+      "ranking_ns": 2176400,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1875,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "a3277513d7340d8a0e29076fe2769a8837f756ae",
+      "step": 483,
+      "target_count": 1,
+      "ranking_ns": 2588800,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "b63ace28d50b53e74b5260f6cb357ccfe5560133",
+      "step": 484,
+      "target_count": 1,
+      "ranking_ns": 2396400,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "sha": "9c5e989d52509498ce78a4015ebc7d9408f70c56",
+      "step": 485,
+      "target_count": 1,
+      "ranking_ns": 1864200,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        }
+      }
+    },
+    {
+      "sha": "93b7ab57817311eb0c24b6112759f2f90507ea4c",
+      "step": 489,
+      "target_count": 1,
+      "ranking_ns": 2515200,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "sha": "1a3baf77d4882f23c9f50995073c6c916c07dff0",
+      "step": 490,
+      "target_count": 9,
+      "ranking_ns": 2504900,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2222222222222222,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.1111111111111111,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.1111111111111111,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2222222222222222,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2222222222222222,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2222222222222222,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "sha": "cab9483a30379f9b8e3ddb72d5a4e88f88d517b6",
+      "step": 494,
+      "target_count": 1,
+      "ranking_ns": 3141800,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "15959d92fd88d929e2eaecf25dffd1d35fbcd7fb",
+      "step": 495,
+      "target_count": 6,
+      "ranking_ns": 2715900,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "471c20a5955b8449d97e90c5d4db654022d0f2a2",
+      "step": 499,
+      "target_count": 1,
+      "ranking_ns": 2239900,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "99015e1456b6952054fda8312b40ea646737168d",
+      "step": 515,
+      "target_count": 4,
+      "ranking_ns": 1581800,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "1a4d8c1bb1e8f8e214ede7223bd2c05dc2ce006a",
+      "step": 522,
+      "target_count": 1,
+      "ranking_ns": 2269000,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "sha": "a6e0d2936891030f5092c9869c7391104f6721d9",
+      "step": 523,
+      "target_count": 1,
+      "ranking_ns": 2716900,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "sha": "948d7a707a0abda8ce0a1b39ba87390f11ffcd5e",
+      "step": 524,
+      "target_count": 2,
+      "ranking_ns": 3266900,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "0e0c00324a5af35f8995c7ff88df67b0f5594a58",
+      "step": 525,
+      "target_count": 1,
+      "ranking_ns": 3337000,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "sha": "1b524bb30d0bd39528369c7029b9296e7663cf19",
+      "step": 526,
+      "target_count": 1,
+      "ranking_ns": 3145600,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "c326df95e9e3da0425360e030413f6a3ee25fdee",
+      "step": 528,
+      "target_count": 1,
+      "ranking_ns": 3147700,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "fcd85032cff78aa536a6d2b455fb83bfcc02b228",
+      "step": 529,
+      "target_count": 2,
+      "ranking_ns": 2967300,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "sha": "380008389b32ca2b7de7c73f670a9eee1562004e",
+      "step": 530,
+      "target_count": 1,
+      "ranking_ns": 3288200,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "sha": "1787497713fa389435ed732c9b26274c3cdc458d",
+      "step": 531,
+      "target_count": 1,
+      "ranking_ns": 3304200,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "4271fe283dc9365563aebb369ada8d20eee015a8",
+      "step": 532,
+      "target_count": 1,
+      "ranking_ns": 3153200,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "sha": "d8763b93021c416549b5f8b4b5497234619410db",
+      "step": 533,
+      "target_count": 2,
+      "ranking_ns": 2567100,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "sha": "0ef55fda47bb3d0dece21197d81d8d72a4250e73",
+      "step": 534,
+      "target_count": 2,
+      "ranking_ns": 1557700,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "d791537317947448a3960662d00acf160eff2602",
+      "step": 535,
+      "target_count": 5,
+      "ranking_ns": 1540700,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "0d69b6ce8b25fe31ea580c608adb8e45df3805bb",
+      "step": 536,
+      "target_count": 2,
+      "ranking_ns": 2873200,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "sha": "2cabbe3175026695210fe0bf9b179fd62d52634f",
+      "step": 537,
+      "target_count": 1,
+      "ranking_ns": 3652900,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "3b06e0b75aaa68533c7fbd4f89053309f2e4ed8a",
+      "step": 538,
+      "target_count": 1,
+      "ranking_ns": 3566700,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07142857142857142
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07142857142857142
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "sha": "fde47b4b4f978f179b9dff34583cb2b99021f482",
+      "step": 539,
+      "target_count": 2,
+      "ranking_ns": 2703000,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
+      "step": 540,
+      "target_count": 1,
+      "ranking_ns": 1966400,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "sha": "88328fc8743d43566081d9f17acad5f5552f5a87",
+      "step": 541,
+      "target_count": 1,
+      "ranking_ns": 1681000,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        }
+      }
+    },
+    {
+      "sha": "b5464b7e065bdfd952b1532880941f1be07e4e2b",
+      "step": 542,
+      "target_count": 1,
+      "ranking_ns": 1628400,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "4ffa1ef3b6d23208f65ac54f688f02856aa0d660",
+      "step": 543,
+      "target_count": 2,
+      "ranking_ns": 1728500,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "sha": "45f89cd5d39db37b9aa1a014da000f12da532ddc",
+      "step": 544,
+      "target_count": 3,
+      "ranking_ns": 2157100,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "sha": "4ece17a107d7b2e8bc3bd14356c2b53038fe41cf",
+      "step": 546,
+      "target_count": 3,
+      "ranking_ns": 3283300,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "c9f7d9d8a02f0cf9b24db6210b083e687a5cf020",
+      "step": 553,
+      "target_count": 3,
+      "ranking_ns": 3091700,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "f84395c517c3c3c9e793f7988fd3f954da293ec6",
+      "step": 554,
+      "target_count": 1,
+      "ranking_ns": 2849500,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "b7c0ab471c339488766d9413349947b2a7b21543",
+      "step": 556,
+      "target_count": 5,
+      "ranking_ns": 3575100,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.2,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.4,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "f14b75063fb36b9208b13a920326926363616b39",
+      "step": 559,
+      "target_count": 4,
+      "ranking_ns": 1583800,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "498f8826040fd6644d0f410c4d574df09c35d4b2",
+      "step": 560,
+      "target_count": 2,
+      "ranking_ns": 1498000,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "af73ce4793bf38edf11a16e959ef0d8a0dbf6c1f",
+      "step": 564,
+      "target_count": 1,
+      "ranking_ns": 1588700,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07142857142857142
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693
+        }
+      }
+    },
+    {
+      "sha": "884af5c20fdc95c9c7352df35c37273391464fb9",
+      "step": 572,
+      "target_count": 1,
+      "ranking_ns": 1551500,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "b7cf06970e40a3144eb963ff34ed7c38934afb40",
+      "step": 573,
+      "target_count": 1,
+      "ranking_ns": 1725100,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        }
+      }
+    },
+    {
+      "sha": "cfa6f4ad3e0078db43f866246b483544afa33ed3",
+      "step": 574,
+      "target_count": 1,
+      "ranking_ns": 1421100,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111
+        }
+      }
+    },
+    {
+      "sha": "262bdf02288daf9a37b9e815b44acafd62b5c6fe",
+      "step": 575,
+      "target_count": 1,
+      "ranking_ns": 2476300,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "sha": "e269a024f8fc09d81a66c8a2b89ac175eba5b61e",
+      "step": 579,
+      "target_count": 2,
+      "ranking_ns": 2731500,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        }
+      }
+    },
+    {
+      "sha": "834e04a75c5693be55f3cd8b8d3580f74086a353",
+      "step": 583,
+      "target_count": 2,
+      "ranking_ns": 2907700,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "1f8a4435f68a631bfbba821b47e3d21b4f8163e2",
+      "step": 584,
+      "target_count": 4,
+      "ranking_ns": 2827900,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.3333333333333333
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.3333333333333333
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "8bc912710774c7b4c84f5d4effd0c764f3e2bbb9",
+      "step": 585,
+      "target_count": 4,
+      "ranking_ns": 4656800,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "a8b41c077b225c30921a78190507a463a20ebb1b",
+      "step": 586,
+      "target_count": 4,
+      "ranking_ns": 1909500,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.75,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "5926f83c3d84675b30905e8d37ef2ba6a0142f73",
+      "step": 587,
+      "target_count": 1,
+      "ranking_ns": 2471100,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "6965a6a56d7996e571671bea8ee70114a335f8b3",
+      "step": 588,
+      "target_count": 1,
+      "ranking_ns": 2647900,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "sha": "2b01f81965bc3c254a1a8ab373f5fac5a6ec1c6e",
+      "step": 589,
+      "target_count": 4,
+      "ranking_ns": 1600600,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "sha": "2170eecdfd69bbda55e160ae9212848e1ec33525",
+      "step": 592,
+      "target_count": 2,
+      "ranking_ns": 2248300,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "0afce31f3b6a8f803acd09cb94e1c40c1a73eb16",
+      "step": 594,
+      "target_count": 3,
+      "ranking_ns": 2535100,
+      "scores": {
+        "bm25": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "10b77f98f2b2334943cd80b14717a935650cb3d6",
+      "step": 595,
+      "target_count": 1,
+      "ranking_ns": 1534800,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "36deba8a95a2585de1a2aa4475b7f054f52830ac",
+      "step": 597,
+      "target_count": 1,
+      "ranking_ns": 1874400,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "frequency": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "learned": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "sha": "2a0e3ba907927ade6951d5732b775f11b54cb766",
+      "step": 598,
+      "target_count": 1,
+      "ranking_ns": 1600500,
+      "scores": {
+        "bm25": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "recent": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285
+        },
+        "frequency": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        "learned": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5
+        },
+        "lexical_only": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0
+        },
+        "history_only": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666
+        }
+      }
+    }
+  ],
+  "means": {
+    "bm25": {
+      "top1": 0.42696629213483145,
+      "hit3": 0.6853932584269663,
+      "recall3": 0.5137626262626263,
+      "mrr": 0.6023096129837703
+    },
+    "recent": {
+      "top1": 0.4157303370786517,
+      "hit3": 0.7078651685393258,
+      "recall3": 0.5240225286573601,
+      "mrr": 0.5996485724013815
+    },
+    "frequency": {
+      "top1": 0.5842696629213483,
+      "hit3": 0.7303370786516854,
+      "recall3": 0.5051710929519918,
+      "mrr": 0.6869538077403246
+    },
+    "fusion": {
+      "top1": 0.48314606741573035,
+      "hit3": 0.7415730337078652,
+      "recall3": 0.5605393825899443,
+      "mrr": 0.6456393793472445
+    },
+    "learned": {
+      "top1": 0.5280898876404494,
+      "hit3": 0.8764044943820225,
+      "recall3": 0.6825743388945635,
+      "mrr": 0.7059739885582582
+    },
+    "lexical_only": {
+      "top1": 0.42696629213483145,
+      "hit3": 0.6853932584269663,
+      "recall3": 0.5137626262626263,
+      "mrr": 0.6023096129837703
+    },
+    "history_only": {
+      "top1": 0.5056179775280899,
+      "hit3": 0.7865168539325843,
+      "recall3": 0.5589788332765862,
+      "mrr": 0.6681953190380157
+    }
+  },
+  "paired_recall_delta": 0.12203495630461925,
+  "interval": [
+    0.0505461922596754,
+    0.186337390761548
+  ],
+  "weights": {
+    "learned": [
+      1.4765152041975493,
+      0.8535783441607862,
+      0.6404108519839771,
+      0.6038889266126991
+    ],
+    "lexical_only": [
+      2.080729997504408,
+      0.15167372401896784
+    ],
+    "history_only": [
+      1.2051556957578697,
+      0.6936816673037204
+    ]
+  },
+  "intercepts": {
+    "learned": -1.8137038983174094,
+    "lexical_only": -0.5196068914198848,
+    "history_only": -1.6158226117450771
+  },
+  "final_postings_json_bytes": 19125
+}
