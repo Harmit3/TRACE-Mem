@@ -1,5 +1,37 @@
 # TRACE-Mem
 
+## Try it offline
+
+Your office used to be Cedar Hall. You move to Maple Studio. Can an assistant answer both “Where is my office now?” and “Where was it on day one?” In **Replay lab**, change the date and watch the answer and its source change together.
+
+From the repository folder, run this command with CPython 3.14 and open the local address it prints. The demo uses the Python standard library and works offline. Press Ctrl+C in the terminal to stop it.
+
+```powershell
+python -m trace_mem.demo --port 8766
+```
+
+If the demo is already running, open [the local replay](http://127.0.0.1:8766). If another application uses that port, change `8766` to `8767`.
+
+1. **Check the move.** Leave **Policy** on **B3**, **Verification cap** at **1**, and **Replay through day** at **5**. With **Query as of** set to **Current replay day**, the visible office is **Maple Studio**. The timeline shows the confirmed correction on day 3 and the tentative move deferred on day 4.
+2. **Look back.** Change only **Query as of** to **Day 1**. The answer becomes **Cedar Hall**, with its original source. The replay still spent just one check.
+3. **Try forgetting.** Set **Replay through day** to **2** and query the current replay day. The **Blue envelope** note appears. Advance the replay to day **5**, then query **Day 2**. The day-5 deletion keeps the note out of this historical answer.
+4. **See what the experiment measured.** Open **Archived results** at the **50%** allowance. Compare **T2** (learned policy) with **H-paced** (paced rule), then switch **Replay mode** from **Chronological closed loop** to **Matched fixed stream**. Both spent 250 checks. T2 led by 6.7 percentage points in the first setting and trailed by 11.3 in the second. The office demo uses scripted verdicts. The table uses recorded verification experiments on 100 synthetic histories. [Measured results and limitations](#research-result)
+
+<details>
+<summary>Show the two replay screenshots</summary>
+
+**Current office after the correction**
+
+![Day 5, current query. Visible memory shows Maple Studio from source 3/1.](docs/images/demo-current-day5.png)
+
+**Same replay, historical query**
+
+![Day 5, query as of day 1. Visible memory shows Cedar Hall from source 1/1.](docs/images/demo-history-day1.png)
+
+</details>
+
+[Full replay walkthrough](docs/demonstration_guide.md) · [Research figure](research/publication/budget-reversal.png)
+
 ## Universal release candidate
 
 On Windows, extract the source package and run **Start TRACE-Mem.cmd**. The desk, browser extension and scoped MCP clients share one protected fictional profile. The release keeps the learned controller and research readers available under their measured conditions. Independent human validation remains pending.
@@ -11,18 +43,6 @@ When should an assistant spend an extra model call to check a memory update? TRA
 
 **Research source 1.2.0 · Private Windows research beta 0.42.2**
 [Conference paper](research/publication/conference.pdf) · [Full manuscript](research/publication/master.pdf) · [Experimental supplement](research/publication/supplement.pdf) · [Documentation](docs/index.md)
-
-## Try it offline
-
-From an extracted source archive or checkout, run the following with CPython 3.14:
-
-```sh
-python -m trace_mem.demo
-```
-
-Open the printed loopback address. In **Replay lab**, use B3 with one call, replay through day five, then query day one. The office changes from Maple Studio back to Cedar Hall in the historical view. **Archived results** switches between fixed-stream and chronological replay. The demonstration uses fictional claims and scripted verdicts and requires only the standard library. Stop with Ctrl+C. [Presentation walkthrough](docs/demonstration_guide.md)
-
-![Offline research console with fictional temporal state and its sources](docs/images/replay.png)
 
 ## Use Workspace
 
