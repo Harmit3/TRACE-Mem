@@ -1,0 +1,3586 @@
+{
+  "repo": "sphinx",
+  "head": "847ad0c991e21db9daa02fec09acbd456f353300",
+  "rows": [
+    {
+      "sha": "daade2715a81e21ca58d3356c5e17c66accc8f65",
+      "query_hash": "bde7ced4bd3caa3fab8533e89882e8946a294a8c7d032dd47a81e0c6ee0e640c",
+      "features": [
+        0.01117216117216116,
+        0.0,
+        0.0,
+        1.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "sphinx/registry.py"
+      ],
+      "base": "sphinx/extension.py",
+      "alternate": "sphinx/extension.py",
+      "valid": true,
+      "index_seconds": 1.1355955000035465,
+      "input": 132,
+      "output": 2,
+      "seconds": 0.5081882001832128,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "404e4ffbedb316fe2ba61e3f610437ecc0194211",
+      "query_hash": "e6f0faac9aa7748e4a5f25d191d2e401734a1218cce424917ffdc2a5d1817a1d",
+      "features": [
+        0.00849150849150851,
+        0.0,
+        1.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "sphinx/errors.py"
+      ],
+      "base": "sphinx/config.py",
+      "alternate": "sphinx/application.py",
+      "valid": true,
+      "index_seconds": 0.11513780010864139,
+      "input": 119,
+      "output": 2,
+      "seconds": 0.21545090014114976,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "d29c2c1ff31f9e70f201264cd97e855aca975b78",
+      "query_hash": "db0307ec6446af2a3d9e1522e5fe5fa8d5310dd861c9d8d54c2292cf06c0073d",
+      "features": [
+        0.0002154708037060693,
+        0.0,
+        0.0,
+        0.0,
+        2.5649493574615367
+      ],
+      "gold": [
+        "sphinx/roles.py"
+      ],
+      "base": "sphinx/registry.py",
+      "alternate": "sphinx/roles.py",
+      "valid": true,
+      "index_seconds": 0.10790039994753897,
+      "input": 161,
+      "output": 2,
+      "seconds": 0.27358760009519756,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.058823529411764705,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "72ce43619c12319e71d9edc0079fc3976dfa522f",
+      "query_hash": "7318489f10457c9f64532bc6adf337ffd9ae050b144e37c5a01c68c9eae7d9fb",
+      "features": [
+        0.0051948051948051965,
+        1.0,
+        1.0,
+        0.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "sphinx/addnodes.py",
+        "sphinx/extension.py",
+        "sphinx/highlighting.py",
+        "sphinx/io.py",
+        "sphinx/jinja2glue.py",
+        "sphinx/registry.py",
+        "sphinx/roles.py",
+        "sphinx/theming.py",
+        "sphinx/versioning.py"
+      ],
+      "base": "sphinx/deprecation.py",
+      "alternate": "sphinx/config.py",
+      "valid": true,
+      "index_seconds": 0.10847810003906488,
+      "input": 128,
+      "output": 2,
+      "seconds": 0.2574288002215326,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2222222222222222,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.1111111111111111,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1111111111111111,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.1111111111111111,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.1111111111111111,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "f6d1665f84ab8f4e408e0150dc5e71710d591354",
+      "query_hash": "bf511619cb95f5549ee6ae78559975350a2796b4f8536d6b680913ce466c5a4a",
+      "features": [
+        0.034632034632034625,
+        1.0,
+        1.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "sphinx/application.py"
+      ],
+      "base": "sphinx/config.py",
+      "alternate": "sphinx/config.py",
+      "valid": true,
+      "index_seconds": 0.6364884998183697,
+      "input": 163,
+      "output": 2,
+      "seconds": 0.24398570018820465,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "66905d24e1d0dd9bd05a62d81c9c8bfde26168c5",
+      "query_hash": "2ad6c9cfb1b449a55982966a87f827a3bc8af520da34fea191f550160615ea1a",
+      "features": [
+        0.01520058888479947,
+        0.0,
+        0.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "sphinx/application.py",
+        "sphinx/io.py",
+        "sphinx/parsers.py",
+        "sphinx/registry.py"
+      ],
+      "base": "sphinx/application.py",
+      "alternate": "sphinx/jinja2glue.py",
+      "valid": true,
+      "index_seconds": 0.11467709997668862,
+      "input": 146,
+      "output": 2,
+      "seconds": 0.20772690000012517,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.25,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "d102e62bc781ae23f95e739347e52221c62456f0",
+      "query_hash": "44602cb699e23e12fe34d3193198001df8b7906b2c762bf2c169d218fead2384",
+      "features": [
+        0.009819347319347305,
+        1.0,
+        1.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "sphinx/application.py"
+      ],
+      "base": "sphinx/roles.py",
+      "alternate": "sphinx/highlighting.py",
+      "valid": true,
+      "index_seconds": 0.3667971999384463,
+      "input": 128,
+      "output": 2,
+      "seconds": 0.18482089997269213,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "c66d3e85d1c4f44e08c4f3b13ba0b53d215bd724",
+      "query_hash": "43bf563c20b5156ae0468f714ee882d1c018a03385c62d8a3b678c56bce22f33",
+      "features": [
+        0.042395104895104896,
+        1.0,
+        1.0,
+        0.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "sphinx/application.py",
+        "sphinx/config.py",
+        "sphinx/jinja2glue.py"
+      ],
+      "base": "sphinx/application.py",
+      "alternate": "sphinx/config.py",
+      "valid": true,
+      "index_seconds": 0.10739639983512461,
+      "input": 124,
+      "output": 2,
+      "seconds": 0.18324719998054206,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "c4daa95c09acd8041d274d24f1c31c31d2adb0cf",
+      "query_hash": "88284b260f2a71bb729d1a2418089b9cf5210476da652584c07c048b6eb6c3ad",
+      "features": [
+        0.00536130536130533,
+        0.0,
+        0.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "sphinx/application.py",
+        "sphinx/io.py",
+        "sphinx/jinja2glue.py",
+        "sphinx/parsers.py",
+        "sphinx/pygments_styles.py",
+        "sphinx/roles.py"
+      ],
+      "base": "sphinx/application.py",
+      "alternate": "sphinx/application.py",
+      "valid": true,
+      "index_seconds": 0.24402789981104434,
+      "input": 129,
+      "output": 2,
+      "seconds": 0.2158925998955965,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "a56fdad70bbabb8b8c35d7640275a2ed607d786a",
+      "query_hash": "29dab9a0ec9befb68250c2151e6f5868cbfdda4b1689861a6180ab0e75383b30",
+      "features": [
+        0.018315018315018305,
+        0.0,
+        1.0,
+        0.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "sphinx/application.py"
+      ],
+      "base": "sphinx/application.py",
+      "alternate": "sphinx/application.py",
+      "valid": true,
+      "index_seconds": 0.42712610005401075,
+      "input": 162,
+      "output": 2,
+      "seconds": 0.2368968001101166,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "b005b815ae090de307e008f56847ede321efec6a",
+      "query_hash": "752e3e53a029af0841a7af7c5fdba70beb6d643de4685851add5dd1b952d7aa8",
+      "features": [
+        0.01233766233766237,
+        0.0,
+        1.0,
+        1.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "sphinx/config.py"
+      ],
+      "base": "sphinx/events.py",
+      "alternate": "sphinx/events.py",
+      "valid": true,
+      "index_seconds": 0.0952282000798732,
+      "input": 131,
+      "output": 2,
+      "seconds": 0.1815492999739945,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "fc62472a03679928a7f0ca9755dee68a7e88328c",
+      "query_hash": "4f5b1856a335bdfc23f6f08c2b888217961143e0a43c827aeb193d9cd687e3e8",
+      "features": [
+        0.004329004329004321,
+        0.0,
+        0.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "sphinx/jinja2glue.py"
+      ],
+      "base": "sphinx/config.py",
+      "alternate": "sphinx/config.py",
+      "valid": true,
+      "index_seconds": 0.0957937000785023,
+      "input": 147,
+      "output": 2,
+      "seconds": 0.19938419992104173,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "1418339eb99ed95ea59fdcb92a93a0375e62922e",
+      "query_hash": "e5de0c62a4ba94164d65a8591ceb751b0afebda0810f9bd25d141c7e8d248077",
+      "features": [
+        0.0006835269993164805,
+        1.0,
+        1.0,
+        0.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "sphinx/addnodes.py"
+      ],
+      "base": "sphinx/addnodes.py",
+      "alternate": "sphinx/config.py",
+      "valid": true,
+      "index_seconds": 0.1212822999805212,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.2674398999661207,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "1b607502d5949d16623614b27efd25557afff931",
+      "query_hash": "95c22de18fd2c591f011eb8fd61b652e466650ebae6bc78d2a85dca3b0fe470a",
+      "features": [
+        0.011467698967698975,
+        1.0,
+        0.0,
+        0.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "sphinx/application.py",
+        "sphinx/config.py",
+        "sphinx/events.py",
+        "sphinx/highlighting.py",
+        "sphinx/jinja2glue.py",
+        "sphinx/registry.py"
+      ],
+      "base": "sphinx/addnodes.py",
+      "alternate": "sphinx/addnodes.py",
+      "valid": true,
+      "index_seconds": 0.12969180010259151,
+      "input": 146,
+      "output": 2,
+      "seconds": 0.2446985999122262,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.16666666666666666,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "134bd7f1fb57419f288ec22e278f85733af72a23",
+      "query_hash": "ea9662a549d64fc6ae080f9b3451d80fda8ec04cdf919f3e8d976a33445bb73e",
+      "features": [
+        0.009090909090909066,
+        0.0,
+        0.0,
+        1.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "sphinx/application.py"
+      ],
+      "base": "sphinx/application.py",
+      "alternate": "sphinx/config.py",
+      "valid": true,
+      "index_seconds": 0.5320528999436647,
+      "input": 141,
+      "output": 2,
+      "seconds": 0.21389180002734065,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "22e0f8944b147df7c4cf72c9f805b390307cb76e",
+      "query_hash": "fe8bf4c12054d1d4a6e61989aa3c131fe667a1286da4c52c141523646ae3453f",
+      "features": [
+        0.01948051948051946,
+        0.0,
+        1.0,
+        1.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "sphinx/application.py"
+      ],
+      "base": "sphinx/jinja2glue.py",
+      "alternate": "sphinx/jinja2glue.py",
+      "valid": true,
+      "index_seconds": 0.1402265999931842,
+      "input": 129,
+      "output": 2,
+      "seconds": 0.20672500017099082,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "c4b3dcbaf9f9a5d0895374981a9d222e6be094e2",
+      "query_hash": "66376e6328501e7aa4d504d333400f80c5b795c980d848492a7d9c57a16c8aed",
+      "features": [
+        0.04104229104229101,
+        1.0,
+        1.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "sphinx/config.py"
+      ],
+      "base": "sphinx/config.py",
+      "alternate": "sphinx/config.py",
+      "valid": true,
+      "index_seconds": 0.12816639989614487,
+      "input": 186,
+      "output": 2,
+      "seconds": 0.25068229995667934,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "f96904146f3e858fa6a8d1d8bf569754d10ce17a",
+      "query_hash": "5679f97e00e06141d444c21633d6c409696530169aff35a85b8767249faa6fb2",
+      "features": [
+        0.015151515151515194,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "sphinx/config.py"
+      ],
+      "base": "sphinx/config.py",
+      "alternate": "sphinx/config.py",
+      "valid": true,
+      "index_seconds": 0.1072080999147147,
+      "input": 148,
+      "output": 2,
+      "seconds": 0.20768789993599057,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "b88edad73117b5804c4302ae09f193b5dbbe4b3a",
+      "query_hash": "0030719939c5a733166c0f6841ce988da22c25a9e4c1c0896d1bfb1577fa0eb9",
+      "features": [
+        0.017783094098883567,
+        1.0,
+        1.0,
+        0.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "sphinx/addnodes.py",
+        "sphinx/io.py"
+      ],
+      "base": "sphinx/io.py",
+      "alternate": "sphinx/addnodes.py",
+      "valid": true,
+      "index_seconds": 0.10317600006237626,
+      "input": 127,
+      "output": 2,
+      "seconds": 0.2193760999944061,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "41277fc7bd5fcea5a811316a63ad7c63d7e3c024",
+      "query_hash": "5bccdbe93223f32f9376c988640f5e14a848f00feac1f7405906d891b9147700",
+      "features": [
+        0.0034132534132534087,
+        0.0,
+        0.0,
+        0.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "sphinx/__init__.py",
+        "sphinx/application.py",
+        "sphinx/theming.py"
+      ],
+      "base": "sphinx/application.py",
+      "alternate": "sphinx/application.py",
+      "valid": true,
+      "index_seconds": 0.15841070003807545,
+      "input": 144,
+      "output": 2,
+      "seconds": 0.20711399987339973,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "1431d44769ff9999d0e322007677273323bc269a",
+      "query_hash": "3f8f22d9f5a509e3ea44e587698d68b4a8905bdfd34e0b54544dedf644ce6206",
+      "features": [
+        0.0043290043290042934,
+        0.0,
+        0.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "sphinx/config.py"
+      ],
+      "base": "sphinx/config.py",
+      "alternate": "sphinx/config.py",
+      "valid": true,
+      "index_seconds": 0.2504630000330508,
+      "input": 132,
+      "output": 2,
+      "seconds": 0.2044001999311149,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "139d6b093639706d4b039be241932b64d7401397",
+      "query_hash": "4a8e01a4fd8a19b76f612d26d665826a8f975332ed8297101bd6826ea4b419df",
+      "features": [
+        0.0032467532467532756,
+        1.0,
+        1.0,
+        0.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "sphinx/addnodes.py"
+      ],
+      "base": "sphinx/roles.py",
+      "alternate": "sphinx/config.py",
+      "valid": true,
+      "index_seconds": 0.11488130013458431,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.22154530021362007,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "3b2667e59181829ef599ecf0f0ffe13b0c76c6f4",
+      "query_hash": "dd5bb8038c2e7eca7b65326babecc97aaa75f1e9eca107fcc931baea7d4ede75",
+      "features": [
+        0.013070263070263072,
+        1.0,
+        1.0,
+        0.0,
+        2.70805020110221
+      ],
+      "gold": [
+        "sphinx/highlighting.py"
+      ],
+      "base": "sphinx/highlighting.py",
+      "alternate": "sphinx/highlighting.py",
+      "valid": true,
+      "index_seconds": 0.11953170015476644,
+      "input": 191,
+      "output": 2,
+      "seconds": 0.2753794000018388,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "f3e0de1da0d33bf53bcce73ce49e145384120d24",
+      "query_hash": "c79971a0d1e8c44b6b1414368eeb7a6929302c0287b6e875b03ad2ab293e8226",
+      "features": [
+        0.008491508491508482,
+        0.0,
+        0.0,
+        1.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "sphinx/jinja2glue.py"
+      ],
+      "base": "sphinx/application.py",
+      "alternate": "sphinx/application.py",
+      "valid": true,
+      "index_seconds": 0.10758880013599992,
+      "input": 132,
+      "output": 2,
+      "seconds": 0.19963099993765354,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07142857142857142,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.06666666666666667,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07142857142857142,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "657d2c1e67b78b21674a065106f8ebbc18121b89",
+      "query_hash": "783906f95498c515f64bcd30831c4dd0cdbfcbca97c07466bbc5ca0cc452ac85",
+      "features": [
+        0.012626262626262624,
+        0.0,
+        0.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/application.py",
+      "alternate": "sphinx/theming.py",
+      "valid": true,
+      "index_seconds": 0.08440499985590577,
+      "input": 166,
+      "output": 2,
+      "seconds": 0.21097769984044135,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "6d113dc7881ffc848b55ba85cd48695458917ecc",
+      "query_hash": "99e01f33c148cb95f83141062bb7beee2b30c277f584703d7eebe4b06517d4c3",
+      "features": [
+        0.021998834498834552,
+        0.0,
+        0.0,
+        1.0,
+        1.0986122886681098
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/__init__.py",
+      "alternate": "sphinx/__init__.py",
+      "valid": true,
+      "index_seconds": 0.07560350000858307,
+      "input": 113,
+      "output": 2,
+      "seconds": 0.17001080000773072,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "2e607065de42b880d39671dc7fdc04f5fee3dbc5",
+      "query_hash": "b400ca5abe809a1e7ece134b48807471fc571c4fec193ce556f05225d748aae0",
+      "features": [
+        0.03554778554778554,
+        1.0,
+        1.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "sphinx/application.py"
+      ],
+      "base": "sphinx/application.py",
+      "alternate": "sphinx/application.py",
+      "valid": true,
+      "index_seconds": 0.09261119994334877,
+      "input": 165,
+      "output": 2,
+      "seconds": 0.21792159997858107,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "684ed565022eed53d50092678905201a04f461d9",
+      "query_hash": "78feb53eca3f5d2142324b0fb29cb87191b964759af815215fa9a705b1fe242b",
+      "features": [
+        0.02913752913752915,
+        1.0,
+        1.0,
+        1.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/__init__.py",
+      "alternate": "sphinx/application.py",
+      "valid": true,
+      "index_seconds": 0.09780089999549091,
+      "input": 155,
+      "output": 2,
+      "seconds": 0.21788250003010035,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "23cd5d0565dc8d54fe100ccb07f6f25f961f2eb0",
+      "query_hash": "99e01f33c148cb95f83141062bb7beee2b30c277f584703d7eebe4b06517d4c3",
+      "features": [
+        0.021998834498834552,
+        0.0,
+        0.0,
+        1.0,
+        1.0986122886681098
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/__init__.py",
+      "alternate": "sphinx/__init__.py",
+      "valid": true,
+      "index_seconds": 0.08728049998171628,
+      "input": 113,
+      "output": 2,
+      "seconds": 0.11874979990534484,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "78bb5a18436d4d5def5134063f31078b2d39c939",
+      "query_hash": "b8ac6068c757198de05b7b4c3592cf35fd55592f972b95dabdebd25ce5782041",
+      "features": [
+        0.02913752913752915,
+        1.0,
+        1.0,
+        1.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/__init__.py",
+      "alternate": "sphinx/theming.py",
+      "valid": true,
+      "index_seconds": 0.09015569998882711,
+      "input": 154,
+      "output": 2,
+      "seconds": 0.21904899994842708,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "910b368386b5db78d7514b0945d58d20a296497c",
+      "query_hash": "99e01f33c148cb95f83141062bb7beee2b30c277f584703d7eebe4b06517d4c3",
+      "features": [
+        0.021998834498834552,
+        0.0,
+        0.0,
+        1.0,
+        1.0986122886681098
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/__init__.py",
+      "alternate": "sphinx/__init__.py",
+      "valid": true,
+      "index_seconds": 0.08793369983322918,
+      "input": 113,
+      "output": 2,
+      "seconds": 0.1268890998326242,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "db58e42892d6c1027f5acde72241b5e9aa95fceb",
+      "query_hash": "6130cb2a06944492ebe552a81f2290475e903a405518fe66813cb262d99528f1",
+      "features": [
+        0.0522144522144522,
+        1.0,
+        1.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "sphinx/highlighting.py"
+      ],
+      "base": "sphinx/highlighting.py",
+      "alternate": "sphinx/highlighting.py",
+      "valid": true,
+      "index_seconds": 0.0918316999450326,
+      "input": 151,
+      "output": 2,
+      "seconds": 0.1995225001592189,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "0215a73cbfd9326c5fd54160da277112fd6435c9",
+      "query_hash": "4b82c0056b9938f6646af9e5f3cbef8f46c57f55d3e294ddeae9830cb1f6fffe",
+      "features": [
+        0.02913752913752915,
+        1.0,
+        1.0,
+        1.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/__init__.py",
+      "alternate": "sphinx/roles.py",
+      "valid": true,
+      "index_seconds": 0.08221889985725284,
+      "input": 155,
+      "output": 2,
+      "seconds": 0.2081375999841839,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "2d47dd61126e34ee71202d4ea316d2e1679f1d9b",
+      "query_hash": "99e01f33c148cb95f83141062bb7beee2b30c277f584703d7eebe4b06517d4c3",
+      "features": [
+        0.021998834498834552,
+        0.0,
+        0.0,
+        1.0,
+        1.0986122886681098
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/__init__.py",
+      "alternate": "sphinx/__init__.py",
+      "valid": true,
+      "index_seconds": 0.07958949985913932,
+      "input": 113,
+      "output": 2,
+      "seconds": 0.10048530017957091,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "4daa0385d718e15530d0be27b4eb51164c968a49",
+      "query_hash": "1dca585feb36ee6e21addc66d9e6c2caab7b48ca53d33c12b9a8a7ce1f210b83",
+      "features": [
+        0.00874125874125875,
+        1.0,
+        1.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "sphinx/__init__.py",
+        "sphinx/deprecation.py"
+      ],
+      "base": "sphinx/deprecation.py",
+      "alternate": "sphinx/deprecation.py",
+      "valid": true,
+      "index_seconds": 0.08265100000426173,
+      "input": 146,
+      "output": 2,
+      "seconds": 0.19369749980978668,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "8b23ca0a760048220078c753506c3907dbec14b4",
+      "query_hash": "befbea88843f73a1494bad3321583eaa84466d3db0c1e21c5ff801890c258cac",
+      "features": [
+        0.022727272727272707,
+        1.0,
+        1.0,
+        1.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/application.py",
+      "alternate": "sphinx/application.py",
+      "valid": true,
+      "index_seconds": 0.19169610016979277,
+      "input": 151,
+      "output": 2,
+      "seconds": 0.24791220016777515,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "0b617f8881f2acc48215aeafc4464015a099357e",
+      "query_hash": "a7a24a5eacbf48aa05770a52498feefceb47e3555e1f948f129d03caee891f63",
+      "features": [
+        0.041958041958041925,
+        1.0,
+        1.0,
+        1.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/__init__.py",
+      "alternate": "sphinx/application.py",
+      "valid": true,
+      "index_seconds": 0.08421840006485581,
+      "input": 139,
+      "output": 2,
+      "seconds": 0.1872304999269545,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "f96e8f1b1971bbab53477f77ec0eda53babd0156",
+      "query_hash": "ded02ee650004955fa1417cb070e48f74e1aabaef00dcecdd6cd3d042d2f196e",
+      "features": [
+        0.02930402930402931,
+        0.0,
+        1.0,
+        0.0,
+        1.791759469228055
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/config.py",
+      "alternate": "sphinx/config.py",
+      "valid": true,
+      "index_seconds": 0.0751596000045538,
+      "input": 125,
+      "output": 2,
+      "seconds": 0.17330030002631247,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.058823529411764705,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.058823529411764705,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.058823529411764705,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "4d88472f2679301d406c1099864d5eaae92c9594",
+      "query_hash": "6e93b1af0e81a021d5a6e0da9fe7f532c37ea0a665e4363f65c04866f34627cf",
+      "features": [
+        0.015151515151515166,
+        1.0,
+        1.0,
+        0.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/addnodes.py",
+      "alternate": "sphinx/addnodes.py",
+      "valid": true,
+      "index_seconds": 0.08637949987314641,
+      "input": 155,
+      "output": 2,
+      "seconds": 0.1999520999379456,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0625,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.058823529411764705,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.058823529411764705,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "1c2defd607c72a05182374eca45e989bd32bb662",
+      "query_hash": "5d2db13df0525b1cead7437e95199b22c69d117ed109ce3b73c72aa76c871bb4",
+      "features": [
+        0.024080086580086646,
+        1.0,
+        1.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/config.py",
+      "alternate": "sphinx/config.py",
+      "valid": true,
+      "index_seconds": 0.07627029996365309,
+      "input": 128,
+      "output": 2,
+      "seconds": 0.17847740021534264,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05555555555555555,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05555555555555555,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05555555555555555,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "44346bb79c889383e8e0dac860b70f9483f6c293",
+      "query_hash": "2890cd3ec5c61979955f9593427a523858c6aa4621da4c8f505856aaf26f74fc",
+      "features": [
+        0.00959595959595963,
+        1.0,
+        1.0,
+        0.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/roles.py",
+      "alternate": "sphinx/registry.py",
+      "valid": true,
+      "index_seconds": 0.10701280017383397,
+      "input": 119,
+      "output": 2,
+      "seconds": 0.19467969983816147,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07142857142857142,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07142857142857142,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "13d2899666c9e492809adb690b9a66f7f7064ce6",
+      "query_hash": "05fb59c2a2325a99dfec71c3e68246824c289edaf88c9829282a60b48adfd74c",
+      "features": [
+        0.0318181818181818,
+        1.0,
+        1.0,
+        0.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "sphinx/application.py"
+      ],
+      "base": "sphinx/application.py",
+      "alternate": "sphinx/application.py",
+      "valid": true,
+      "index_seconds": 0.08619760000146925,
+      "input": 181,
+      "output": 2,
+      "seconds": 0.24707070016302168,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "ee96ef304265d9969488f7bcd09b37826ac7c43c",
+      "query_hash": "58f91419db9f646fce77f8661c2326e0df866cd554481b957a404271c6c15abf",
+      "features": [
+        0.022727272727272707,
+        1.0,
+        1.0,
+        1.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/__init__.py",
+      "alternate": "sphinx/__init__.py",
+      "valid": true,
+      "index_seconds": 0.08836810011416674,
+      "input": 143,
+      "output": 2,
+      "seconds": 0.1881598997861147,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "5739a9d58d2e5005259718d615d4c8ec3971173a",
+      "query_hash": "99e01f33c148cb95f83141062bb7beee2b30c277f584703d7eebe4b06517d4c3",
+      "features": [
+        0.021998834498834552,
+        0.0,
+        0.0,
+        1.0,
+        1.0986122886681098
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/__init__.py",
+      "alternate": "sphinx/__init__.py",
+      "valid": true,
+      "index_seconds": 0.06929050013422966,
+      "input": 113,
+      "output": 2,
+      "seconds": 0.27784420014359057,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "847ad0c991e21db9daa02fec09acbd456f353300",
+      "query_hash": "a7aab321910b085ead1f48c792892f3e226db024f42395525f4a24892ac676d0",
+      "features": [
+        0.034632034632034625,
+        1.0,
+        1.0,
+        1.0,
+        1.9459101490553132
+      ],
+      "gold": [
+        "sphinx/__init__.py"
+      ],
+      "base": "sphinx/__init__.py",
+      "alternate": "sphinx/addnodes.py",
+      "valid": true,
+      "index_seconds": 0.00952499988488853,
+      "input": 153,
+      "output": 2,
+      "seconds": 0.2023483000230044,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "policies": {
+      "zero": {
+        "calls": 0,
+        "correct": 27,
+        "next_hits": 14,
+        "combined": 30.5,
+        "gains": 0,
+        "harms": 0,
+        "input": 0,
+        "output": 0,
+        "seconds": 0,
+        "tokens": 0,
+        "net_vs_zero": 0.0,
+        "expected_uniform_net": -0.0
+      },
+      "all": {
+        "calls": 45,
+        "correct": 20,
+        "next_hits": 8,
+        "combined": 22.0,
+        "gains": 1,
+        "harms": 8,
+        "input": 6383,
+        "output": 90,
+        "seconds": 9.70702930050902,
+        "tokens": 6473,
+        "net_vs_zero": -8.294599999999999,
+        "expected_uniform_net": -8.294599999999999
+      },
+      "earliest": {
+        "calls": 15,
+        "correct": 25,
+        "next_hits": 12,
+        "combined": 28.0,
+        "gains": 1,
+        "harms": 3,
+        "input": 2100,
+        "output": 30,
+        "seconds": 3.6341894005890936,
+        "tokens": 2130,
+        "net_vs_zero": -2.426,
+        "expected_uniform_net": -2.7648666666666664
+      },
+      "random": {
+        "calls": 15,
+        "correct": 22,
+        "next_hits": 10,
+        "combined": 24.5,
+        "gains": 0,
+        "harms": 5,
+        "input": 2091,
+        "output": 30,
+        "seconds": 2.922235399717465,
+        "tokens": 2121,
+        "net_vs_zero": -5.4242,
+        "expected_uniform_net": -2.7648666666666664
+      },
+      "low_margin_exact": {
+        "calls": 15,
+        "correct": 26,
+        "next_hits": 14,
+        "combined": 29.5,
+        "gains": 1,
+        "harms": 2,
+        "input": 2044,
+        "output": 30,
+        "seconds": 3.557152600027621,
+        "tokens": 2074,
+        "net_vs_zero": -1.4148,
+        "expected_uniform_net": -2.7648666666666664
+      },
+      "low_margin_optional": {
+        "calls": 14,
+        "correct": 26,
+        "next_hits": 14,
+        "combined": 29.5,
+        "gains": 1,
+        "harms": 2,
+        "input": 1912,
+        "output": 28,
+        "seconds": 3.048964399844408,
+        "tokens": 1940,
+        "net_vs_zero": -1.388,
+        "expected_uniform_net": -2.580542222222222
+      },
+      "exact_online": {
+        "calls": 15,
+        "correct": 25,
+        "next_hits": 13,
+        "combined": 28.25,
+        "gains": 1,
+        "harms": 3,
+        "input": 2146,
+        "output": 30,
+        "seconds": 3.688200700795278,
+        "tokens": 2176,
+        "net_vs_zero": -2.4352,
+        "expected_uniform_net": -2.7648666666666664
+      },
+      "unpriced": {
+        "calls": 1,
+        "correct": 26,
+        "next_hits": 15,
+        "combined": 29.75,
+        "gains": 0,
+        "harms": 1,
+        "input": 143,
+        "output": 2,
+        "seconds": 0.2674398999661207,
+        "tokens": 145,
+        "net_vs_zero": -1.029,
+        "expected_uniform_net": -0.18432444444444443
+      },
+      "uncalibrated": {
+        "calls": 15,
+        "correct": 25,
+        "next_hits": 13,
+        "combined": 28.25,
+        "gains": 1,
+        "harms": 3,
+        "input": 2088,
+        "output": 30,
+        "seconds": 3.583784800488502,
+        "tokens": 2118,
+        "net_vs_zero": -2.4236,
+        "expected_uniform_net": -2.7648666666666664
+      },
+      "priced": {
+        "calls": 0,
+        "correct": 27,
+        "next_hits": 14,
+        "combined": 30.5,
+        "gains": 0,
+        "harms": 0,
+        "input": 0,
+        "output": 0,
+        "seconds": 0,
+        "tokens": 0,
+        "net_vs_zero": 0.0,
+        "expected_uniform_net": -0.0
+      }
+    },
+    "schedules": {
+      "zero": [],
+      "all": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "earliest": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "random": [
+        17,
+        7,
+        32,
+        30,
+        36,
+        11,
+        29,
+        19,
+        4,
+        31,
+        25,
+        33,
+        42,
+        12,
+        14
+      ],
+      "low_margin_exact": [
+        2,
+        12,
+        21,
+        19,
+        20,
+        11,
+        3,
+        8,
+        23,
+        1,
+        34,
+        14,
+        40,
+        6,
+        0
+      ],
+      "low_margin_optional": [
+        1,
+        2,
+        3,
+        6,
+        8,
+        11,
+        12,
+        14,
+        19,
+        20,
+        21,
+        23,
+        34,
+        40
+      ],
+      "exact_online": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        19,
+        21,
+        22
+      ],
+      "unpriced": [
+        12
+      ],
+      "uncalibrated": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        17,
+        19
+      ],
+      "priced": []
+    },
+    "brier": {
+      "gain": {
+        "raw": 0.05120757481117802,
+        "calibrated": 0.022214648227832267,
+        "events": 1
+      },
+      "harm": {
+        "raw": 0.16476995045613196,
+        "calibrated": 0.16792899951471119,
+        "events": 8
+      }
+    },
+    "invalid": 0,
+    "token_mae": 15.633420911367137
+  }
+}

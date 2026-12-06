@@ -1,0 +1,3812 @@
+{
+  "repo": "rich",
+  "head": "43d3b04725ab9731727fb1126e35980c62f32377",
+  "rows": [
+    {
+      "sha": "aa5edf59292ef25c14142a1f0f0fa37335b3c0d8",
+      "query_hash": "ed8b83b74ab98227b815c7d7fc1549e631757c386bf3432abfff9ecb36673c28",
+      "features": [
+        0.0688200688200688,
+        1.0,
+        1.0,
+        1.0,
+        2.4849066497880004
+      ],
+      "gold": [
+        "rich/progress.py"
+      ],
+      "base": "rich/progress.py",
+      "alternate": "rich/progress.py",
+      "valid": true,
+      "index_seconds": 4.060724699869752,
+      "input": 146,
+      "output": 2,
+      "seconds": 9.482336199842393,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "8b4f352c43a969a0ab680ece199224bb97549d14",
+      "query_hash": "2405f8cc3fbad9f6d0b543546142d69af3509cdad8fa0a7bec41ea988c368fec",
+      "features": [
+        0.019480519480519487,
+        0.0,
+        0.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/__main__.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/_export_format.py",
+      "valid": true,
+      "index_seconds": 0.10438959999009967,
+      "input": 146,
+      "output": 2,
+      "seconds": 0.20529309986159205,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.02564102564102564,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "9655778e17411e9382050375d5922bf8f2ebad3e",
+      "query_hash": "5ea15cd459ba2b07b3c5c29fec22a3ca5a3898a936966b3c6aab267819ec10e3",
+      "features": [
+        0.03208556149732625,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/console.py"
+      ],
+      "base": "rich/__main__.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.10635729995556176,
+      "input": 135,
+      "output": 2,
+      "seconds": 0.17996179987676442,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "42c0ecf3ac6286d97731b1e86fd622933077b548",
+      "query_hash": "be679c873d708c37297583e55bbe5d766607c368a5cffca3e8a461d54d1e333d",
+      "features": [
+        0.028807814992025532,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/syntax.py"
+      ],
+      "base": "rich/__main__.py",
+      "alternate": "rich/__main__.py",
+      "valid": true,
+      "index_seconds": 0.12001279997639358,
+      "input": 135,
+      "output": 2,
+      "seconds": 0.22913319990038872,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "30ba2973a6d8b80d5e378e8ae5f9b1e536c592c9",
+      "query_hash": "8be25bacf91ece15216ada846ff371b364151daa23c83505cc5379b0995c6a7c",
+      "features": [
+        0.010256410256410248,
+        0.0,
+        1.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "rich/console.py"
+      ],
+      "base": "rich/syntax.py",
+      "alternate": "rich/syntax.py",
+      "valid": true,
+      "index_seconds": 0.09212410007603467,
+      "input": 122,
+      "output": 2,
+      "seconds": 0.18003239994868636,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "c881a2a5d8ffc3208aa27a3293d7a6027c0b32e0",
+      "query_hash": "2464f09f2f1dd466cd47ab4927501f3e261bec221d60db4f0b5f40a8f8161b7f",
+      "features": [
+        0.013257575757575718,
+        0.0,
+        0.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "rich/traceback.py"
+      ],
+      "base": "rich/traceback.py",
+      "alternate": "rich/progress.py",
+      "valid": true,
+      "index_seconds": 0.09513929998502135,
+      "input": 128,
+      "output": 2,
+      "seconds": 0.19033879996277392,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "bbbee7220a790817b34a28732e68ad2989d3374a",
+      "query_hash": "4004230fc1331d476da2f0086b1d094b730dfdb52b4687d75a7dc057116fa934",
+      "features": [
+        0.002081252081252094,
+        0.0,
+        1.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/__init__.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/logging.py",
+      "valid": true,
+      "index_seconds": 0.10222210013307631,
+      "input": 136,
+      "output": 2,
+      "seconds": 0.17694319994188845,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0625,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.014925373134328358,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.015625,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.015151515151515152,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.030303030303030304,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.03333333333333333,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.02127659574468085,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "3cbc19201eb41f469c75330a6187d310cb3b2531",
+      "query_hash": "9da897f17b11bbc847c69c0e02860c7bbce9dbb700a220865e3d0b19f8f9ffde",
+      "features": [
+        0.026806526806526787,
+        0.0,
+        0.0,
+        1.0,
+        2.6390573296152584
+      ],
+      "gold": [
+        "rich/__init__.py"
+      ],
+      "base": "rich/__init__.py",
+      "alternate": "rich/json.py",
+      "valid": true,
+      "index_seconds": 0.11042880010791123,
+      "input": 163,
+      "output": 2,
+      "seconds": 0.20350080006755888,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "3e33def25df56e5f4d4c82c84bb54139eb667337",
+      "query_hash": "4646d74810b674637c99879005cc63b50abf331a8debe0b15ec2c9ec0e22c306",
+      "features": [
+        0.029536253220463743,
+        0.0,
+        0.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/markdown.py"
+      ],
+      "base": "rich/markdown.py",
+      "alternate": "rich/markdown.py",
+      "valid": true,
+      "index_seconds": 0.09451720002107322,
+      "input": 134,
+      "output": 2,
+      "seconds": 0.19185790000483394,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "8b3f3af1d22d9d5ae9131ce4bae27655d5e8bb48",
+      "query_hash": "2520630a919c65ba9b4fad99526b7b1178013d9acfbdcde14cca50dc81fb1f38",
+      "features": [
+        0.006721056721056717,
+        0.0,
+        0.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "rich/pretty.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/traceback.py",
+      "valid": true,
+      "index_seconds": 0.08523049997165799,
+      "input": 132,
+      "output": 2,
+      "seconds": 0.15148860006593168,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.02,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.04,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "73a285c8ca0bcee0605cb01d33c8f3ff84ad8f46",
+      "query_hash": "6f09efaff47b76103244bbd654ab1ba243a65471bb71c1452e23bb6d39978a98",
+      "features": [
+        0.06954156954156954,
+        0.0,
+        1.0,
+        0.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "rich/ansi.py",
+        "rich/filesize.py",
+        "rich/traceback.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.11542379995808005,
+      "input": 126,
+      "output": 2,
+      "seconds": 0.17738000000827014,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.06666666666666667,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.06666666666666667,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0625,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "bfea226da7baddd3c5e31c9f0c0d2f2ca45e4c7c",
+      "query_hash": "102834b882fca6d8435c338de6627fe4698fb5caf56ede14035d91ce20168f82",
+      "features": [
+        0.044507575757575746,
+        0.0,
+        0.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/markdown.py"
+      ],
+      "base": "rich/markdown.py",
+      "alternate": "rich/_export_format.py",
+      "valid": true,
+      "index_seconds": 0.24503349978476763,
+      "input": 134,
+      "output": 2,
+      "seconds": 0.23529290012083948,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "4200f51d92b146556bf5e4b42468377f8d87365e",
+      "query_hash": "51eaefe57ce1ab51ed734a5954474307eda4a002870dffe1deae0108b92e2b73",
+      "features": [
+        0.022727272727272707,
+        1.0,
+        1.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "rich/console.py"
+      ],
+      "base": "rich/_export_format.py",
+      "alternate": "rich/_export_format.py",
+      "valid": true,
+      "index_seconds": 0.114042499801144,
+      "input": 134,
+      "output": 2,
+      "seconds": 0.20675330003723502,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "28a05fa17721a20df55dae160bede89ff5873d7e",
+      "query_hash": "58905b26d7822d2637a588f62b074719ee07ec054fbf560263a5af878f01fcab",
+      "features": [
+        0.05986333927510398,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/layout.py"
+      ],
+      "base": "rich/layout.py",
+      "alternate": "rich/layout.py",
+      "valid": true,
+      "index_seconds": 0.1206123000010848,
+      "input": 131,
+      "output": 2,
+      "seconds": 0.19925969978794456,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "f0d84355f38ff952377f2d0efe92e32164cdbb10",
+      "query_hash": "c4b797e41c1d763c592b6b17e63f2b8a74425fe3fc6a52630d566efd23b6c7a2",
+      "features": [
+        0.040404040404040414,
+        1.0,
+        1.0,
+        0.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "rich/console.py",
+        "rich/style.py"
+      ],
+      "base": "rich/_export_format.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.10577569995075464,
+      "input": 170,
+      "output": 2,
+      "seconds": 0.2159157998394221,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "0099f505c3dbf316e03afcf16f05dc4a86d172a2",
+      "query_hash": "aa93b7b1675563cd6d3eec6ba0207f2e3b31b423d2a5fc6e8eeb9b4069e61357",
+      "features": [
+        0.04585326953748009,
+        0.0,
+        1.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "rich/__init__.py",
+        "rich/console.py",
+        "rich/json.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.18257849989458919,
+      "input": 139,
+      "output": 2,
+      "seconds": 0.1958165999967605,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.6666666666666666,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "119d541c745971e6257899ab21b878997eb82e26",
+      "query_hash": "c82e07fc4a11e34019252f277207232923d117fd77b2cdc24bf819800d4b4ab3",
+      "features": [
+        0.028409090909090884,
+        0.0,
+        1.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/console.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/_export_format.py",
+      "valid": true,
+      "index_seconds": 0.27161990012973547,
+      "input": 127,
+      "output": 2,
+      "seconds": 0.16716290009208024,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "221b280f29788b2a87ccf0028080a96c08e27db8",
+      "query_hash": "6bf08bf8255e23a6ab0ad4d5657980fb62cedf4b02b85dd23ad21ae206b83ba9",
+      "features": [
+        0.02590685176892077,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/panel.py",
+        "rich/text.py"
+      ],
+      "base": "rich/__main__.py",
+      "alternate": "rich/__main__.py",
+      "valid": true,
+      "index_seconds": 0.13170580007135868,
+      "input": 136,
+      "output": 2,
+      "seconds": 0.18210309999994934,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "83f77af7ad427ca07fd4fdd8cb9ee5e3d0e5238f",
+      "query_hash": "3943a7b17e8fa8ff4ee4a292bdee7a216f5fede180dafc479f2aa6ba9d987c9b",
+      "features": [
+        0.005518990813108443,
+        0.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/table.py"
+      ],
+      "base": "rich/__main__.py",
+      "alternate": "rich/table.py",
+      "valid": true,
+      "index_seconds": 0.21333269984461367,
+      "input": 130,
+      "output": 2,
+      "seconds": 0.17675920017063618,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.022727272727272728,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "e23ca4d1fd11ca2da3d68a30e53dc370d5163a94",
+      "query_hash": "d8975009471655c77040c0f2305943ccdc5d30fdf98d9603d7705b6342c4ffec",
+      "features": [
+        0.005861288469984127,
+        1.0,
+        1.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/syntax.py"
+      ],
+      "base": "rich/__main__.py",
+      "alternate": "rich/syntax.py",
+      "valid": true,
+      "index_seconds": 0.10893389978446066,
+      "input": 140,
+      "output": 2,
+      "seconds": 0.1859963999595493,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "234d1eaa2a430c7a5766890e3bec13befca6dbc4",
+      "query_hash": "373f8f2f2304e644121fd2ea9d9e3c2b6239ee1f5d08cf2565667d4a78fcf505",
+      "features": [
+        0.06414553188746741,
+        0.0,
+        0.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/_null_file.py",
+        "rich/highlighter.py",
+        "rich/rule.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/_emoji_codes.py",
+      "valid": true,
+      "index_seconds": 0.10957180010154843,
+      "input": 127,
+      "output": 2,
+      "seconds": 0.1866037999279797,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.04,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.03333333333333333,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.02857142857142857,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.027777777777777776,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.023809523809523808,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.02631578947368421,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.025,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "594c06e5fc4d8872b6c9eb2d4f0260ac13fb0967",
+      "query_hash": "0d06ece85c842b662fd2d9312c27dea135e290aea34796ad0ae4f0e829984350",
+      "features": [
+        0.028409090909090884,
+        0.0,
+        0.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/pretty.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/highlighter.py",
+      "valid": true,
+      "index_seconds": 0.23979060002602637,
+      "input": 135,
+      "output": 2,
+      "seconds": 0.19594010012224317,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.02040816326530612,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07142857142857142,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.037037037037037035,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "ec07c3caca51766511fa0bc34a1e4bed6e7bd4a0",
+      "query_hash": "42dd374b3ad8530fb62894e477ce7a196aad60d159261514b6d63b00ab6f4398",
+      "features": [
+        0.02106227106227107,
+        0.0,
+        0.0,
+        1.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "rich/spinner.py"
+      ],
+      "base": "rich/spinner.py",
+      "alternate": "rich/_inspect.py",
+      "valid": true,
+      "index_seconds": 0.15289040002971888,
+      "input": 132,
+      "output": 2,
+      "seconds": 0.18165790010243654,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "5baaf5088e8e7cf255fc87ec98c4416be6b0b5b7",
+      "query_hash": "7333b3f5eded1760ee9772aa5ad6715c41e23573cc8d413273992c0a7611377c",
+      "features": [
+        0.03346653346653347,
+        0.0,
+        1.0,
+        1.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "rich/pretty.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.08958829985931516,
+      "input": 125,
+      "output": 2,
+      "seconds": 0.16964420001022518,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.020833333333333332,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.041666666666666664,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "9c0f164f8bbb8811f6e3ef8a69ac77c5e4464f36",
+      "query_hash": "113d7510c1a9e9a3c2f8e3940fff82525c99543bc49c5e21b15a1d81d89b8e75",
+      "features": [
+        0.04944178628389154,
+        0.0,
+        0.0,
+        1.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "rich/console.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.08807360008358955,
+      "input": 134,
+      "output": 2,
+      "seconds": 0.18014009995386004,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "73c58a3777774032866b7fe87cc7a214785811fc",
+      "query_hash": "43294cccdef952d2022e8a294adcad71316cca217f9821ef766645ef7e74f265",
+      "features": [
+        0.005244755244755234,
+        0.0,
+        0.0,
+        0.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "rich/file_proxy.py"
+      ],
+      "base": "rich/_fileno.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.1432501000817865,
+      "input": 135,
+      "output": 2,
+      "seconds": 0.17983520007692277,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.02702702702702703,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.02127659574468085,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.018867924528301886,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.018867924528301886,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.02,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.020833333333333332,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.018867924528301886,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "2ab480dd530ddb5e61ab66400c09b46d7c4cdab2",
+      "query_hash": "7b0399efbeb62b0c02af5e22cabd05641657b8f12e447634e1dce7b1db319a53",
+      "features": [
+        0.00822829131652661,
+        0.0,
+        1.0,
+        0.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "rich/pretty.py",
+        "rich/traceback.py"
+      ],
+      "base": "rich/traceback.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.08058429998345673,
+      "input": 139,
+      "output": 2,
+      "seconds": 0.22471780003979802,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "9e6157c623b7bb0e3971a2b54d4c149a926ab978",
+      "query_hash": "d251351b016aedb3c474174bab581e8d7c3e20e3ac27379ded835162459c1d0e",
+      "features": [
+        0.0075757575757576245,
+        0.0,
+        1.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/_export_format.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/logging.py",
+      "valid": true,
+      "index_seconds": 0.18021430005319417,
+      "input": 136,
+      "output": 2,
+      "seconds": 0.20996160013601184,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.012987012987012988,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.012987012987012988,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.012987012987012988,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.030303030303030304,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "58d4e4f683aaef28c1e4fd3908f7e22b28ab7560",
+      "query_hash": "1cf8ff2fef19865f08607c96c2ed63f35d0d2b8c14679f38b4a0d453657fdd5c",
+      "features": [
+        0.07650595019016071,
+        1.0,
+        1.0,
+        1.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "rich/progress.py"
+      ],
+      "base": "rich/progress.py",
+      "alternate": "rich/progress.py",
+      "valid": true,
+      "index_seconds": 0.10846360004507005,
+      "input": 133,
+      "output": 2,
+      "seconds": 0.22147869993932545,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "59303577618eec9f49f2285f3c406c1dea0dba1d",
+      "query_hash": "da2b81223f00e5e8daa9c0bdf4f25902542e0e3c6ab0c7bde8674bc3b9c853b3",
+      "features": [
+        0.06911421911421911,
+        0.0,
+        1.0,
+        1.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "rich/color.py",
+        "rich/console.py",
+        "rich/file_proxy.py",
+        "rich/json.py",
+        "rich/markdown.py",
+        "rich/progress.py",
+        "rich/repr.py",
+        "rich/segment.py",
+        "rich/syntax.py",
+        "rich/text.py",
+        "rich/traceback.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.08553020004183054,
+      "input": 128,
+      "output": 2,
+      "seconds": 0.18535010004416108,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.18181818181818182,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.09090909090909091,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.09090909090909091,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.09090909090909091,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.09090909090909091,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.2727272727272727,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.09090909090909091,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "987c6e66abdfb04902930d1443295b998a0261d7",
+      "query_hash": "b0fbaf8393abcc1fe406e715579dbf795ca15e4d966b47fcaabe67d018a6a5ca",
+      "features": [
+        0.005726729410939907,
+        0.0,
+        0.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/pretty.py"
+      ],
+      "base": "rich/pretty.py",
+      "alternate": "rich/pretty.py",
+      "valid": true,
+      "index_seconds": 0.7346077000256628,
+      "input": 130,
+      "output": 2,
+      "seconds": 0.1818129001185298,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "7601290c3a2f574fa29763ed5a615767494f5013",
+      "query_hash": "50417b438479a45f7ec86d7f9f8b9d2e0ad5c3e9d928f13d7aacb2dfddf0bab5",
+      "features": [
+        0.024975024975024962,
+        0.0,
+        0.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/console.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.11707260017283261,
+      "input": 129,
+      "output": 2,
+      "seconds": 0.18481180001981556,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "4bc4437d1b929ee2a0f663be236940435eee31c9",
+      "query_hash": "32b1873732fca0e303209ec8c3f109ddedcb62ebca044d17766bd7ba3d019fb6",
+      "features": [
+        0.0067099567099567214,
+        0.0,
+        0.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/segment.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.1075951000675559,
+      "input": 128,
+      "output": 2,
+      "seconds": 0.22671979991719127,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "b7ac6bb73dd7e6d42063bd0b4434322763b460c2",
+      "query_hash": "ade7dca313be7092dcd763de4e5a72afe6072708a3c6a357bb315ad9183f4dd8",
+      "features": [
+        0.0068473193473193306,
+        0.0,
+        0.0,
+        0.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "rich/traceback.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/jupyter.py",
+      "valid": true,
+      "index_seconds": 0.143615199951455,
+      "input": 137,
+      "output": 2,
+      "seconds": 0.20087729999795556,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "9d4a1f302bc7e4a3e25872646fa43fed3817b554",
+      "query_hash": "f055143b12ad47521d357d8e44e630a59739ebcbdcd7e42c51403879996e27b9",
+      "features": [
+        0.08106060606060606,
+        1.0,
+        1.0,
+        1.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "rich/default_styles.py",
+        "rich/markdown.py"
+      ],
+      "base": "rich/markdown.py",
+      "alternate": "rich/markdown.py",
+      "valid": true,
+      "index_seconds": 0.1482626001816243,
+      "input": 136,
+      "output": 2,
+      "seconds": 0.21861810004338622,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.5,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "b2f998712a219c3126bd9dda9a86dd2797152c2e",
+      "query_hash": "8bd5a7129093a449af6e4d937eb4d10df1944c120431b3eb9ac99d3641681865",
+      "features": [
+        0.0130702630702631,
+        0.0,
+        0.0,
+        1.0,
+        2.0794415416798357
+      ],
+      "gold": [
+        "rich/progress.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/progress.py",
+      "valid": true,
+      "index_seconds": 0.19336139992810786,
+      "input": 123,
+      "output": 2,
+      "seconds": 0.19689569994807243,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "9a19862faa4819f024ffe888f8a4c90fb4eefc8f",
+      "query_hash": "34b7b128e9cbe4b41efb2e559c15c22273c25722146f18bf151e4c74d2a2e714",
+      "features": [
+        0.0048109784951889945,
+        0.0,
+        0.0,
+        0.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "rich/theme.py"
+      ],
+      "base": "rich/progress.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.13753310008905828,
+      "input": 137,
+      "output": 2,
+      "seconds": 0.19948489987291396,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.09090909090909091,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "4cf244605e79ffe2ffa485ebb18caf1fce2afc2b",
+      "query_hash": "afa51b9767d49c0edf8d4b84f2d594a71fac572c3637c7b4e74db6441781316a",
+      "features": [
+        0.007738095238095211,
+        0.0,
+        0.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/color.py"
+      ],
+      "base": "rich/_export_format.py",
+      "alternate": "rich/color.py",
+      "valid": true,
+      "index_seconds": 0.12121089990250766,
+      "input": 131,
+      "output": 2,
+      "seconds": 0.21824990003369749,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.125,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "cba485f6c4bd181756ae944f032e942902d698ee",
+      "query_hash": "c0bdd440205958a2582b22a93cc60c781bfebe5cbc3e65d4030485dc7e2c4fa2",
+      "features": [
+        0.010256410256410275,
+        1.0,
+        0.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/pretty.py"
+      ],
+      "base": "rich/pretty.py",
+      "alternate": "rich/__main__.py",
+      "valid": true,
+      "index_seconds": 0.15541150001809,
+      "input": 138,
+      "output": 2,
+      "seconds": 0.22519499994814396,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "6c86f0e2b46c434bd559b9deb84b88a273e19bb0",
+      "query_hash": "bd3fbd19662e7543f1b0b345dc7acbfde1ddc03ccfc8b8b9e0c779472c1eaf75",
+      "features": [
+        0.04356060606060608,
+        1.0,
+        1.0,
+        1.0,
+        1.3862943611198906
+      ],
+      "gold": [
+        "rich/segment.py"
+      ],
+      "base": "rich/markdown.py",
+      "alternate": "rich/markdown.py",
+      "valid": true,
+      "index_seconds": 0.12095400015823543,
+      "input": 111,
+      "output": 2,
+      "seconds": 0.21782090002670884,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.038461538461538464,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05555555555555555,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.041666666666666664,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05555555555555555,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.05555555555555555,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "634a3f6184a896953cebcd8dcb3dc2c89480c9da",
+      "query_hash": "1d8e4b1e37ecb047e30a9cbe077eea271fd08950cc50197e509b13bc9a1c41aa",
+      "features": [
+        0.0043290043290042934,
+        1.0,
+        0.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/align.py"
+      ],
+      "base": "rich/logging.py",
+      "alternate": "rich/logging.py",
+      "valid": true,
+      "index_seconds": 0.12652299995534122,
+      "input": 136,
+      "output": 2,
+      "seconds": 0.2135103999171406,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.01639344262295082,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.01818181818181818,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.0196078431372549,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.01818181818181818,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.015625,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.015625,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.016129032258064516,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "13e238b97d33c7448329414856505fa50bb441e0",
+      "query_hash": "6669af37ed7d450dd382858aa3076695b26956158a8accb56a2208ba5996b1fd",
+      "features": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        2.3978952727983707
+      ],
+      "gold": [
+        "rich/pretty.py"
+      ],
+      "base": "rich/syntax.py",
+      "alternate": "rich/syntax.py",
+      "valid": true,
+      "index_seconds": 0.1724411000031978,
+      "input": 134,
+      "output": 2,
+      "seconds": 0.1942674999590963,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.034482758620689655,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.04,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.04,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.16666666666666666,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.08333333333333333,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "3273ea833f9230018fb166c7273b7cd63ac66b4d",
+      "query_hash": "fae9d49b8f1979120c2d6ad4406e4bd16f4b08f321ee395850e365fc4e9faadf",
+      "features": [
+        0.040201178132212634,
+        0.0,
+        0.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/cells.py",
+        "rich/segment.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/_cell_widths.py",
+      "valid": true,
+      "index_seconds": 0.1332635001745075,
+      "input": 132,
+      "output": 2,
+      "seconds": 0.22124330000951886,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.023809523809523808,
+          "hit6": 0
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07692307692307693,
+          "hit6": 0
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.038461538461538464,
+          "hit6": 0
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.07142857142857142,
+          "hit6": 0
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.14285714285714285,
+          "hit6": 0
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1,
+          "hit6": 0
+        }
+      }
+    },
+    {
+      "sha": "155bd04b12580aee94b2bc04c46a3856065273a3",
+      "query_hash": "a599d92a8dbf4be8093a6bad48b8b06fe99410875f223a0baf1f0abb739d0e47",
+      "features": [
+        0.01096491228070176,
+        1.0,
+        0.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/_export_format.py"
+      ],
+      "base": "rich/_export_format.py",
+      "alternate": "rich/_export_format.py",
+      "valid": true,
+      "index_seconds": 0.26845610002055764,
+      "input": 129,
+      "output": 2,
+      "seconds": 0.2268708001356572,
+      "arms": {
+        "history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.1111111111111111,
+          "hit6": 0
+        },
+        "whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "f2ca04cc5caa100feb44efbd3520eedaf2cafdb1",
+      "query_hash": "eb4cbaae79cca6f803b9e7fbef96988b09ca85cd59c220ad24b00af2a1f93ff4",
+      "features": [
+        0.02064602064602067,
+        0.0,
+        1.0,
+        1.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/console.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.1309096000622958,
+      "input": 139,
+      "output": 2,
+      "seconds": 0.23869980010204017,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "55ba4b081252fd175b5ec77be2720a5d50059fc2",
+      "query_hash": "a185894f0aa5af259a721ddef4253e9a99f227225cb9cf3c9303a0773bed09e2",
+      "features": [
+        0.008175158175158154,
+        0.0,
+        0.0,
+        0.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "rich/traceback.py"
+      ],
+      "base": "rich/progress.py",
+      "alternate": "rich/traceback.py",
+      "valid": true,
+      "index_seconds": 0.14170519984327257,
+      "input": 134,
+      "output": 2,
+      "seconds": 0.2438795999623835,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.2,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "89cd92f4d5f190092ddd634ecec16f13a4a3ee91",
+      "query_hash": "5081b8d149c2f84f112afd8c6e97f37679dac74f187a0fa70425cec7d58d86d9",
+      "features": [
+        0.009823509823509796,
+        0.0,
+        0.0,
+        0.0,
+        2.1972245773362196
+      ],
+      "gold": [
+        "rich/pretty.py"
+      ],
+      "base": "rich/console.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.11959949997253716,
+      "input": 128,
+      "output": 2,
+      "seconds": 0.18179990001954138,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "mrr": 0.25,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 1.0,
+          "mrr": 0.5,
+          "hit6": 1
+        }
+      }
+    },
+    {
+      "sha": "e897cd3909b4d501f8f7c8a9bd7ebc69e3d9e5c7",
+      "query_hash": "f254983ff0263c96796578970dd86c76c560d163852428c204962eab24367fb9",
+      "features": [
+        0.024242424242424288,
+        0.0,
+        0.0,
+        1.0,
+        2.302585092994046
+      ],
+      "gold": [
+        "rich/syntax.py",
+        "rich/text.py",
+        "rich/traceback.py"
+      ],
+      "base": "rich/traceback.py",
+      "alternate": "rich/console.py",
+      "valid": true,
+      "index_seconds": 0.12289160001091659,
+      "input": 139,
+      "output": 2,
+      "seconds": 0.18775979988276958,
+      "arms": {
+        "history": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "whole": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "chunk": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "hit6": 1
+        },
+        "no_history": {
+          "top1": 0,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 0.5,
+          "hit6": 1
+        },
+        "no_chunk": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "no_whole": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        },
+        "fusion": {
+          "top1": 1,
+          "hit3": 1,
+          "recall3": 0.3333333333333333,
+          "mrr": 1.0,
+          "hit6": 1
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "policies": {
+      "zero": {
+        "calls": 0,
+        "correct": 20,
+        "next_hits": 4,
+        "combined": 21.0,
+        "gains": 0,
+        "harms": 0,
+        "input": 0,
+        "output": 0,
+        "seconds": 0,
+        "tokens": 0,
+        "net_vs_zero": 0.0,
+        "expected_uniform_net": -0.0
+      },
+      "all": {
+        "calls": 48,
+        "correct": 19,
+        "next_hits": 5,
+        "combined": 20.25,
+        "gains": 7,
+        "harms": 8,
+        "input": 6439,
+        "output": 96,
+        "seconds": 18.847172799753025,
+        "tokens": 6535,
+        "net_vs_zero": -2.3070000000000004,
+        "expected_uniform_net": -2.3069999999999995
+      },
+      "earliest": {
+        "calls": 16,
+        "correct": 19,
+        "next_hits": 5,
+        "combined": 20.25,
+        "gains": 2,
+        "harms": 3,
+        "input": 2211,
+        "output": 32,
+        "seconds": 12.421304299263284,
+        "tokens": 2243,
+        "net_vs_zero": -1.4485999999999999,
+        "expected_uniform_net": -0.7689999999999998
+      },
+      "random": {
+        "calls": 16,
+        "correct": 21,
+        "next_hits": 4,
+        "combined": 22.0,
+        "gains": 3,
+        "harms": 2,
+        "input": 2151,
+        "output": 32,
+        "seconds": 3.236179100116715,
+        "tokens": 2183,
+        "net_vs_zero": 0.5633999999999999,
+        "expected_uniform_net": -0.7689999999999998
+      },
+      "low_margin_exact": {
+        "calls": 16,
+        "correct": 23,
+        "next_hits": 5,
+        "combined": 24.25,
+        "gains": 4,
+        "harms": 1,
+        "input": 2143,
+        "output": 32,
+        "seconds": 3.166304200189188,
+        "tokens": 2175,
+        "net_vs_zero": 2.565,
+        "expected_uniform_net": -0.7689999999999998
+      },
+      "low_margin_optional": {
+        "calls": 16,
+        "correct": 23,
+        "next_hits": 5,
+        "combined": 24.25,
+        "gains": 4,
+        "harms": 1,
+        "input": 2143,
+        "output": 32,
+        "seconds": 3.166304200189188,
+        "tokens": 2175,
+        "net_vs_zero": 2.565,
+        "expected_uniform_net": -0.7689999999999998
+      },
+      "exact_online": {
+        "calls": 16,
+        "correct": 18,
+        "next_hits": 4,
+        "combined": 19.0,
+        "gains": 2,
+        "harms": 4,
+        "input": 2167,
+        "output": 32,
+        "seconds": 3.059512400534004,
+        "tokens": 2199,
+        "net_vs_zero": -2.4398,
+        "expected_uniform_net": -0.7689999999999998
+      },
+      "unpriced": {
+        "calls": 3,
+        "correct": 20,
+        "next_hits": 4,
+        "combined": 21.0,
+        "gains": 0,
+        "harms": 0,
+        "input": 406,
+        "output": 6,
+        "seconds": 0.5811723000369966,
+        "tokens": 412,
+        "net_vs_zero": -0.0824,
+        "expected_uniform_net": -0.14418749999999997
+      },
+      "uncalibrated": {
+        "calls": 16,
+        "correct": 18,
+        "next_hits": 4,
+        "combined": 19.0,
+        "gains": 2,
+        "harms": 4,
+        "input": 2155,
+        "output": 32,
+        "seconds": 3.0282793005462736,
+        "tokens": 2187,
+        "net_vs_zero": -2.4374000000000002,
+        "expected_uniform_net": -0.7689999999999998
+      },
+      "priced": {
+        "calls": 1,
+        "correct": 20,
+        "next_hits": 4,
+        "combined": 21.0,
+        "gains": 0,
+        "harms": 0,
+        "input": 136,
+        "output": 2,
+        "seconds": 0.17694319994188845,
+        "tokens": 138,
+        "net_vs_zero": -0.027600000000000003,
+        "expected_uniform_net": -0.04806249999999999
+      }
+    },
+    "schedules": {
+      "zero": [],
+      "all": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "earliest": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "random": [
+        17,
+        7,
+        32,
+        30,
+        36,
+        11,
+        29,
+        19,
+        37,
+        4,
+        31,
+        25,
+        33,
+        45,
+        12,
+        28
+      ],
+      "low_margin_exact": [
+        41,
+        6,
+        40,
+        36,
+        25,
+        18,
+        30,
+        19,
+        32,
+        9,
+        33,
+        27,
+        37,
+        45,
+        26,
+        46
+      ],
+      "low_margin_optional": [
+        6,
+        9,
+        18,
+        19,
+        25,
+        26,
+        27,
+        30,
+        32,
+        33,
+        36,
+        37,
+        40,
+        41,
+        45,
+        46
+      ],
+      "exact_online": [
+        1,
+        4,
+        6,
+        7,
+        9,
+        12,
+        16,
+        18,
+        19,
+        22,
+        25,
+        26,
+        27,
+        30,
+        32,
+        33
+      ],
+      "unpriced": [
+        6,
+        27,
+        41
+      ],
+      "uncalibrated": [
+        1,
+        4,
+        6,
+        7,
+        9,
+        12,
+        16,
+        18,
+        19,
+        22,
+        23,
+        25,
+        26,
+        27,
+        30,
+        32
+      ],
+      "priced": [
+        6
+      ]
+    },
+    "brier": {
+      "gain": {
+        "raw": 0.11787200226091384,
+        "calibrated": 0.13837035982285614,
+        "events": 7
+      },
+      "harm": {
+        "raw": 0.19996441864107842,
+        "calibrated": 0.20740820827129378,
+        "events": 8
+      }
+    },
+    "invalid": 0,
+    "token_mae": 18.27080941433756
+  }
+}
