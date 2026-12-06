@@ -2,6 +2,7 @@
 // Usage: node scripts/research_optional_budget.cjs [repository root]
 const fs = require('node:fs');
 const path = require('node:path');
+const crypto = require('node:crypto');
 function audit(rows,replay){
   const n=rows.length, ev=replay.ev, cap=Math.floor(n/3);
   const check=(ok,msg)=>{if(!ok)throw Error(msg)};
@@ -16,7 +17,9 @@ function audit(rows,replay){
   function summarize(ids){
     check(new Set(ids).size===ids.length&&ids.every(i=>Number.isInteger(i)&&i>=0&&i<n),"invalid schedule");
     const gains=ids.filter(i=>rewards[i]===1).length,harms=ids.filter(i=>rewards[i]===-1).length;
-    return {calls:ids.length,correct:base+gains-harms,gains,harms,tokens:ids.reduce((s,i)=>s+rows[i].input+rows[i].output,0),ids};
+    const tokens = ids.reduce((sum, i) => sum + rows[i].input + rows[i].output, 0);
+    check(Number.isSafeInteger(tokens), "token total overflow");
+    return {calls:ids.length,correct:base+gains-harms,gains,harms,tokens,ids};
   }
   function randomExact(k,net){
     // count all equally likely size-k subsets, conditional on observed finite cohort.
@@ -32,6 +35,8 @@ function audit(rows,replay){
   const fixed={};
   for(const name of ["zero","all","random","earliest","margin","batch","sequential","downstream"]){
     const s=summarize(replay.schedules[name]);
+    const required = name === "all" ? n : name === "zero" ? 0 : cap;
+    check(s.calls === required, "incorrect archived budget " + name);
     const ref=replay.policies[name];
     check(s.correct===ref.correct&&s.calls===ref.calls&&s.gains===ref.gains&&s.harms===ref.harms&&s.tokens===ref.input+ref.output,"archive mismatch "+name);
     fixed[name]=s;
@@ -43,7 +48,16 @@ function audit(rows,replay){
   return {n,cap,base,positive_scores:positive.length,cohort_rewards:{gains:rewards.filter(x=>x===1).length,harms:rewards.filter(x=>x===-1).length},fixed,positive_only:quotaFree,clipped_sequential:clipped,nonpositive_sequential:summarize(negativeForced),random_matched_cap:randomExact(cap,fixed.sequential.correct-base),random_matched_positive:randomExact(quotaFree.calls,quotaFree.correct-base),oracle_at_most_cap:base+Math.min(cap,rewards.filter(x=>x===1).length)};
 }
 const root=process.argv[2]||'.';
-const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+const manifest = JSON.parse(fs.readFileSync(path.join(root, 'research/optional_budget_audit/results.json'), 'utf8'));
+function read(p) {
+  const content = fs.readFileSync(path.join(root, p), 'utf8').replace(/\r\n/g, '\n');
+  const header = 'blob ' + Buffer.byteLength(content) + '\0';
+  const blob = crypto.createHash('sha1').update(header).update(content).digest('hex');
+  if (manifest.inputs.find(entry => entry.path === p)?.blob !== blob) {
+    throw Error('Input differs from frozen Git blob: ' + p);
+  }
+  return JSON.parse(content);
+}
 const r=read('research/source_interventions/requests.json');
 const t=read('research/source_interventions/transfer.json');
 const w=read('research/source_interventions/werkzeug.json');
