@@ -9,6 +9,7 @@ from pathlib import Path
 import re
 import secrets
 import shutil
+import socket
 from tempfile import TemporaryDirectory
 from threading import RLock, Thread
 from urllib.request import build_opener, ProxyHandler
@@ -154,9 +155,19 @@ class Desk(Handler):
                 return self.reply(400,{"error":"Check the label, date, selection, model or backup. Refresh pending changes before retrying."})
 
 
+class DeskServer(ThreadingHTTPServer):
+    allow_reuse_address = False
+    allow_reuse_port = False
+
+    def server_bind(self):
+        if hasattr(socket, "SO_EXCLUSIVEADDRUSE"):
+            self.socket.setsockopt(socket.SOL_SOCKET, socket.SO_EXCLUSIVEADDRUSE, 1)
+        super().server_bind()
+
+
 @contextmanager
 def running(root,port=PORT):
-    with ThreadingHTTPServer(("127.0.0.1",port),Desk) as host, TemporaryDirectory() as tmp, lab_server(Path(tmp)/"lab.json",0) as lab:
+    with DeskServer(("127.0.0.1",port),Desk) as host, TemporaryDirectory() as tmp, lab_server(Path(tmp)/"lab.json",0) as lab:
         host.release_desk=True
         host.root=root
         host.store=profile(root)
@@ -180,9 +191,11 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--profile",type=Path,default=DEFAULT)
     parser.add_argument("--no-browser",action="store_true")
+    parser.add_argument("--standalone", action="store_true",
+                        help="Open a desk on an available loopback port for practice without extension or MCP pairing.")
     args=parser.parse_args()
     try:
-        with running(args.profile.resolve()) as host:
+        with running(args.profile.resolve(), 0 if args.standalone else PORT) as host:
             url=f"http://127.0.0.1:{host.server_port}/#{host.desk_key}"
             print("Open this private session link locally:",url,flush=True)
             if not args.no_browser:webbrowser.open(url)

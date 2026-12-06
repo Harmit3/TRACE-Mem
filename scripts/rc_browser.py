@@ -8,8 +8,11 @@ from tempfile import TemporaryDirectory
 from playwright.sync_api import expect,sync_playwright
 
 @contextmanager
-def launch(root,python=sys.executable):
-    proc=subprocess.Popen([str(python),"-m","trace_mem.release","--no-browser","--profile",str(root)],
+def launch(root,python=sys.executable,*,standalone=False):
+    args = [str(python), "-m", "trace_mem.release", "--no-browser", "--profile", str(root)]
+    if standalone:
+        args.append("--standalone")
+    proc=subprocess.Popen(args,
                           stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
     try:
         line=proc.stdout.readline()
@@ -25,7 +28,7 @@ def run(screenshot=None):
         browser=driver.chromium.launch(channel="msedge")
         page=browser.new_page()
         def tab(name):page.locator("nav").get_by_role("button",name=name,exact=True).click()
-        with launch(root) as url:
+        with launch(root, standalone=True) as url:
             page.goto(url)
             expect(page.locator("#connection")).to_contain_text("Protected fictional profile")
             tab("Memory")
@@ -34,7 +37,7 @@ def run(screenshot=None):
             page.locator("[data-op=propose]").click()
             page.get_by_role("button",name="approve",exact=True).click()
             expect(page.locator("#pending")).to_contain_text("No pending")
-        with launch(root) as url:
+        with launch(root, standalone=True) as url:
             page.goto(url)
             expect(page.locator("#connection")).to_contain_text("Protected fictional profile")
             tab("Chat")
