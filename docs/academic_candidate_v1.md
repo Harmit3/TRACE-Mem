@@ -2,7 +2,7 @@
 
 **The experiment you can show is about deciding when an assistant should double-check a change.** Imagine you tell it your office moved, then mention another place you might move next year. Accepting both statements would make the current office wrong. Checking everything costs time. TRACE-Mem tests different ways of spending a fixed number of checks.
 
-The verified source revision is `a86c34494691e43a15bef4cdf60da96226adf029`. This handoff adds documentation to that revision. The separate Memora development branch is optional reading. No model download, account or network is needed for the demo or numerical reproduction with Python installed.
+Use the December 6 submission revision `c7995b4733262be2ceb5b1143cc754ee496c6abf` on main. With Python installed, the extracted demo and numerical reproduction run offline. On a second PC, extract the source ZIP, open the folder containing `README.md`, and start PowerShell in that folder. [Download the pinned source ZIP](https://github.com/Harmit3/TRACE-Mem/archive/c7995b4733262be2ceb5b1143cc754ee496c6abf.zip)
 
 ## Practice the demo in five minutes
 
@@ -45,7 +45,7 @@ $out = Join-Path $env:TEMP ("trace-mem-reproduction-" + [guid]::NewGuid())
 python reproducibility/reproduce.py --output $out
 ~~~
 
-The manuscript numerical checks passed. Independent aggregation code reproduced 27,000 history rows, 2,300 family rows, 230 summaries and 184 paired intervals from archived observations. The full candidate suite passed 227 tests and 36 subtests with one dependency deprecation warning. This is an arithmetic reproduction. Independent replication with new histories is pending.
+On a detached Windows checkout of the December 6 revision, the manuscript numerical checks passed. Independent aggregation code reproduced 27,000 history rows, 2,300 family rows, 230 summaries and 184 paired intervals from archived observations. Under Python 3.14.0 the full suite passed 230 tests and 36 subtests with one dependency deprecation warning. Eight scripted replay checks passed. A live launch from the same revision served the current and historical offices and the archived cohort over loopback. This is an arithmetic reproduction. Independent replication with new histories is pending.
 
 ## What the students still own
 
