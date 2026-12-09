@@ -38,6 +38,12 @@ def test_missing_evidence_including_unverified_empty_inventory():
     assert result([a], {(1, 1)}, limit=2)["total"] is None
 
 
+def test_decimal_sum_keeps_cents_beyond_default_precision():
+    rows = [msg(1, "I paid $99999999999999999999999999999.99 for food."),
+            msg(2, "I paid $0.02 for lunch.")]
+    assert result(rows, {(1, 1), (2, 1)})["total"] == Decimal("100000000000000000000000000000.01")
+
+
 def test_conflicts_and_uncertain_repetitions_abstain():
     a = msg(1, "I paid $5 for lunch, receipt #t.")
     for b in (msg(2, "I paid $9 for lunch, receipt #t."),

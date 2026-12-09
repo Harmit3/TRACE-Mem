@@ -1,7 +1,7 @@
 """Experimental exact sums over source-attributed, single-user event records."""
 from dataclasses import dataclass
 from datetime import date, timedelta
-from decimal import Decimal
+from decimal import Decimal, localcontext
 import json
 import re
 
@@ -51,6 +51,19 @@ def pack(records, limit=3000):
 
 def values(text, unit):
     return [Decimal(x.replace(",", "")) for x in UNITS[unit].findall(text)]
+
+
+def exact_sum(amounts):
+    items = tuple(amounts)
+    if not items:
+        return Decimal(0)
+    # Preserve cents even if a supplied whole-dollar amount exceeds the
+    # default Decimal context. Allow extra digits for carries across records.
+    integer_digits = max(1, max(n.adjusted() + 1 for n in items))
+    decimals = max(0, max(-n.as_tuple().exponent for n in items))
+    with localcontext() as context:
+        context.prec = integer_digits + decimals + len(str(len(items)))
+        return sum(items, Decimal(0))
 
 
 def select_events(events, unit, start, end, *, expected_sources=None, limit=3000):
@@ -126,6 +139,6 @@ def select_events(events, unit, start, end, *, expected_sources=None, limit=3000
         issues.add("unverified source inventory")
     elif set(expected_sources) != represented:
         issues.add("source inventory mismatch")
-    subtotal = sum((r.amount for r in selected), Decimal(0))
+    subtotal = exact_sum(r.amount for r in selected)
     return dict(records=selected, bytes=size, subtotal=subtotal, total=None if issues else subtotal,
                 reasons=sorted(issues))

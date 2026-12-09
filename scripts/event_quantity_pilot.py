@@ -11,7 +11,7 @@ from scripts.attributed_evidence import cases
 from scripts.memora_seven import REV, ROOT, digest, rubric, save
 from scripts.session_recall import check_revision
 from trace_mem.data.memora import Event
-from trace_mem.event_quantities import Quantity, pack, select_events, values
+from trace_mem.event_quantities import Quantity, exact_sum, pack, select_events, values
 
 
 ARMS = ("hybrid_literals", "history_literals", "event_selector")
@@ -25,7 +25,7 @@ def literals(events, unit):
 
 def project(records, size, total=None, reasons=()):
     return dict(records=[r.wire() for r in records], bytes=size, complete=total is not None,
-                subtotal=str(sum((r.amount for r in records), Decimal(0))), reasons=list(reasons))
+                subtotal=str(exact_sum(r.amount for r in records)), reasons=list(reasons))
 
 
 def predict(repo, packets):
@@ -63,7 +63,7 @@ def score(repo, path, lock):
         field, key = ("food_expenses", "amount") if label == "dollars" else ("step_data", "step_count")
         annotations = source["memory_evidence"][field]
         target = {(row["session_id"], Decimal(str(row[key]))) for row in annotations}
-        total = sum(Decimal(str(row[key])) for row in annotations)
+        total = exact_sum(Decimal(str(row[key])) for row in annotations)
         for arm, row in predictions[case].items():
             selected = {(r[0], Decimal(r[3])) for r in row["records"]}
             summary[arm].update(questions=1, nominations=len(target), selected=len(selected),
