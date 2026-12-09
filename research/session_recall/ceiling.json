@@ -1,0 +1,9 @@
+{
+  "nominations": 233,
+  "unavailable_by_cutoff": 0,
+  "excluded_by_budget": 66,
+  "attainable_but_missed": 62,
+  "retrieved": 105,
+  "questions_with_attainable_evidence": 34,
+  "prediction_lock": "0ce896dba72e49fdb494bd37f7af891f6c329085ca927334cc9e00ad6955c567"
+}

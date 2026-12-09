@@ -1,0 +1,206 @@
+{
+  "overall": {
+    "bm25": {
+      "questions": 45,
+      "hits": 57,
+      "targets": 233,
+      "selected": 305,
+      "recall": 0.2446351931330472,
+      "precision": 0.18688524590163935,
+      "any_hit": 25,
+      "turns": 360,
+      "packet_bytes": 51063
+    },
+    "hybrid": {
+      "questions": 45,
+      "hits": 95,
+      "targets": 233,
+      "selected": 288,
+      "recall": 0.40772532188841204,
+      "precision": 0.3298611111111111,
+      "any_hit": 29,
+      "turns": 360,
+      "packet_bytes": 52907
+    },
+    "diverse": {
+      "questions": 45,
+      "hits": 105,
+      "targets": 233,
+      "selected": 360,
+      "recall": 0.45064377682403434,
+      "precision": 0.2916666666666667,
+      "any_hit": 29,
+      "turns": 360,
+      "packet_bytes": 52907
+    },
+    "session_fusion": {
+      "questions": 45,
+      "hits": 96,
+      "targets": 233,
+      "selected": 360,
+      "recall": 0.41201716738197425,
+      "precision": 0.26666666666666666,
+      "any_hit": 29,
+      "turns": 360,
+      "packet_bytes": 54202
+    }
+  },
+  "by_persona": {
+    "financial_analyst": {
+      "bm25": {
+        "questions": 15,
+        "hits": 21,
+        "targets": 72,
+        "selected": 98,
+        "recall": 0.2916666666666667,
+        "precision": 0.21428571428571427,
+        "any_hit": 8,
+        "turns": 120,
+        "packet_bytes": 17240
+      },
+      "hybrid": {
+        "questions": 15,
+        "hits": 35,
+        "targets": 72,
+        "selected": 92,
+        "recall": 0.4861111111111111,
+        "precision": 0.3804347826086957,
+        "any_hit": 10,
+        "turns": 120,
+        "packet_bytes": 17895
+      },
+      "diverse": {
+        "questions": 15,
+        "hits": 38,
+        "targets": 72,
+        "selected": 120,
+        "recall": 0.5277777777777778,
+        "precision": 0.31666666666666665,
+        "any_hit": 10,
+        "turns": 120,
+        "packet_bytes": 18066
+      },
+      "session_fusion": {
+        "questions": 15,
+        "hits": 37,
+        "targets": 72,
+        "selected": 120,
+        "recall": 0.5138888888888888,
+        "precision": 0.30833333333333335,
+        "any_hit": 10,
+        "turns": 120,
+        "packet_bytes": 18555
+      }
+    },
+    "software_engineer": {
+      "bm25": {
+        "questions": 15,
+        "hits": 18,
+        "targets": 84,
+        "selected": 106,
+        "recall": 0.21428571428571427,
+        "precision": 0.16981132075471697,
+        "any_hit": 8,
+        "turns": 120,
+        "packet_bytes": 16565
+      },
+      "hybrid": {
+        "questions": 15,
+        "hits": 29,
+        "targets": 84,
+        "selected": 97,
+        "recall": 0.34523809523809523,
+        "precision": 0.29896907216494845,
+        "any_hit": 10,
+        "turns": 120,
+        "packet_bytes": 17554
+      },
+      "diverse": {
+        "questions": 15,
+        "hits": 32,
+        "targets": 84,
+        "selected": 120,
+        "recall": 0.38095238095238093,
+        "precision": 0.26666666666666666,
+        "any_hit": 10,
+        "turns": 120,
+        "packet_bytes": 17545
+      },
+      "session_fusion": {
+        "questions": 15,
+        "hits": 27,
+        "targets": 84,
+        "selected": 120,
+        "recall": 0.32142857142857145,
+        "precision": 0.225,
+        "any_hit": 10,
+        "turns": 120,
+        "packet_bytes": 17935
+      }
+    },
+    "startup_founder": {
+      "bm25": {
+        "questions": 15,
+        "hits": 18,
+        "targets": 77,
+        "selected": 101,
+        "recall": 0.23376623376623376,
+        "precision": 0.1782178217821782,
+        "any_hit": 9,
+        "turns": 120,
+        "packet_bytes": 17258
+      },
+      "hybrid": {
+        "questions": 15,
+        "hits": 31,
+        "targets": 77,
+        "selected": 99,
+        "recall": 0.4025974025974026,
+        "precision": 0.31313131313131315,
+        "any_hit": 9,
+        "turns": 120,
+        "packet_bytes": 17458
+      },
+      "diverse": {
+        "questions": 15,
+        "hits": 35,
+        "targets": 77,
+        "selected": 120,
+        "recall": 0.45454545454545453,
+        "precision": 0.2916666666666667,
+        "any_hit": 9,
+        "turns": 120,
+        "packet_bytes": 17296
+      },
+      "session_fusion": {
+        "questions": 15,
+        "hits": 32,
+        "targets": 77,
+        "selected": 120,
+        "recall": 0.4155844155844156,
+        "precision": 0.26666666666666666,
+        "any_hit": 9,
+        "turns": 120,
+        "packet_bytes": 17712
+      }
+    }
+  },
+  "diverse_minus_hybrid": {
+    "wins": 10,
+    "ties": 35,
+    "losses": 0,
+    "percentile_95": [
+      0.02221732745961821,
+      0.0670802792872488
+    ]
+  },
+  "lock": "0ce896dba72e49fdb494bd37f7af891f6c329085ca927334cc9e00ad6955c567",
+  "data_revision": "a6493188efc836d6511ed5e4163fe3ba87da30ff",
+  "encoder_revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "model_load_seconds": 17.22353780013509,
+  "shared_retrieval_seconds": {
+    "financial_analyst": 24.927277900045738,
+    "software_engineer": 28.734201699960977,
+    "startup_founder": 23.987531899940223
+  }
+}
