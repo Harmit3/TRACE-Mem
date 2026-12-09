@@ -1,0 +1,104 @@
+{
+  "controls": {
+    "text": {
+      "attempted": 6,
+      "correct": 0,
+      "failures": 0
+    },
+    "fields": {
+      "attempted": 6,
+      "correct": 3,
+      "failures": 0
+    },
+    "withheld": {
+      "attempted": 6,
+      "correct": 3,
+      "failures": 0
+    }
+  },
+  "unavailable_controls": 0,
+  "coverage": {
+    "all_eligible_user": {
+      "pairs": 89,
+      "session_hits": 89,
+      "literal_hits": 89,
+      "nonempty_questions": 6,
+      "all_pairs": 6
+    },
+    "hybrid_either": {
+      "pairs": 89,
+      "session_hits": 24,
+      "literal_hits": 11,
+      "nonempty_questions": 6,
+      "all_pairs": 0
+    },
+    "hybrid_user": {
+      "pairs": 89,
+      "session_hits": 12,
+      "literal_hits": 11,
+      "nonempty_questions": 6,
+      "all_pairs": 0
+    },
+    "diverse_either": {
+      "pairs": 89,
+      "session_hits": 29,
+      "literal_hits": 10,
+      "nonempty_questions": 6,
+      "all_pairs": 0
+    },
+    "diverse_user": {
+      "pairs": 89,
+      "session_hits": 10,
+      "literal_hits": 10,
+      "nonempty_questions": 6,
+      "all_pairs": 0
+    }
+  },
+  "answer_lock": "e0e5f6fa0e623ce8a87532af4cf2625cc8ce6adb554aa4e75e6a503a64c598b8",
+  "packet_lock": "0ce896dba72e49fdb494bd37f7af891f6c329085ca927334cc9e00ad6955c567",
+  "checkpoint": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "usage": {
+    "text": {
+      "attempts": 6,
+      "cost_usd": "0",
+      "input_tokens": 1183,
+      "output_tokens": 30,
+      "latency_ms": 16596.85670000181,
+      "statuses": {
+        "ok": 6
+      },
+      "cache_hits": 0,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ]
+    },
+    "fields": {
+      "attempts": 6,
+      "cost_usd": "0",
+      "input_tokens": 840,
+      "output_tokens": 38,
+      "latency_ms": 3116.3682999904267,
+      "statuses": {
+        "ok": 6
+      },
+      "cache_hits": 0,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ]
+    },
+    "withheld": {
+      "attempts": 6,
+      "cost_usd": "0",
+      "input_tokens": 1042,
+      "output_tokens": 25,
+      "latency_ms": 2513.287300003867,
+      "statuses": {
+        "ok": 6
+      },
+      "cache_hits": 0,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ]
+    }
+  }
+}
