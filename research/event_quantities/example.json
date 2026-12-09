@@ -1,0 +1,11 @@
+{
+  "unit": "food",
+  "start": "2025-04-10",
+  "end": "2025-04-10",
+  "events": [
+    {"date":"2025-04-10","session":1,"turn":1,"role":"user","message":"I paid $8.20 for lunch, receipt #A."},
+    {"date":"2025-04-10","session":2,"turn":1,"role":"user","message":"I spent $4.30 on coffee, receipt #B."},
+    {"date":"2025-04-10","session":3,"turn":1,"role":"user","message":"Correction: receipt #A was $9.20."}
+  ],
+  "expected_sources": [[1,1], [2,1], [3,1]]
+}

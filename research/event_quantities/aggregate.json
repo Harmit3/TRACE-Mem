@@ -1,0 +1,40 @@
+{
+  "metrics": {
+    "hybrid_literals": {
+      "questions": 6,
+      "nominations": 89,
+      "selected": 17,
+      "hits": 11,
+      "exact_subtotals": 0,
+      "complete_answers": 0,
+      "bytes": 530,
+      "records": 17
+    },
+    "history_literals": {
+      "questions": 6,
+      "nominations": 89,
+      "selected": 108,
+      "hits": 89,
+      "exact_subtotals": 0,
+      "complete_answers": 0,
+      "bytes": 3554,
+      "records": 112
+    },
+    "event_selector": {
+      "questions": 6,
+      "nominations": 89,
+      "selected": 50,
+      "hits": 50,
+      "exact_subtotals": 0,
+      "complete_answers": 0,
+      "bytes": 1586,
+      "records": 50
+    }
+  },
+  "shared_prediction_seconds": 0.4497327999997651,
+  "model_calls": 0,
+  "generation_tokens": 0,
+  "data_revision": "a6493188efc836d6511ed5e4163fe3ba87da30ff",
+  "previous_packet_lock": "0ce896dba72e49fdb494bd37f7af891f6c329085ca927334cc9e00ad6955c567",
+  "prediction_lock": "d3added589f05bd02874bba2398d09381dfb4be9f0aa502566387c40566bd804"
+}
