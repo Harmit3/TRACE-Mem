@@ -63,3 +63,15 @@ def test_http_auth_and_input(tmp_path):
             assert post("/owner",ORIGIN,"test-owner","[")==400
         finally:
             srv.shutdown();t.join()
+
+
+def test_first_submissions_keep_both_tickets_and_respect_revocation(tmp_path):
+    store = open_shared(tmp_path / "concurrent")
+    with ThreadPoolExecutor(4) as pool:
+        tickets = list(pool.map(lambda index: submit(store, value=f"Fictional note {index}"), range(8)))
+    assert {row["id"] for row in store.pending()} == set(tickets)
+    store.grant("practice-ui", "agenda", read=True, history=True, propose=False)
+    result = action(store, dict(op="propose", label="agenda", date="2024-01-01",
+                                text="A later proposal.", authorized=True), [])
+    assert result == {"status": "denied"}
+    assert not store.pending()

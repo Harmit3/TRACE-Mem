@@ -15,7 +15,7 @@ $('seed').onclick=async()=>{try{const current=await api('list',{date:session.tod
 $('new').onclick=reset;$('asof').onchange=()=>{reset();refresh().catch(e=>notice(e.message));};$('budget').oninput=()=>{$('budgetval').textContent=Number($('budget').value).toLocaleString()+' chars';};
 document.querySelectorAll('[data-prompt]').forEach(b=>b.onclick=()=>{$('question').value=b.dataset.prompt;$('question').focus();});
 $('ask').onsubmit=async e=>{e.preventDefault();if(busy||!session)return;const q=$('question').value.trim();if(!q)return;const g=generation;busy=true;$('send').disabled=true;const welcome=$('messages').querySelector('.welcome');if(welcome)welcome.remove();message('You',q,'user');$('question').value='';try{const budget=Number($('budget').value);const r=await api('ask',{question:q,date:$('asof').value,budget,mode:$('mode').value});if(g!==generation)return;message(r.mode==='ollama'?'Local AI · unverified':'Memory lookup',r.answer);$('usage').textContent=r.used.toLocaleString()+' / '+budget.toLocaleString();$('meter').max=budget;$('meter').value=r.used;$('retrieved').textContent=r.evidence.length+' / '+r.available;$('evidence').replaceChildren();for(const f of r.evidence){const c=node('div','','memory');c.append(node('b',f.label),node('p',f.value),node('small','Effective '+f.valid_from));$('evidence').append(c);}if(!r.evidence.length)$('evidence').textContent='No matching evidence.';}catch(e){if(g===generation)message('Workspace',e.message,'error');}finally{busy=false;$('send').disabled=false;}};
-(async()=>{try{const r=await fetch('/api/session');if(!r.ok)throw Error('Connection failed');session=await r.json();for(const id of ['effective','asof']){$(id).value=session.today;$(id).max=session.today;}if(session.model){$('mode').options[1].disabled=false;$('mode').options[1].textContent='Local AI · '+session.model;}$('status').textContent='● Local workspace';await refresh();await initAssistant();}catch(e){$('status').textContent='Disconnected';notice(e.message);}})();
+(async()=>{try{const r=await fetch('/api/session');if(!r.ok)throw Error('Connection failed');session=await r.json();for(const id of ['effective','asof']){$(id).value=session.today;$(id).max=session.today;}$('status').textContent='● Local workspace';await refresh();await initAssistant();}catch(e){$('status').textContent='Disconnected';notice(e.message);}})();
 
 $('key').addEventListener('input', () => { replaces = null; });
 const theme = $('theme');
@@ -66,7 +66,7 @@ $('remove').onclick=guarded(async()=>{if(chat&&confirm('Delete this transcript? 
 $('stop').onclick=()=>controller?.abort();
 const offlineAsk=$('ask').onsubmit;
 async function stream(regenerate){
-    if(controller)return;
+    if(controller || $('mode').value !== 'ollama')return;
     const question=$('question').value.trim();
     if(!regenerate&&!question)return;
     const requestGeneration=generation;
@@ -104,12 +104,36 @@ async function stream(regenerate){
 }
 $('ask').onsubmit=e=>{if($('mode').value==='memory')return offlineAsk(e);e.preventDefault();stream(false);};
 $('retry').onclick=()=>stream(true);
+function updateModeControls(){
+    const offline = $('mode').value === 'memory';
+    $('retry').disabled = offline;
+    if(offline) controller?.abort();
+}
+$('mode').addEventListener('change', updateModeControls);
+$('mode').value = 'memory';
+updateModeControls();
+
 async function initAssistant(){
-    const models=(await (await fetch('/api/models')).json()).models;
-    $('models').replaceChildren(...models.map(m=>new Option(m,m)));
-    if(models.length){$('models').value=models.find(m=>m.startsWith('qwen2.5:7b'))||models[0];$('mode').options[1].disabled=false;$('mode').value='ollama';}
-    else notice('Offline lookup ready. Start Ollama with a local model and reload for chat.');
-    await listChats();if($('chats').options.length)await openChat($('chats').options[0].value);
+    $('mode').options[1].disabled = true;
+    try {
+        const response = await fetch('/api/models');
+        if(!response.ok) throw Error('Model discovery failed');
+        const {models} = await response.json();
+        $('models').replaceChildren(...models.map(m => new Option(m, m)));
+        if(models.length){
+            $('models').value = models.includes(session.model) ? session.model :
+                (models.find(m => m.startsWith('qwen2.5:7b')) || models[0]);
+            $('mode').options[1].disabled = false;
+        } else {
+            notice('Offline lookup ready. Start Ollama with a local model and reload for chat.');
+        }
+    } catch {
+        notice('Offline lookup ready. Could not list local models. Check Ollama and reload for chat.');
+    }
+    await listChats();
+    if($('chats').options.length && $('messages').querySelector('.welcome')){
+        await openChat($('chats').options[0].value);
+    }
 }
 $('pilot').addEventListener('toggle', async () => {
     const panel = $('pilotReport');

@@ -50,9 +50,10 @@ def action(store,p,models,*,source="practice:owner",kind="permanent",expires=Non
             if not isinstance(value,str) or not value.strip() or not value.isprintable() or len(value)>240 or day>date.today():
                 raise ValueError("Use a printable fictional passage of 1 to 240 characters and a valid past or current date")
         with store.transaction() as db:
-            exists=db.execute("SELECT 1 FROM grants WHERE agent=? AND label=?",(ACTOR,label)).fetchone()
-        if not exists:
-            store.grant(ACTOR,label,True,True,True)
+            # Two first proposals for the same label may arrive together. Initialize
+            # once without replacing an existing grant or invalidating its tickets.
+            db.execute("INSERT INTO grants(agent,label,can_read,history,propose) VALUES(?,?,1,1,1) "
+                       "ON CONFLICT(agent,label) DO NOTHING", (ACTOR, label))
         if op=="forget":
             return store.propose(ACTOR,op,label,None,None,None,None,"practice:request")
         return store.propose(ACTOR,"add" if op=="propose" else "correct",label,value,str(day),expires,kind,source)
