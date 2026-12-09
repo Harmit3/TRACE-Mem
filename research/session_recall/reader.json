@@ -1,0 +1,77 @@
+{
+  "means": {
+    "hybrid": 0.06931216931216931,
+    "diverse": 0.0806437389770723
+  },
+  "counts": {
+    "hybrid": {
+      "memory_presence_total": 64,
+      "unknown": 3,
+      "memory_presence_correct": 7,
+      "forgetting_absence_correct": 29,
+      "forgetting_absence_total": 36,
+      "reader_errors": 2
+    },
+    "diverse": {
+      "memory_presence_total": 64,
+      "unknown": 3,
+      "memory_presence_correct": 8,
+      "forgetting_absence_correct": 31,
+      "forgetting_absence_total": 36,
+      "reader_errors": 1
+    }
+  },
+  "questions": 18,
+  "diverse_wins": 2,
+  "ties": 15,
+  "diverse_losses": 1,
+  "answer_lock": "9791278569f63c71b80f61ec677d6571d08551b4ced2199ad9cf7ee95084f4fe",
+  "packet_lock": "0ce896dba72e49fdb494bd37f7af891f6c329085ca927334cc9e00ad6955c567",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "reader_usage": {
+    "hybrid": {
+      "attempts": 18,
+      "cost_usd": "0",
+      "input_tokens": 7773,
+      "output_tokens": 1186,
+      "latency_ms": 93304.24189963378,
+      "statuses": {
+        "invalid": 2,
+        "ok": 16
+      },
+      "cache_hits": 0,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ]
+    },
+    "diverse": {
+      "attempts": 18,
+      "cost_usd": "0",
+      "input_tokens": 7815,
+      "output_tokens": 1167,
+      "latency_ms": 80505.11580030434,
+      "statuses": {
+        "invalid": 1,
+        "ok": 17
+      },
+      "cache_hits": 0,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ]
+    }
+  },
+  "judge_usage": {
+    "attempts": 141,
+    "cost_usd": "0",
+    "input_tokens": 23437,
+    "output_tokens": 1222,
+    "latency_ms": 108328.8427987136,
+    "statuses": {
+      "ok": 141
+    },
+    "cache_hits": 23,
+    "models": [
+      "qwen2.5:7b-instruct-q4_K_M"
+    ]
+  }
+}
