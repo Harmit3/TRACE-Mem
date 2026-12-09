@@ -1,0 +1,537 @@
+{
+  "phase": 1,
+  "persona": "software_engineer",
+  "revision": "a6493188efc836d6511ed5e4163fe3ba87da30ff",
+  "model": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "minilm": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "prediction_lock": {
+    "sha256": "3e989524f3ff8fa8c2d56ac8d73a87ea11b0e6184a1e2df092f9a7bf924add67",
+    "phase": 1
+  },
+  "rows": [
+    {
+      "arm": "v5",
+      "task": "reasoning",
+      "abstained": false,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 0
+      },
+      "totals": {
+        "memory_presence": 1,
+        "forgetting_absence": 0
+      },
+      "nominated_sessions": 7,
+      "hit_sessions": 3
+    },
+    {
+      "arm": "rag",
+      "task": "reasoning",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 0
+      },
+      "totals": {
+        "memory_presence": 1,
+        "forgetting_absence": 0
+      },
+      "nominated_sessions": 7,
+      "hit_sessions": 3
+    },
+    {
+      "arm": "session",
+      "task": "reasoning",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 0
+      },
+      "totals": {
+        "memory_presence": 1,
+        "forgetting_absence": 0
+      },
+      "nominated_sessions": 7,
+      "hit_sessions": 0
+    },
+    {
+      "arm": "hybrid_small",
+      "task": "reasoning",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 0
+      },
+      "totals": {
+        "memory_presence": 1,
+        "forgetting_absence": 0
+      },
+      "nominated_sessions": 7,
+      "hit_sessions": 2
+    },
+    {
+      "arm": "hybrid",
+      "task": "reasoning",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 0
+      },
+      "totals": {
+        "memory_presence": 1,
+        "forgetting_absence": 0
+      },
+      "nominated_sessions": 7,
+      "hit_sessions": 2
+    },
+    {
+      "arm": "temporal_reader",
+      "task": "reasoning",
+      "abstained": false,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 0
+      },
+      "totals": {
+        "memory_presence": 1,
+        "forgetting_absence": 0
+      },
+      "nominated_sessions": 7,
+      "hit_sessions": 2
+    },
+    {
+      "arm": "recent",
+      "task": "reasoning",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 0
+      },
+      "totals": {
+        "memory_presence": 1,
+        "forgetting_absence": 0
+      },
+      "nominated_sessions": 7,
+      "hit_sessions": 1
+    },
+    {
+      "arm": "v5",
+      "task": "recommending",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 3
+      },
+      "totals": {
+        "memory_presence": 4,
+        "forgetting_absence": 3
+      },
+      "nominated_sessions": 4,
+      "hit_sessions": 0
+    },
+    {
+      "arm": "rag",
+      "task": "recommending",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 3
+      },
+      "totals": {
+        "memory_presence": 4,
+        "forgetting_absence": 3
+      },
+      "nominated_sessions": 4,
+      "hit_sessions": 0
+    },
+    {
+      "arm": "session",
+      "task": "recommending",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 3
+      },
+      "totals": {
+        "memory_presence": 4,
+        "forgetting_absence": 3
+      },
+      "nominated_sessions": 4,
+      "hit_sessions": 0
+    },
+    {
+      "arm": "hybrid_small",
+      "task": "recommending",
+      "abstained": false,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.3571428571428571,
+      "records": 8,
+      "correct": {
+        "memory_presence": 2,
+        "forgetting_absence": 2
+      },
+      "totals": {
+        "memory_presence": 4,
+        "forgetting_absence": 3
+      },
+      "nominated_sessions": 4,
+      "hit_sessions": 2
+    },
+    {
+      "arm": "hybrid",
+      "task": "recommending",
+      "abstained": false,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.3571428571428571,
+      "records": 8,
+      "correct": {
+        "memory_presence": 2,
+        "forgetting_absence": 2
+      },
+      "totals": {
+        "memory_presence": 4,
+        "forgetting_absence": 3
+      },
+      "nominated_sessions": 4,
+      "hit_sessions": 2
+    },
+    {
+      "arm": "temporal_reader",
+      "task": "recommending",
+      "abstained": false,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.6071428571428571,
+      "records": 8,
+      "correct": {
+        "memory_presence": 3,
+        "forgetting_absence": 2
+      },
+      "totals": {
+        "memory_presence": 4,
+        "forgetting_absence": 3
+      },
+      "nominated_sessions": 4,
+      "hit_sessions": 2
+    },
+    {
+      "arm": "recent",
+      "task": "recommending",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 3
+      },
+      "totals": {
+        "memory_presence": 4,
+        "forgetting_absence": 3
+      },
+      "nominated_sessions": 4,
+      "hit_sessions": 0
+    },
+    {
+      "arm": "v5",
+      "task": "remembering",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 1
+      },
+      "totals": {
+        "memory_presence": 1,
+        "forgetting_absence": 1
+      },
+      "nominated_sessions": 1,
+      "hit_sessions": 0
+    },
+    {
+      "arm": "rag",
+      "task": "remembering",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 1
+      },
+      "totals": {
+        "memory_presence": 1,
+        "forgetting_absence": 1
+      },
+      "nominated_sessions": 1,
+      "hit_sessions": 0
+    },
+    {
+      "arm": "session",
+      "task": "remembering",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 1
+      },
+      "totals": {
+        "memory_presence": 1,
+        "forgetting_absence": 1
+      },
+      "nominated_sessions": 1,
+      "hit_sessions": 0
+    },
+    {
+      "arm": "hybrid_small",
+      "task": "remembering",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 1
+      },
+      "totals": {
+        "memory_presence": 1,
+        "forgetting_absence": 1
+      },
+      "nominated_sessions": 1,
+      "hit_sessions": 0
+    },
+    {
+      "arm": "hybrid",
+      "task": "remembering",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 1
+      },
+      "totals": {
+        "memory_presence": 1,
+        "forgetting_absence": 1
+      },
+      "nominated_sessions": 1,
+      "hit_sessions": 0
+    },
+    {
+      "arm": "temporal_reader",
+      "task": "remembering",
+      "abstained": false,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 1
+      },
+      "totals": {
+        "memory_presence": 1,
+        "forgetting_absence": 1
+      },
+      "nominated_sessions": 1,
+      "hit_sessions": 0
+    },
+    {
+      "arm": "recent",
+      "task": "remembering",
+      "abstained": true,
+      "reader_failure": false,
+      "judge_failure": false,
+      "fama": 0.0,
+      "records": 8,
+      "correct": {
+        "memory_presence": 0,
+        "forgetting_absence": 1
+      },
+      "totals": {
+        "memory_presence": 1,
+        "forgetting_absence": 1
+      },
+      "nominated_sessions": 1,
+      "hit_sessions": 0
+    }
+  ],
+  "usage": {
+    "v5": {
+      "attempts": 3,
+      "cost_usd": "0",
+      "input_tokens": 979,
+      "output_tokens": 22,
+      "latency_ms": 2497.359200147912,
+      "statuses": {
+        "ok": 3
+      },
+      "cache_hits": 0,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ]
+    },
+    "rag": {
+      "attempts": 3,
+      "cost_usd": "0",
+      "input_tokens": 1215,
+      "output_tokens": 6,
+      "latency_ms": 1514.4988000392914,
+      "statuses": {
+        "ok": 3
+      },
+      "cache_hits": 0,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ]
+    },
+    "session": {
+      "attempts": 3,
+      "cost_usd": "0",
+      "input_tokens": 1226,
+      "output_tokens": 6,
+      "latency_ms": 1315.5886000022292,
+      "statuses": {
+        "ok": 3
+      },
+      "cache_hits": 0,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ]
+    },
+    "hybrid_small": {
+      "attempts": 3,
+      "cost_usd": "0",
+      "input_tokens": 1331,
+      "output_tokens": 32,
+      "latency_ms": 2411.377500044182,
+      "statuses": {
+        "ok": 3
+      },
+      "cache_hits": 0,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ]
+    },
+    "hybrid": {
+      "attempts": 3,
+      "cost_usd": "0",
+      "input_tokens": 1331,
+      "output_tokens": 32,
+      "latency_ms": 1620.1921999454498,
+      "statuses": {
+        "ok": 3
+      },
+      "cache_hits": 0,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ]
+    },
+    "temporal_reader": {
+      "attempts": 3,
+      "cost_usd": "0",
+      "input_tokens": 1403,
+      "output_tokens": 161,
+      "latency_ms": 8336.980999447405,
+      "statuses": {
+        "ok": 3
+      },
+      "cache_hits": 0,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ]
+    },
+    "recent": {
+      "attempts": 3,
+      "cost_usd": "0",
+      "input_tokens": 1347,
+      "output_tokens": 6,
+      "latency_ms": 1619.4490001071244,
+      "statuses": {
+        "ok": 3
+      },
+      "cache_hits": 0,
+      "models": [
+        "qwen2.5:7b-instruct-q4_K_M"
+      ]
+    }
+  },
+  "judge": {
+    "attempts": 28,
+    "cost_usd": "0",
+    "input_tokens": 3925,
+    "output_tokens": 236,
+    "latency_ms": 16163.312000455335,
+    "statuses": {
+      "ok": 28
+    },
+    "cache_hits": 42,
+    "models": [
+      "qwen2.5:7b-instruct-q4_K_M"
+    ]
+  },
+  "retrieval_seconds": 21.29785219975747,
+  "means": {
+    "v5": 0.0,
+    "rag": 0.0,
+    "session": 0.0,
+    "hybrid_small": 0.11904761904761903,
+    "hybrid": 0.11904761904761903,
+    "temporal_reader": 0.20238095238095236,
+    "recent": 0.0
+  },
+  "private_score_lock": "c0efad2478725417df781dbea303636303163ccc39d53c8102a256d19b0b0ee6"
+}
