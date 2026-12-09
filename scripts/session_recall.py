@@ -188,7 +188,10 @@ def main(repo, run):
                              for q in questions(rubric(history), SELECT)}
         seconds[name] = perf_counter() - start
     path = folder / "predictions.json"
-    save(path, predictions)
+    # Preserve the original Windows packet bytes for cross-platform lock checks.
+    with path.open("x", encoding="utf-8", newline="\r\n") as handle:
+        json.dump(predictions, handle, indent=2, allow_nan=False)
+        handle.write("\n")
     lock = digest(path)
     save(folder / "lock.json", {"sha256": lock})
     result = score(repo, path, json.loads((folder / "lock.json").read_bytes())["sha256"])

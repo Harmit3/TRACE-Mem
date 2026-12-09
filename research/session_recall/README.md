@@ -15,7 +15,18 @@ Every arm selected 360 turns total. The diverse hybrid improved the hit count on
 
 After locking and scoring the experiment, we calculated an upper bound by allowing the scorer to pick the shortest eligible turn in each nominated session. This is an oracle analysis with access to labels, confined to scoring. All 233 nominations had a turn at or before the question cutoff. Of the 128 misses, **66 could never fit together** under the fixed packet limits, and **62 could fit but were missed by the ranking and selection policy**. The best possible total was 167. Even that ceiling credits a session for a turn that may carry none of the needed detail. Five of the 34 questions with attainable evidence got zero hits from the diverse hybrid.
 
-The next useful reader comparison is whether the added sessions help a local model answer questions under matched input and generation budgets. The precision drop and five complete misses leave a reason to test both the added and displaced passages before changing the product.
+## Did better coverage help the local model answer?
+
+We froze a follow-up at `3ff4658` after the retrieval experiment. It used the first two questions per task and persona, 18 pairs total. Question selection used fixed indices. Every arm read the previously locked packet under identical Qwen settings. Two separate retrieval executions produced the same SHA-256 over all selections.
+
+| Local Qwen reader | Mean FAMA / 100 | Presence checks | Absence checks | Exact UNKNOWN | Reader failures | Actual input / output tokens | Cumulative provider seconds |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Plain hybrid | 6.93 | 7/64 | 29/36 | 3/18 | 2/18 | 7,773 / 1,186 | 93.30 |
+| Diverse hybrid | 8.06 | 8/64 | 31/36 | 3/18 | 1/18 | 7,815 / 1,167 | 80.51 |
+
+Diversity improved 2 question scores, tied 15, and worsened 1. The 1.13-point mean difference includes failed answers at zero. All three invalid reader attempts consumed their full 256 output tokens. Identical token budgets yielded different realized usage. The same local model judged both arms after the answer lock, with 141 physical calls, 23 cache hits, 23,437 input tokens, 1,222 output tokens, 108.33 seconds of provider time, and zero judge failures. The primary retrieval diagnostic used zero generation calls; the follow-up used 36 reader calls. Each provider ledger recorded zero USD.
+
+The precision drop, five retrieval misses on questions with attainable evidence, and low answer scores leave the release reader unchanged. A follow-up should isolate whether the nominated turns contain the answer and whether the reader can use that evidence when supplied. The same-model judge and reused development histories limit interpretation.
 
 ## Reproduce
 
@@ -24,9 +35,10 @@ Use a clean checkout of geniesinc/Memora at the revision in the protocol and a l
 ~~~powershell
 python -m scripts.session_recall PATH_TO_MEMORA session-recall-local
 python -m scripts.session_recall_ceiling PATH_TO_MEMORA session-recall-local
+python -m scripts.session_recall_reader PATH_TO_MEMORA session-recall-local session-reader-local
 python -m pytest -q tests/test_session_recall.py
 ~~~
 
 Protocol commit `5c542b1` preceded the first predictions. Benchmark and encoder revisions, per-persona counts and the SHA-256 prediction lock are in the aggregate. First run on Windows used Python 3.14, NumPy 2.4.2, CPU PyTorch 2.10.0 and Transformers 5.22.2. Local model loading took 17.22 seconds. Shared retrieval took 77.65 seconds across all arms, including encoding, with two Torch threads. No generative or verifier calls were made. Reader accuracy, downstream effects, generation tokens, and managed privacy enforcement were outside this experiment. Raw benchmark records, nominations and per-question predictions stay local. Scientific interpretation and publication decisions require human review.
 
-[Frozen protocol](protocol.md) · [Measured aggregate](aggregate.json) · [Post-lock ceiling](ceiling.json)
+[Frozen retrieval protocol](protocol.md) · [Retrieval measurements](aggregate.json) · [Post-lock ceiling](ceiling.json) · [Frozen reader protocol](reader_protocol.md) · [Reader measurements](reader.json)

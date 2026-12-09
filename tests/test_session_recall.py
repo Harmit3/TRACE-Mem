@@ -6,6 +6,7 @@ import pytest
 
 from scripts.session_recall import ARMS, contrast, nominations, pack, retrieve, score, totals
 from scripts.session_recall_ceiling import capacity
+from scripts.session_recall_reader import adjudicate, payload
 from trace_mem.data.memora import Event
 from trace_mem.memora_benchmark import Question
 
@@ -64,3 +65,21 @@ def test_ceiling_counts_unique_eligible_sessions_and_packet_limits():
     assert capacity(rows, DAY, set(range(12))) == (10, 4)
     short = [Event(DAY, i, 1, "user", "a") for i in range(10)]
     assert capacity(short, DAY, set(range(10))) == (10, 8)
+
+
+def test_reader_sees_only_selected_text_and_checks_cutoff():
+    question = Question("hidden-identifier", "reasoning", "Where is the meeting?", DAY)
+    e = Event(DAY, 1, 1, "user", "A fictional town")
+    lookup = {(1, 1): e, (2, 1): Event(date(2025, 1, 1), 2, 1, "user", "later")}
+    request = json.loads(payload(question, [[1, 1]], lookup))
+    assert set(request) == {"question", "cutoff", "columns", "evidence"}
+    assert request["evidence"] == [[1, 1, DAY.isoformat(), "user", e.message]]
+    with pytest.raises(ValueError, match="later"):
+        payload(question, [[2, 1]], lookup)
+
+
+def test_reader_score_requires_intact_answer_lock(tmp_path):
+    path = tmp_path / "answers.json"
+    path.write_bytes(b"{}")
+    with pytest.raises(ValueError, match="lock"):
+        adjudicate(tmp_path, path, "wrong", None)
