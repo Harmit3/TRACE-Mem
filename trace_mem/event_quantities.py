@@ -66,7 +66,7 @@ def exact_sum(amounts):
         return sum(items, Decimal(0))
 
 
-def select_events(events, unit, start, end, *, expected_sources=None, limit=3000):
+def select_events(events, unit, start, end, *, expected_sources=None, limit=3000, personal_patterns=PERSONAL):
     """Inventory is an external attestation of all relevant source turns for this query."""
     if unit not in UNITS or start > end or limit < 2:
         raise ValueError("Invalid unit, date window or packet limit")
@@ -91,7 +91,7 @@ def select_events(events, unit, start, end, *, expected_sources=None, limit=3000
         old = active.get(key)
         if not fixing and unit == "food" and not FOOD.search(text):
             continue
-        if not fixing and not PERSONAL[unit].search(text):
+        if not fixing and not personal_patterns[unit].search(text):
             continue
         dates = DAY.findall(text)
         try:
