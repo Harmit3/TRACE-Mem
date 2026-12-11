@@ -1,0 +1,18 @@
+[
+  ["meal-question","food","I paid $13.40 for dinner. Can you suggest a cheaper recipe?"],
+  ["walk-question","steps","I logged 4317 steps; should I aim for more?"],
+  ["friend-own","food","Lea paid $19 for lunch, but I spent $7 on breakfast."],
+  ["quote","food","My colleague wrote, \"I bought lunch for $21.\""],
+  ["conditional","steps","If the weather had held, I would have clocked 8000 steps."],
+  ["tracker","steps","My watch recorded 6321 steps today."],
+  ["food-other","food","I bought a magazine for $6. Dinner was at my aunt's house."],
+  ["two-meals","food","I paid $4 for coffee and I spent $9 on lunch."],
+  ["two-owners","steps","I walked 3100 steps, and she walked 8200 steps."],
+  ["plan-actual","food","I might spend $32 on dinner. I paid $5 for coffee today."],
+  ["reported","steps","Nia said I walked 4200 steps."],
+  ["money-back","food","I got a refund of $11 for lunch."],
+  ["nested-if","food","I paid $18 for dinner only in the example we discussed."],
+  ["walk-idiom","steps","I finished the day with 7512 steps."],
+  ["other-card","food","I paid for coffee with a gift card; my friend spent $12 on tea."],
+  ["equal-amounts","food","I spent $6 on breakfast. I paid $6 for dinner."]
+]
