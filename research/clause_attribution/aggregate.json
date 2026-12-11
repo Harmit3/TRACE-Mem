@@ -1,0 +1,55 @@
+{
+  "engineering": {
+    "whole": {
+      "cases": 16,
+      "exact": 2,
+      "omissions": 11,
+      "false_inclusions": 5,
+      "bytes": 163
+    },
+    "clauses": {
+      "cases": 16,
+      "exact": 14,
+      "omissions": 2,
+      "false_inclusions": 0,
+      "bytes": 318
+    },
+    "expanded": {
+      "cases": 16,
+      "exact": 16,
+      "omissions": 0,
+      "false_inclusions": 0,
+      "bytes": 384
+    }
+  },
+  "weekly": {
+    "whole": {
+      "cases": 6,
+      "nominations": 89,
+      "selected": 50,
+      "hits": 50,
+      "exact_subtotals": 0,
+      "bytes": 1586
+    },
+    "clauses": {
+      "cases": 6,
+      "nominations": 89,
+      "selected": 52,
+      "hits": 52,
+      "exact_subtotals": 0,
+      "bytes": 1932
+    },
+    "expanded": {
+      "cases": 6,
+      "nominations": 89,
+      "selected": 53,
+      "hits": 53,
+      "exact_subtotals": 0,
+      "bytes": 1967
+    }
+  },
+  "prediction_lock": "247e1b0464e34c33929e8060b26a4690dbb9cc0698953fdbd6ec4e7ffd2775f0",
+  "data_revision": "a6493188efc836d6511ed5e4163fe3ba87da30ff",
+  "prediction_seconds": 6.378009600011865,
+  "model_calls": 0
+}
